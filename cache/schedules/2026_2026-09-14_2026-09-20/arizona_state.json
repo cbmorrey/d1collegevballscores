@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-11-18T07:20:50.663069Z",
+  "season": "2026",
+  "team": "Arizona State",
+  "startDate": "2026-09-14",
+  "endDate": "2026-09-20",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 17",
+      "dateIso": "2026-09-17",
+      "time": "",
+      "opponent": "#8 Stanford",
+      "location": "Home",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://thesundevils.com/boxscore/19070",
+      "recapUrl": "https://thesundevils.com/news/2026/09/17/12-volleyball-sweeps-8-stanford"
+    },
+    {
+      "date": "Sep 18",
+      "dateIso": "2026-09-18",
+      "time": "",
+      "opponent": "Cal Poly",
+      "location": "Away",
+      "result": "W",
+      "score": "3-2",
+      "boxScoreUrl": "https://thesundevils.com/boxscore/19069",
+      "recapUrl": "https://thesundevils.com/news/2026/09/18/balanced-attack-drives-12-volleyball-to-five-set-win-at-cal-poly"
+    }
+  ]
+}

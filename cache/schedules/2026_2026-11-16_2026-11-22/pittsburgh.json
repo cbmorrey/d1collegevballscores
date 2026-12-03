@@ -1,0 +1,21 @@
+{
+  "cachedAt": "2026-11-21T07:32:15.303536Z",
+  "season": "2026",
+  "team": "Pittsburgh",
+  "startDate": "2026-11-16",
+  "endDate": "2026-11-22",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 20",
+      "dateIso": "2026-11-20",
+      "time": "7 PM",
+      "opponent": "Virginia",
+      "location": "Away",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://pittsburghpanthers.com/sports/womens-volleyball/stats/2026/virginia/boxscore/15276",
+      "recapUrl": "https://pittsburghpanthers.com/news/2026/11/20/volleyball-no-2-pitt-sweeps-virginia-to-maintain-first-place-in-the-acc"
+    }
+  ]
+}

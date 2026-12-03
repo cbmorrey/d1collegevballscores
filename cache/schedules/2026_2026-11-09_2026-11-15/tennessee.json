@@ -1,0 +1,21 @@
+{
+  "cachedAt": "2026-11-14T17:49:04.670685Z",
+  "season": "2026",
+  "team": "Tennessee",
+  "startDate": "2026-11-09",
+  "endDate": "2026-11-15",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 13",
+      "dateIso": "2026-11-13",
+      "time": "7 p.m. ET",
+      "opponent": "Georgia",
+      "location": "Away",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://utsports.com/sports/womens-volleyball/stats/2026/georgia/boxscore/30063",
+      "recapUrl": "https://utsports.com/news/2026/11/13/volleyball-offense-shines-in-11-lady-vols-road-sweep-over-georgia"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "cachedAt": "2026-10-29T05:56:56.655469Z",
+  "season": "2026",
+  "team": "SMU",
+  "startDate": "2026-08-24",
+  "endDate": "2026-08-30",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Aug 27",
+      "dateIso": "2026-08-27",
+      "time": "8:00pm",
+      "opponent": "#10 Penn State (exh.)",
+      "location": "Home",
+      "result": "W",
+      "score": "2-0",
+      "boxScoreUrl": "https://smumustangs.com/sports/womens-volleyball/stats/2026/penn-state-exh-/boxscore/14549",
+      "recapUrl": "https://smumustangs.com/news/2026/8/28/volleyball-no-11-smu-defeats-no-10-penn-state-reaches-final-of-spikes-under-the-lights-exhibition-showcase"
+    },
+    {
+      "date": "Aug 27",
+      "dateIso": "2026-08-27",
+      "time": "10pm CT",
+      "opponent": "#1 Nebraska (exh.)",
+      "location": "Home",
+      "result": "L",
+      "score": "0-2",
+      "boxScoreUrl": "https://smumustangs.com/sports/womens-volleyball/stats/2026/nebraska-exh-/boxscore/14736",
+      "recapUrl": "https://smumustangs.com/news/2026/8/28/volleyball-no-11-smu-defeats-no-10-penn-state-reaches-final-of-spikes-under-the-lights-exhibition-showcase"
+    },
+    {
+      "date": "Aug 29",
+      "dateIso": "2026-08-29",
+      "time": "6pm CT",
+      "opponent": "Colorado State",
+      "location": "Away",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://smumustangs.com/sports/womens-volleyball/stats/2026/colorado-state/boxscore/14552",
+      "recapUrl": "https://smumustangs.com/news/2026/8/29/davis-22-kill-performance-leads-no-11-msutangs-past-colorado-state"
+    },
+    {
+      "date": "Aug 30",
+      "dateIso": "2026-08-30",
+      "time": "2pm CT",
+      "opponent": "UC Davis",
+      "location": "Home",
+      "result": "W",
+      "score": "3-2",
+      "boxScoreUrl": "https://smumustangs.com/sports/womens-volleyball/stats/2026/uc-davis/boxscore/14553",
+      "recapUrl": "https://smumustangs.com/news/2026/8/30/volleyball-no-11-mustangs-hold-off-uc-davis-in-five-set-thriller"
+    }
+  ]
+}

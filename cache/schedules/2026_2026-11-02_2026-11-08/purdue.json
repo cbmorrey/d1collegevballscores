@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-11-09T05:32:39.899143Z",
+  "season": "2026",
+  "team": "Purdue",
+  "startDate": "2026-11-02",
+  "endDate": "2026-11-08",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 4",
+      "dateIso": "2026-11-04",
+      "time": "",
+      "opponent": "Ohio State",
+      "location": "Away",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://purduesports.com/boxscore/16829",
+      "recapUrl": "https://purduesports.com/news/2026/11/5/sweep-11"
+    },
+    {
+      "date": "Nov 7",
+      "dateIso": "2026-11-07",
+      "time": "",
+      "opponent": "UCLA",
+      "location": "Home",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://purduesports.com/boxscore/16830",
+      "recapUrl": ""
+    }
+  ]
+}

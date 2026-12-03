@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-10-29T05:54:43.148147Z",
+  "season": "2025",
+  "team": "Wisconsin",
+  "startDate": "2025-09-08",
+  "endDate": "2025-09-14",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 9",
+      "dateIso": "2025-09-09",
+      "time": "7 PM",
+      "opponent": "Milwaukee",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://uwbadgers.com/sports/womens-volleyball/stats/2025/milwaukee/boxscore/16434",
+      "recapUrl": "https://uwbadgers.com/news/2025/9/9/volleyball-no-6-badgers-notch-third-straight-sweep-defeating-panthers"
+    },
+    {
+      "date": "Sep 12",
+      "dateIso": "2025-09-12",
+      "time": "6 PM",
+      "opponent": "#21 Georgia Tech",
+      "location": "Away",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://uwbadgers.com/sports/womens-volleyball/stats/2025/georgia-tech/boxscore/16435",
+      "recapUrl": "https://uwbadgers.com/news/2025/9/12/volleyball-no-6-badgers-tally-fourth-straight-sweep-defeat-no-21-georgia-tech"
+    }
+  ]
+}

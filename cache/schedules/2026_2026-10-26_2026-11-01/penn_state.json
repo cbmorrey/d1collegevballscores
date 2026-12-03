@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-10-29T05:57:24.040607Z",
+  "season": "2026",
+  "team": "Penn State",
+  "startDate": "2026-10-26",
+  "endDate": "2026-11-01",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Oct 29",
+      "dateIso": "2026-10-29",
+      "time": "",
+      "opponent": "Ohio State",
+      "location": "Home",
+      "result": "",
+      "score": "",
+      "boxScoreUrl": "",
+      "recapUrl": ""
+    },
+    {
+      "date": "Oct 31",
+      "dateIso": "2026-10-31",
+      "time": "",
+      "opponent": "#11 Purdue",
+      "location": "Home",
+      "result": "",
+      "score": "",
+      "boxScoreUrl": "",
+      "recapUrl": ""
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-10-29T05:57:24.897222Z",
+  "season": "2026",
+  "team": "Minnesota",
+  "startDate": "2026-10-19",
+  "endDate": "2026-10-25",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Oct 23",
+      "dateIso": "2026-10-23",
+      "time": "6:00 PM",
+      "opponent": "#12 Purdue",
+      "location": "Away",
+      "result": "L",
+      "score": "2-3",
+      "boxScoreUrl": "https://gophersports.com/sports/womens-volleyball/stats/2026/purdue/boxscore/22932",
+      "recapUrl": "https://gophersports.com/news/2026/10/23/volleyball-gophers-fall-in-five-set-thriller"
+    },
+    {
+      "date": "Oct 25",
+      "dateIso": "2026-10-25",
+      "time": "1:00 PM",
+      "opponent": "#21 Washington",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://gophersports.com/sports/womens-volleyball/stats/2026/washington/boxscore/22939",
+      "recapUrl": "https://gophersports.com/news/2026/10/25/volleyball-no-20-minnesota-downs-no-21-washington-in-three-sets"
+    }
+  ]
+}

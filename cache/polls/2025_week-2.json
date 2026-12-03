@@ -1,0 +1,188 @@
+{
+  "cachedAt": "2026-10-29T05:54:34.789632Z",
+  "season": "2025",
+  "week": "week-2",
+  "isFinal": true,
+  "data": {
+    "pollTitle": "Sept. 8 AVCA/TARAFLEX Division I WVB Poll",
+    "weekStartDate": "2025-09-01",
+    "weekEndDate": "2025-09-07",
+    "rankings": [
+      {
+        "rank": 1,
+        "team": "Nebraska",
+        "record": "6-0",
+        "points": 1525,
+        "prev": 1
+      },
+      {
+        "rank": 2,
+        "team": "Texas",
+        "record": "4-0",
+        "points": 1454,
+        "prev": 2
+      },
+      {
+        "rank": 3,
+        "team": "Kentucky",
+        "record": "3-1",
+        "points": 1360,
+        "prev": 4
+      },
+      {
+        "rank": 4,
+        "team": "Louisville",
+        "record": "4-0",
+        "points": 1340,
+        "prev": 3
+      },
+      {
+        "rank": 5,
+        "team": "Stanford",
+        "record": "3-2",
+        "points": 1267,
+        "prev": 6
+      },
+      {
+        "rank": 6,
+        "team": "Wisconsin",
+        "record": "3-1",
+        "points": 1132,
+        "prev": 8
+      },
+      {
+        "rank": 7,
+        "team": "Pittsburgh",
+        "record": "4-2",
+        "points": 1110,
+        "prev": 9
+      },
+      {
+        "rank": 8,
+        "team": "Texas A&M",
+        "record": "5-0",
+        "points": 1086,
+        "prev": 10
+      },
+      {
+        "rank": 9,
+        "team": "Arizona State",
+        "record": "4-1",
+        "points": 1049,
+        "prev": 7
+      },
+      {
+        "rank": 10,
+        "team": "SMU",
+        "record": "5-0",
+        "points": 960,
+        "prev": 11
+      },
+      {
+        "rank": 11,
+        "team": "Florida",
+        "record": "4-1",
+        "points": 904,
+        "prev": 12
+      },
+      {
+        "rank": 12,
+        "team": "Penn State",
+        "record": "3-3",
+        "points": 827,
+        "prev": 5
+      },
+      {
+        "rank": 13,
+        "team": "Minnesota",
+        "record": "5-1",
+        "points": 761,
+        "prev": 14
+      },
+      {
+        "rank": 14,
+        "team": "Purdue",
+        "record": "4-1",
+        "points": 607,
+        "prev": 17
+      },
+      {
+        "rank": 15,
+        "team": "TCU",
+        "record": "3-1",
+        "points": 572,
+        "prev": 24
+      },
+      {
+        "rank": 16,
+        "team": "Southern California",
+        "record": "5-0",
+        "points": 558,
+        "prev": 22
+      },
+      {
+        "rank": 17,
+        "team": "Kansas",
+        "record": "3-4",
+        "points": 539,
+        "prev": 15
+      },
+      {
+        "rank": 18,
+        "team": "Creighton",
+        "record": "3-3",
+        "points": 496,
+        "prev": 13
+      },
+      {
+        "rank": 19,
+        "team": "BYU",
+        "record": "6-0",
+        "points": 481,
+        "prev": 18
+      },
+      {
+        "rank": 20,
+        "team": "Baylor",
+        "record": "5-1",
+        "points": 383,
+        "prev": 20
+      },
+      {
+        "rank": 21,
+        "team": "Georgia Tech",
+        "record": "5-1",
+        "points": 355,
+        "prev": 23
+      },
+      {
+        "rank": 22,
+        "team": "Utah",
+        "record": "4-1",
+        "points": 328,
+        "prev": 21
+      },
+      {
+        "rank": 23,
+        "team": "Missouri",
+        "record": "3-1",
+        "points": 249,
+        "prev": 16
+      },
+      {
+        "rank": 24,
+        "team": "UCLA",
+        "record": "1-3",
+        "points": 103,
+        "prev": 19
+      },
+      {
+        "rank": 25,
+        "team": "North Carolina",
+        "record": "4-0",
+        "points": 84,
+        "prev": null
+      }
+    ]
+  }
+}

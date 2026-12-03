@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-11-18T07:20:58.884834Z",
+  "season": "2026",
+  "team": "Southern California",
+  "startDate": "2026-09-21",
+  "endDate": "2026-09-27",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 24",
+      "dateIso": "2026-09-24",
+      "time": "7:00 p.m. / 5:00 p.m. PT",
+      "opponent": "Northwestern",
+      "location": "Away",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://usctrojans.com/sports/womens-volleyball/stats/2026/northwestern/boxscore/35370",
+      "recapUrl": "https://usctrojans.com/news/2026/9/24/no-23-usc-womens-volleyball-whips-up-3-0-sweep-of-wildcats"
+    },
+    {
+      "date": "Sep 26",
+      "dateIso": "2026-09-26",
+      "time": "7:00 p.m. / 5:00 p.m. PT",
+      "opponent": "Illinois",
+      "location": "Away",
+      "result": "L",
+      "score": "0-3",
+      "boxScoreUrl": "https://usctrojans.com/sports/womens-volleyball/stats/2026/illinois/boxscore/35371",
+      "recapUrl": "https://usctrojans.com/news/2026/9/26/no-23-usc-womens-volleyball-falls-to-illinois"
+    }
+  ]
+}

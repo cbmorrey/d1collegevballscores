@@ -1,0 +1,43 @@
+{
+  "cachedAt": "2026-11-18T07:20:52.945351Z",
+  "season": "2026",
+  "team": "Penn State",
+  "startDate": "2026-09-14",
+  "endDate": "2026-09-20",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 15",
+      "dateIso": "2026-09-15",
+      "time": "",
+      "opponent": "Villanova",
+      "location": "Home",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://gopsusports.com/boxscore/19421",
+      "recapUrl": "https://gopsusports.com/news/2026/09/15/nichols-powers-no-9-womens-volleyball-past-villanova-3-1"
+    },
+    {
+      "date": "Sep 18",
+      "dateIso": "2026-09-18",
+      "time": "",
+      "opponent": "South Florida",
+      "location": "Home",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://gopsusports.com/boxscore/19422",
+      "recapUrl": "https://gopsusports.com/news/2026/09/18/no-9-womens-volleyball-sweeps-south-florida-for-fifth-straight-win"
+    },
+    {
+      "date": "Sep 20",
+      "dateIso": "2026-09-20",
+      "time": "",
+      "opponent": "#16 Tennessee",
+      "location": "Home",
+      "result": "L",
+      "score": "1-3",
+      "boxScoreUrl": "https://gopsusports.com/boxscore/19423",
+      "recapUrl": "https://gopsusports.com/news/2026/09/20/errors-prove-costly-as-no-9-womens-volleyball-falls-to-no-16-tennessee-3-1"
+    }
+  ]
+}

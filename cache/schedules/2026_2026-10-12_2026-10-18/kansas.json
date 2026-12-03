@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-10-29T05:57:57.385283Z",
+  "season": "2026",
+  "team": "Kansas",
+  "startDate": "2026-10-12",
+  "endDate": "2026-10-18",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Oct 15",
+      "dateIso": "2026-10-15",
+      "time": "6:30 p.m. CT",
+      "opponent": "Kansas State",
+      "location": "Away",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://kuathletics.com/sports/womens-volleyball/stats/2026/kansas-state/boxscore/20596",
+      "recapUrl": "https://kuathletics.com/news/2026/10/15/womens-volleyball-17-jayhawks-sweep-kansas-state-in-manhattan"
+    },
+    {
+      "date": "Oct 18",
+      "dateIso": "2026-10-18",
+      "time": "12 p.m. CT",
+      "opponent": "#8 Arizona State",
+      "location": "Neutral",
+      "result": "L",
+      "score": "2-3",
+      "boxScoreUrl": "https://kuathletics.com/sports/womens-volleyball/stats/2026/arizona-state/boxscore/20597",
+      "recapUrl": "https://kuathletics.com/news/2026/10/18/womens-volleyball-no-17-kansas-falls-to-no-8-arizona-state-in-five-set-thriller"
+    }
+  ]
+}

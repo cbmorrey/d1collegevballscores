@@ -1,0 +1,43 @@
+{
+  "cachedAt": "2026-11-18T07:20:47.448465Z",
+  "season": "2026",
+  "team": "Nebraska",
+  "startDate": "2026-09-21",
+  "endDate": "2026-09-27",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 23",
+      "dateIso": "2026-09-23",
+      "time": "",
+      "opponent": "Missouri",
+      "location": "Home",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://huskers.com/boxscore/25562",
+      "recapUrl": "https://huskers.com/news/2026/09/23/no-1-huskers-overwhelm-missouri"
+    },
+    {
+      "date": "Sep 25",
+      "dateIso": "2026-09-25",
+      "time": "",
+      "opponent": "Rutgers",
+      "location": "Home",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://huskers.com/boxscore/25136",
+      "recapUrl": "https://huskers.com/news/2026/09/25/huskers-sweep-rutgers-in-big-ten-opener"
+    },
+    {
+      "date": "Sep 26",
+      "dateIso": "2026-09-26",
+      "time": "",
+      "opponent": "Ohio State",
+      "location": "Home",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://huskers.com/boxscore/25135",
+      "recapUrl": "https://huskers.com/news/2026/09/26/no-1-huskers-close-homestand-with-sweep-of-ohio-state"
+    }
+  ]
+}

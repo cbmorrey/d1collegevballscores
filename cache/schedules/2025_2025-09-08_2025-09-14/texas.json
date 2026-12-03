@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-10-29T05:54:37.782061Z",
+  "season": "2025",
+  "team": "Texas",
+  "startDate": "2025-09-08",
+  "endDate": "2025-09-14",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 10",
+      "dateIso": "2025-09-10",
+      "time": "8:00 pm CT",
+      "opponent": "#4 Louisville",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-2",
+      "boxScoreUrl": "https://texassports.com/sports/womens-volleyball/stats/2025/louisville/boxscore/17003",
+      "recapUrl": "https://texassports.com/news/2025/9/10/no-2-volleyball-downs-no-4-louisville-3-2-to-improve-to-5-0"
+    },
+    {
+      "date": "Sep 14",
+      "dateIso": "2025-09-14",
+      "time": "2 pm CT",
+      "opponent": "#9 Arizona State",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://texassports.com/sports/womens-volleyball/stats/2025/arizona-state/boxscore/17004",
+      "recapUrl": "https://texassports.com/news/2025/9/14/no-2-volleyball-sweeps-no-9-asu-for-fifth-ranked-win"
+    }
+  ]
+}

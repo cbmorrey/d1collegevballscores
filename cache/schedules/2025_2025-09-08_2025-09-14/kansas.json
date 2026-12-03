@@ -1,0 +1,43 @@
+{
+  "cachedAt": "2026-10-29T05:54:58.879061Z",
+  "season": "2025",
+  "team": "Kansas",
+  "startDate": "2025-09-08",
+  "endDate": "2025-09-14",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 11",
+      "dateIso": "2025-09-11",
+      "time": "4 p.m. CT",
+      "opponent": "Florida Gulf Coast",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://kuathletics.com/sports/womens-volleyball/stats/2025/florida-gulf-coast/boxscore/20176",
+      "recapUrl": "https://kuathletics.com/news/2025/9/11/womens-volleyball-no-17-kansas-sweeps-fgcu-for-first-three-set-win-of-season"
+    },
+    {
+      "date": "Sep 12",
+      "dateIso": "2025-09-12",
+      "time": "4 p.m. CT",
+      "opponent": "Green Bay",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://kuathletics.com/sports/womens-volleyball/stats/2025/green-bay/boxscore/20177",
+      "recapUrl": "https://kuathletics.com/news/2025/9/12/womens-volleyball-kansas-keeps-rolling-in-vermillion-sweeps-green-bay-3-0"
+    },
+    {
+      "date": "Sep 13",
+      "dateIso": "2025-09-13",
+      "time": "5 p.m. CT",
+      "opponent": "South Dakota",
+      "location": "Away",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://kuathletics.com/sports/womens-volleyball/stats/2025/south-dakota/boxscore/20178",
+      "recapUrl": "https://kuathletics.com/news/2025/9/13/womens-volleyball-no-17-kansas-sweeps-coyote-invitational-wins-all-matches-3-0"
+    }
+  ]
+}

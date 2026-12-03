@@ -1,0 +1,21 @@
+{
+  "cachedAt": "2026-11-21T07:32:32.729644Z",
+  "season": "2026",
+  "team": "TCU",
+  "startDate": "2026-11-16",
+  "endDate": "2026-11-22",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 20",
+      "dateIso": "2026-11-20",
+      "time": "6:30 PM",
+      "opponent": "#8 Arizona State",
+      "location": "Neutral",
+      "result": "L",
+      "score": "0-3",
+      "boxScoreUrl": "https://gofrogs.com/sports/womens-volleyball/stats/2026/arizona-state/boxscore/20186",
+      "recapUrl": "https://gofrogs.com/news/2026/11/20/womens-volleyball-volleyball-falls-to-no-8-arizona-state-in-three"
+    }
+  ]
+}

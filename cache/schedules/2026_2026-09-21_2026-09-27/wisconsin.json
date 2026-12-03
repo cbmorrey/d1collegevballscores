@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-11-18T07:20:50.154189Z",
+  "season": "2026",
+  "team": "Wisconsin",
+  "startDate": "2026-09-21",
+  "endDate": "2026-09-27",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 24",
+      "dateIso": "2026-09-24",
+      "time": "7 PM",
+      "opponent": "#20 Oregon",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://uwbadgers.com/sports/womens-volleyball/stats/2026/oregon/boxscore/17248",
+      "recapUrl": "https://uwbadgers.com/news/2026/9/24/volleyball-no-6-badgers-claw-past-ducks-in-four-sets"
+    },
+    {
+      "date": "Sep 27",
+      "dateIso": "2026-09-27",
+      "time": "3 PM",
+      "opponent": "#10 Purdue",
+      "location": "Away",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://uwbadgers.com/sports/womens-volleyball/stats/2026/purdue/boxscore/17249",
+      "recapUrl": "https://uwbadgers.com/news/2026/9/27/volleyball-no-6-badgers-roll-past-no-10-purdue"
+    }
+  ]
+}

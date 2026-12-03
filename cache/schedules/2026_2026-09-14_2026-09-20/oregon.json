@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-11-18T07:20:54.847488Z",
+  "season": "2026",
+  "team": "Oregon",
+  "startDate": "2026-09-14",
+  "endDate": "2026-09-20",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 17",
+      "dateIso": "2026-09-17",
+      "time": "6:00 PM",
+      "opponent": "Portland State",
+      "location": "Home",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://goducks.com/sports/womens-volleyball/stats/2026/portland-state/boxscore/24486",
+      "recapUrl": "https://goducks.com/news/2026/9/17/womens-volleyball-ducks-sweep-portland-state-at-mka"
+    },
+    {
+      "date": "Sep 20",
+      "dateIso": "2026-09-20",
+      "time": "1:00 PM",
+      "opponent": "Oregon State",
+      "location": "Home",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://goducks.com/sports/womens-volleyball/stats/2026/oregon-state/boxscore/24487",
+      "recapUrl": "https://goducks.com/news/2026/9/20/womens-volleyball-rivalry-sweep-caps-nonconference-slate-for-ducks"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "cachedAt": "2026-11-18T07:20:52.524367Z",
+  "season": "2026",
+  "team": "Tennessee",
+  "startDate": "2026-09-14",
+  "endDate": "2026-09-20",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 15",
+      "dateIso": "2026-09-15",
+      "time": "5:30 p.m. ET",
+      "opponent": "Queens",
+      "location": "Away",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://utsports.com/sports/womens-volleyball/stats/2026/queens/boxscore/30087",
+      "recapUrl": "https://utsports.com/news/2026/9/15/volleyball-16-lady-vols-roll-past-queens-in-three-set-victory"
+    },
+    {
+      "date": "Sep 19",
+      "dateIso": "2026-09-19",
+      "time": "1 p.m. ET",
+      "opponent": "USF",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://utsports.com/sports/womens-volleyball/stats/2026/usf/boxscore/30089",
+      "recapUrl": "https://utsports.com/news/2026/9/19/volleyball-kerrs-double-double-leads-16-lady-vols-to-sweep-over-usf"
+    },
+    {
+      "date": "Sep 20",
+      "dateIso": "2026-09-20",
+      "time": "2 p.m. ET",
+      "opponent": "#9 Penn State",
+      "location": "Away",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://utsports.com/sports/womens-volleyball/stats/2026/penn-state/boxscore/30088",
+      "recapUrl": "https://utsports.com/news/2026/9/20/volleyball-16-lady-vols-take-down-no-9-penn-state-in-four-sets"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-11-21T07:32:25.333490Z",
+  "season": "2026",
+  "team": "BYU",
+  "startDate": "2026-11-16",
+  "endDate": "2026-11-22",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov. 19",
+      "dateIso": "2026-11-19",
+      "time": "6:30 PM MST",
+      "opponent": "Arizona",
+      "location": "Home",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://byucougars.com/boxscore/25248",
+      "recapUrl": "https://byucougars.com/news/2026/11/17/no-10-byu-welomes-arizona-cincinnati-to-provo"
+    },
+    {
+      "date": "Nov. 21",
+      "dateIso": "2026-11-21",
+      "time": "1:00 PM MST",
+      "opponent": "Cincinnati",
+      "location": "Home",
+      "result": "",
+      "score": "",
+      "boxScoreUrl": "",
+      "recapUrl": "https://byucougars.com/news/2026/11/17/no-10-byu-welomes-arizona-cincinnati-to-provo"
+    }
+  ]
+}

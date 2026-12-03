@@ -1,0 +1,21 @@
+{
+  "cachedAt": "2026-11-14T17:49:05.551318Z",
+  "season": "2026",
+  "team": "Oregon",
+  "startDate": "2026-11-09",
+  "endDate": "2026-11-15",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 12",
+      "dateIso": "2026-11-12",
+      "time": "6:00 PM",
+      "opponent": "USC",
+      "location": "Home",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://goducks.com/sports/womens-volleyball/stats/2026/usc/boxscore/24473",
+      "recapUrl": "https://goducks.com/news/2026/11/12/womens-volleyball-efficient-road-sweep-at-usc"
+    }
+  ]
+}

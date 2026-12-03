@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-10-29T05:54:50.826119Z",
+  "season": "2025",
+  "team": "Florida",
+  "startDate": "2025-09-08",
+  "endDate": "2025-09-14",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 9",
+      "dateIso": "2025-09-09",
+      "time": "7 PM",
+      "opponent": "#25 North Carolina",
+      "location": "Away",
+      "result": "L",
+      "score": "0-3",
+      "boxScoreUrl": "https://floridagators.com/sports/womens-volleyball/stats/2025/north-carolina/boxscore/27374",
+      "recapUrl": "https://floridagators.com/news/2025/9/9/no-11-florida-volleyball-falls-to-no-25-north-carolina-in-sec-acc-challenge"
+    },
+    {
+      "date": "Sep 14",
+      "dateIso": "2025-09-14",
+      "time": "1 PM",
+      "opponent": "#20 Baylor",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-2",
+      "boxScoreUrl": "https://floridagators.com/sports/womens-volleyball/stats/2025/baylor/boxscore/27384",
+      "recapUrl": "https://floridagators.com/news/2025/9/14/no-11-gators-bounce-back-with-five-set-win-over-no-20-baylor"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "cachedAt": "2026-10-29T05:57:20.450303Z",
+  "season": "2026",
+  "team": "Texas",
+  "startDate": "2026-10-19",
+  "endDate": "2026-10-25",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Oct 25",
+      "dateIso": "2026-10-25",
+      "time": "12 p.m. CT / 1 p.m. ET",
+      "opponent": "South Carolina",
+      "location": "Away",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://texassports.com/sports/womens-volleyball/stats/2026/south-carolina/boxscore/22704",
+      "recapUrl": "https://texassports.com/news/2026/10/25/no-14-volleyball-earns-sweep-at-south-carolina"
+    }
+  ]
+}

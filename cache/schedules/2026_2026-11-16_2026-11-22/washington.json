@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-11-21T07:32:38.784069Z",
+  "season": "2026",
+  "team": "Washington",
+  "startDate": "2026-11-16",
+  "endDate": "2026-11-22",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 17",
+      "dateIso": "2026-11-17",
+      "time": "6:00 PM",
+      "opponent": "Oregon",
+      "location": "Away",
+      "result": "L",
+      "score": "0-3",
+      "boxScoreUrl": "https://gohuskies.com/sports/womens-volleyball/stats/2026/oregon/boxscore/25303",
+      "recapUrl": "https://gohuskies.com/news/2026/11/17/volleyball-kanouff-shines-but-huskies-fall-at-no-12-oregon"
+    },
+    {
+      "date": "Nov 20",
+      "dateIso": "2026-11-20",
+      "time": "10:00 AM (Approximate)",
+      "opponent": "Maryland",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-2",
+      "boxScoreUrl": "https://gohuskies.com/sports/womens-volleyball/stats/2026/maryland/boxscore/25304",
+      "recapUrl": "https://gohuskies.com/news/2026/11/20/volleyball-huskies-survive-terps-in-five-in-b1g-tourney"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "cachedAt": "2026-11-21T07:32:18.825936Z",
+  "season": "2026",
+  "team": "Louisville",
+  "startDate": "2026-11-16",
+  "endDate": "2026-11-22",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 20",
+      "dateIso": "2026-11-20",
+      "time": "7:00 p.m.",
+      "opponent": "Wake Forest",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://gocards.com/sports/womens-volleyball/stats/2026/wake-forest/boxscore/26433",
+      "recapUrl": "https://gocards.com/news/2026/11/20/womens-volleyball-no-5-louisville-earns-sweep-against-wake-forest"
+    }
+  ]
+}

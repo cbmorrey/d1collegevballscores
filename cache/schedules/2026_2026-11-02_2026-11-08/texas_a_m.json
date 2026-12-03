@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-11-09T05:32:43.573739Z",
+  "season": "2026",
+  "team": "Texas A&M",
+  "startDate": "2026-11-02",
+  "endDate": "2026-11-08",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 6",
+      "dateIso": "2026-11-06",
+      "time": "7:00 PM",
+      "opponent": "#21 Vanderbilt",
+      "location": "Away",
+      "result": "L",
+      "score": "1-3",
+      "boxScoreUrl": "https://12thman.com/boxscore/14998",
+      "recapUrl": "https://12thman.com/news/2026/11/6/no-17-aggies-come-up-short-versus-no-21-vanderbilt-3-1#highlights"
+    },
+    {
+      "date": "Nov 8",
+      "dateIso": "2026-11-08",
+      "time": "2:00 PM",
+      "opponent": "Missouri",
+      "location": "Away",
+      "result": "L",
+      "score": "0-3",
+      "boxScoreUrl": "https://12thman.com/boxscore/14999",
+      "recapUrl": "https://12thman.com/news/2026/11/8/no-17-aggies-drop-3-0-decision-at-missouri#highlights"
+    }
+  ]
+}

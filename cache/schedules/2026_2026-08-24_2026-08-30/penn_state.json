@@ -1,0 +1,43 @@
+{
+  "cachedAt": "2026-10-29T05:56:55.695865Z",
+  "season": "2026",
+  "team": "Penn State",
+  "startDate": "2026-08-24",
+  "endDate": "2026-08-30",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Aug 29",
+      "dateIso": "2026-08-29",
+      "time": "",
+      "opponent": "UConn",
+      "location": "Home",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://gopsusports.com/boxscore/19415",
+      "recapUrl": "https://gopsusports.com/news/2026/08/29/no-10-womens-volleyball-sweeps-uconn-in-season-opener"
+    },
+    {
+      "date": "Aug 30",
+      "dateIso": "2026-08-30",
+      "time": "",
+      "opponent": "High Point",
+      "location": "Home",
+      "result": "W",
+      "score": "3-2",
+      "boxScoreUrl": "https://gopsusports.com/boxscore/19416",
+      "recapUrl": "https://gopsusports.com/news/2026/08/30/no-10-womens-volleyball-survives-upset-bid-from-high-point"
+    },
+    {
+      "date": "Aug 30",
+      "dateIso": "2026-08-30",
+      "time": "",
+      "opponent": "Hofstra",
+      "location": "Home",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://gopsusports.com/boxscore/19417",
+      "recapUrl": "https://gopsusports.com/news/2026/08/31/no-10-womens-volleyball-sweeps-hofstra-to-go-3-0-at-penn-state-invitational"
+    }
+  ]
+}

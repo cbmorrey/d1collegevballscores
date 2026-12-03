@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-10-29T05:57:58.129942Z",
+  "season": "2026",
+  "team": "Minnesota",
+  "startDate": "2026-10-12",
+  "endDate": "2026-10-18",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Oct 16",
+      "dateIso": "2026-10-16",
+      "time": "7:00 PM",
+      "opponent": "Michigan",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://gophersports.com/sports/womens-volleyball/stats/2026/michigan/boxscore/22943",
+      "recapUrl": "https://gophersports.com/news/2026/10/16/volleyball-no-21-minnesota-picks-up-third-consecutive-win-defeating-michigan-in-four"
+    },
+    {
+      "date": "Oct 17",
+      "dateIso": "2026-10-17",
+      "time": "6:00 PM",
+      "opponent": "Maryland",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://gophersports.com/sports/womens-volleyball/stats/2026/maryland/boxscore/22931",
+      "recapUrl": "https://gophersports.com/news/2026/10/17/volleyball-no-21-minnesota-downs-maryland-in-three-sets"
+    }
+  ]
+}

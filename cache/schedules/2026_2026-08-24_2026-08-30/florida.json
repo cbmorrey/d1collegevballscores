@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-10-29T05:57:00.238568Z",
+  "season": "2026",
+  "team": "Florida",
+  "startDate": "2026-08-24",
+  "endDate": "2026-08-30",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Aug 27",
+      "dateIso": "2026-08-27",
+      "time": "8 PM",
+      "opponent": "#1 Nebraska (Exh.)",
+      "location": "Home",
+      "result": "",
+      "score": "",
+      "boxScoreUrl": "",
+      "recapUrl": "https://floridagators.com/news/2026/8/27/volleyball-no-17-gators-make-history-at-spikes-under-the-lights"
+    },
+    {
+      "date": "Aug 30",
+      "dateIso": "2026-08-30",
+      "time": "1 PM",
+      "opponent": "Stony Brook",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://floridagators.com/sports/womens-volleyball/stats/2026/stony-brook/boxscore/28043",
+      "recapUrl": "https://floridagators.com/news/2026/8/30/volleyball-balanced-effort-fuels-no-17-gators-in-season-opening-victory"
+    }
+  ]
+}

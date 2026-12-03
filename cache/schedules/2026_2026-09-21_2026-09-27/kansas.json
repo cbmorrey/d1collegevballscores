@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-11-18T07:20:56.377267Z",
+  "season": "2026",
+  "team": "Kansas",
+  "startDate": "2026-09-21",
+  "endDate": "2026-09-27",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 25",
+      "dateIso": "2026-09-25",
+      "time": "6 p.m. CT",
+      "opponent": "Houston",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://kuathletics.com/sports/womens-volleyball/stats/2026/houston/boxscore/20591",
+      "recapUrl": "https://kuathletics.com/news/2026/9/25/womens-volleyball-no-19-kansas-sweeps-houston-in-big-12-opener"
+    },
+    {
+      "date": "Sep 27",
+      "dateIso": "2026-09-27",
+      "time": "1 p.m. CT",
+      "opponent": "Texas Tech",
+      "location": "Away",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://kuathletics.com/sports/womens-volleyball/stats/2026/texas-tech/boxscore/20592",
+      "recapUrl": "https://kuathletics.com/news/2026/9/27/womens-volleyball-no-19-jayhawks-break-program-record-for-consecutive-set-wins-in-sweep-of-texas-tech"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-10-29T05:57:25.823029Z",
+  "season": "2026",
+  "team": "Texas A&M",
+  "startDate": "2026-10-26",
+  "endDate": "2026-11-01",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Oct 30",
+      "dateIso": "2026-10-30",
+      "time": "6:30 PM",
+      "opponent": "#6 Tennessee",
+      "location": "Home",
+      "result": "",
+      "score": "",
+      "boxScoreUrl": "",
+      "recapUrl": ""
+    },
+    {
+      "date": "Nov 1",
+      "dateIso": "2026-11-01",
+      "time": "12:00 PM",
+      "opponent": "#14 Texas",
+      "location": "Away",
+      "result": "",
+      "score": "",
+      "boxScoreUrl": "",
+      "recapUrl": ""
+    }
+  ]
+}

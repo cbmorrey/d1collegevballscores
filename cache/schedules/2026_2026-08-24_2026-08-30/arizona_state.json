@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-10-29T05:56:57.777675Z",
+  "season": "2026",
+  "team": "Arizona State",
+  "startDate": "2026-08-24",
+  "endDate": "2026-08-30",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Aug 28",
+      "dateIso": "2026-08-28",
+      "time": "",
+      "opponent": "#14 Minnesota",
+      "location": "Home",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://thesundevils.com/boxscore/19062",
+      "recapUrl": "https://thesundevils.com/news/2026/08/29/vajagics-career-high-drives-12-volleyball-to-sweep-over-14-minnesota"
+    },
+    {
+      "date": "Aug 29",
+      "dateIso": "2026-08-29",
+      "time": "",
+      "opponent": "#20 USC",
+      "location": "Home",
+      "result": "L",
+      "score": "0-3",
+      "boxScoreUrl": "https://thesundevils.com/boxscore/19122",
+      "recapUrl": "https://thesundevils.com/news/2026/08/29/12-volleyball-falls-to-20-usc"
+    }
+  ]
+}

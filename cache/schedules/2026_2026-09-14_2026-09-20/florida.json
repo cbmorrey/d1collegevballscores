@@ -1,0 +1,21 @@
+{
+  "cachedAt": "2026-11-18T07:20:49.271515Z",
+  "season": "2026",
+  "team": "Florida",
+  "startDate": "2026-09-14",
+  "endDate": "2026-09-20",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 18",
+      "dateIso": "2026-09-18",
+      "time": "7 PM",
+      "opponent": "Florida State",
+      "location": "Away",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://floridagators.com/sports/womens-volleyball/stats/2026/florida-state/boxscore/28048",
+      "recapUrl": "https://floridagators.com/news/2026/9/18/volleyball-no-10-florida-gets-defensive-in-victory-over-seminoles-on-friday-night"
+    }
+  ]
+}

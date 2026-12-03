@@ -1,0 +1,43 @@
+{
+  "cachedAt": "2026-10-29T05:55:01.572265Z",
+  "season": "2025",
+  "team": "BYU",
+  "startDate": "2025-09-08",
+  "endDate": "2025-09-14",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep. 11",
+      "dateIso": "2025-09-11",
+      "time": "7:00 PM MDT",
+      "opponent": "No. 16 USC",
+      "location": "Home",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://byucougars.com/boxscore/24037",
+      "recapUrl": "https://byucougars.com/news/2025/09/9/no-19-byu-heads-to-los-angeles-for-lmu-invitational"
+    },
+    {
+      "date": "Sep. 12",
+      "dateIso": "2025-09-12",
+      "time": "7:00 PM MDT",
+      "opponent": "LMU",
+      "location": "Away",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://byucougars.com/boxscore/24038",
+      "recapUrl": "https://byucougars.com/news/2025/09/9/no-19-byu-heads-to-los-angeles-for-lmu-invitational"
+    },
+    {
+      "date": "Sep. 13",
+      "dateIso": "2025-09-13",
+      "time": "1:00 PM MDT",
+      "opponent": "Western Michigan",
+      "location": "Home",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://byucougars.com/boxscore/24039",
+      "recapUrl": "https://byucougars.com/news/2025/09/9/no-19-byu-heads-to-los-angeles-for-lmu-invitational"
+    }
+  ]
+}

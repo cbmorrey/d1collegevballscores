@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-11-18T07:20:59.463267Z",
+  "season": "2026",
+  "team": "Creighton",
+  "startDate": "2026-09-21",
+  "endDate": "2026-09-27",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 25",
+      "dateIso": "2026-09-25",
+      "time": "4:00 PM CT",
+      "opponent": "Seton Hall",
+      "location": "Away",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://gocreighton.com/sports/womens-volleyball/stats/2026/seton-hall/boxscore/16851",
+      "recapUrl": "https://gocreighton.com/news/2026/9/25/volleyball-at-seton-hall"
+    },
+    {
+      "date": "Sep 26",
+      "dateIso": "2026-09-26",
+      "time": "6:00 PM CT",
+      "opponent": "St. John's",
+      "location": "Away",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://gocreighton.com/sports/womens-volleyball/stats/2026/st-john-s/boxscore/16852",
+      "recapUrl": "https://gocreighton.com/news/2026/9/26/volleyball-at-st-john-s"
+    }
+  ]
+}

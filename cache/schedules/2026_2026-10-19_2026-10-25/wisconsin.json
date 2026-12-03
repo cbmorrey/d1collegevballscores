@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-10-29T05:57:18.673031Z",
+  "season": "2026",
+  "team": "Wisconsin",
+  "startDate": "2026-10-19",
+  "endDate": "2026-10-25",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Oct 23",
+      "dateIso": "2026-10-23",
+      "time": "8 PM",
+      "opponent": "#21 Washington",
+      "location": "Neutral",
+      "result": "L",
+      "score": "2-3",
+      "boxScoreUrl": "https://uwbadgers.com/sports/womens-volleyball/stats/2026/washington/boxscore/17256",
+      "recapUrl": "https://uwbadgers.com/news/2026/10/23/volleyball-no-6-badgers-fall-in-five-sets-to-no-21-washington"
+    },
+    {
+      "date": "Oct 25",
+      "dateIso": "2026-10-25",
+      "time": "12 PM",
+      "opponent": "Michigan",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://uwbadgers.com/sports/womens-volleyball/stats/2026/michigan/boxscore/17257",
+      "recapUrl": "https://uwbadgers.com/news/2026/10/25/volleyball-no-6-badgers-earn-four-set-win-over-michigan"
+    }
+  ]
+}

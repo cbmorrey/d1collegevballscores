@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-11-15T18:06:55.714594Z",
+  "season": "2026",
+  "team": "Nebraska",
+  "startDate": "2026-11-09",
+  "endDate": "2026-11-15",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 12",
+      "dateIso": "2026-11-12",
+      "time": "",
+      "opponent": "Illinois",
+      "location": "Home",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://huskers.com/boxscore/25128",
+      "recapUrl": "https://huskers.com/news/2026/11/12/huskers-win-outright-big-ten-title-in-sweep-vs-no-25-illinois"
+    },
+    {
+      "date": "Nov 14",
+      "dateIso": "2026-11-14",
+      "time": "",
+      "opponent": "Iowa",
+      "location": "Home",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://huskers.com/boxscore/25127",
+      "recapUrl": "https://huskers.com/news/2026/11/14/no-1-huskers-sweep-iowa-on-senior-day"
+    }
+  ]
+}

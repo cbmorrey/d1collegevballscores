@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-11-18T07:20:54.469492Z",
+  "season": "2026",
+  "team": "Minnesota",
+  "startDate": "2026-09-21",
+  "endDate": "2026-09-27",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 24",
+      "dateIso": "2026-09-24",
+      "time": "7:00 PM",
+      "opponent": "Illinois",
+      "location": "Away",
+      "result": "L",
+      "score": "1-3",
+      "boxScoreUrl": "https://gophersports.com/sports/womens-volleyball/stats/2026/illinois/boxscore/22941",
+      "recapUrl": "https://gophersports.com/news/2026/9/24/volleyball-gophers-drop-big-ten-opener"
+    },
+    {
+      "date": "Sep 26",
+      "dateIso": "2026-09-26",
+      "time": "6:00 PM",
+      "opponent": "#20 Oregon",
+      "location": "Neutral",
+      "result": "L",
+      "score": "1-3",
+      "boxScoreUrl": "https://gophersports.com/sports/womens-volleyball/stats/2026/oregon/boxscore/22938",
+      "recapUrl": "https://gophersports.com/news/2026/9/26/volleyball-no-15-gophers-fall-to-no-20-oregon"
+    }
+  ]
+}

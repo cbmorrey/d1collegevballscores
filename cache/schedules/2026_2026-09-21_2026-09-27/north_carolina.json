@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-11-18T07:20:59.090531Z",
+  "season": "2026",
+  "team": "North Carolina",
+  "startDate": "2026-09-21",
+  "endDate": "2026-09-27",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 25",
+      "dateIso": "2026-09-25",
+      "time": "7:00 PM",
+      "opponent": "NC State",
+      "location": "Away",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://goheels.com/sports/womens-volleyball/stats/2026/nc-state/boxscore/26971",
+      "recapUrl": "https://goheels.com/news/2026/9/25/no-24-volleyball-downs-nc-state-in-four"
+    },
+    {
+      "date": "Sep 27",
+      "dateIso": "2026-09-27",
+      "time": "4:00 PM",
+      "opponent": "Wake Forest",
+      "location": "Away",
+      "result": "W",
+      "score": "3-2",
+      "boxScoreUrl": "https://goheels.com/sports/womens-volleyball/stats/2026/wake-forest/boxscore/26972",
+      "recapUrl": "https://goheels.com/news/2026/9/27/no-24-volleyball-wins-five-set-thriller-at-wake-forest"
+    }
+  ]
+}

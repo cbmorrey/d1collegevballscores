@@ -1,0 +1,21 @@
+{
+  "cachedAt": "2026-10-29T05:57:24.378619Z",
+  "season": "2026",
+  "team": "Texas",
+  "startDate": "2026-10-26",
+  "endDate": "2026-11-01",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Oct 28",
+      "dateIso": "2026-10-28",
+      "time": "7 p.m. CT",
+      "opponent": "Georgia",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://texassports.com/sports/womens-volleyball/stats/2026/georgia/boxscore/22705",
+      "recapUrl": "https://texassports.com/news/2026/10/28/no-14-volleyball-takes-down-georgia-in-straight-set-win"
+    }
+  ]
+}

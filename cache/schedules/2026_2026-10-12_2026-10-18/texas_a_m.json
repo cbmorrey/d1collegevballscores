@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-10-29T05:57:58.147758Z",
+  "season": "2026",
+  "team": "Texas A&M",
+  "startDate": "2026-10-12",
+  "endDate": "2026-10-18",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Oct 16",
+      "dateIso": "2026-10-16",
+      "time": "6:00 PM",
+      "opponent": "#7 Florida",
+      "location": "Home",
+      "result": "L",
+      "score": "1-3",
+      "boxScoreUrl": "https://12thman.com/boxscore/14992",
+      "recapUrl": "https://12thman.com/news/2026/10/16/no-19-aggies-fall-short-in-four-set-battle-with-no-7-florida-3-1#highlights"
+    },
+    {
+      "date": "Oct 18",
+      "dateIso": "2026-10-18",
+      "time": "12:00 PM",
+      "opponent": "Auburn",
+      "location": "Home",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://12thman.com/boxscore/14994",
+      "recapUrl": "https://12thman.com/news/2026/10/18/vb-auburn#highlights"
+    }
+  ]
+}

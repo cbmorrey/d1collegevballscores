@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-11-09T05:32:47.898199Z",
+  "season": "2026",
+  "team": "Indiana",
+  "startDate": "2026-11-02",
+  "endDate": "2026-11-08",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 6",
+      "dateIso": "2026-11-06",
+      "time": "7 p.m.",
+      "opponent": "Iowa",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://iuhoosiers.com/sports/womens-volleyball/stats/2026/iowa/boxscore/28610",
+      "recapUrl": "https://iuhoosiers.com/news/2026/11/6/womens-volleyball-iowa-recap-1"
+    },
+    {
+      "date": "Nov 8",
+      "dateIso": "2026-11-08",
+      "time": "2 p.m.",
+      "opponent": "(RV) Illinois",
+      "location": "Neutral",
+      "result": "L",
+      "score": "0-3",
+      "boxScoreUrl": "https://iuhoosiers.com/sports/womens-volleyball/stats/2026/-rv-illinois/boxscore/28611",
+      "recapUrl": "https://iuhoosiers.com/news/2026/11/8/womens-volleyball-illinois-recap-1"
+    }
+  ]
+}

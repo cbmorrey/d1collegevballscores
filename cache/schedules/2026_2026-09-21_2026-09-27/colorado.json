@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-11-18T07:20:58.400079Z",
+  "season": "2026",
+  "team": "Colorado",
+  "startDate": "2026-09-21",
+  "endDate": "2026-09-27",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 25",
+      "dateIso": "2026-09-25",
+      "time": "7 p.m.",
+      "opponent": "Utah",
+      "location": "Neutral",
+      "result": "L",
+      "score": "0-3",
+      "boxScoreUrl": "https://cubuffs.com/sports/womens-volleyball/stats/2026/utah/boxscore/18011",
+      "recapUrl": "https://cubuffs.com/news/2026/9/25/volleyball-colorado-falls-to-utah-in-conference-opener"
+    },
+    {
+      "date": "Sep 27",
+      "dateIso": "2026-09-27",
+      "time": "1 p.m.",
+      "opponent": "Arizona",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-2",
+      "boxScoreUrl": "https://cubuffs.com/sports/womens-volleyball/stats/2026/arizona/boxscore/18012",
+      "recapUrl": "https://cubuffs.com/news/2026/9/27/volleyball-colorado-fights-through-five-takes-down-arizona"
+    }
+  ]
+}

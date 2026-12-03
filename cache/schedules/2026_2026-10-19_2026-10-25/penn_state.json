@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-10-29T05:57:20.268409Z",
+  "season": "2026",
+  "team": "Penn State",
+  "startDate": "2026-10-19",
+  "endDate": "2026-10-25",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Oct 23",
+      "dateIso": "2026-10-23",
+      "time": "",
+      "opponent": "#10 Oregon",
+      "location": "Home",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://gopsusports.com/boxscore/19432",
+      "recapUrl": "https://gopsusports.com/news/2026/10/24/martin-powers-no-16-penn-state-to-3-1-win-over-no-10-oregon"
+    },
+    {
+      "date": "Oct 25",
+      "dateIso": "2026-10-25",
+      "time": "",
+      "opponent": "#18 Indiana",
+      "location": "Away",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://gopsusports.com/boxscore/19433",
+      "recapUrl": ""
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "cachedAt": "2026-11-14T17:48:54.107291Z",
+  "season": "2026",
+  "team": "Pittsburgh",
+  "startDate": "2026-11-09",
+  "endDate": "2026-11-15",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 11",
+      "dateIso": "2026-11-11",
+      "time": "7 PM",
+      "opponent": "Notre Dame",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://pittsburghpanthers.com/sports/womens-volleyball/stats/2026/notre-dame/boxscore/15274",
+      "recapUrl": "https://pittsburghpanthers.com/news/2026/11/11/volleyball-no-2-pitt-defends-victory-heights-in-sweep-of-notre-dame"
+    }
+  ]
+}

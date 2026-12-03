@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-11-09T05:32:26.461808Z",
+  "season": "2026",
+  "team": "Pittsburgh",
+  "startDate": "2026-11-02",
+  "endDate": "2026-11-08",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 6",
+      "dateIso": "2026-11-06",
+      "time": "7 PM",
+      "opponent": "Duke",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://pittsburghpanthers.com/sports/womens-volleyball/stats/2026/duke/boxscore/15272",
+      "recapUrl": "https://pittsburghpanthers.com/news/2026/11/6/volleyball-no-2-pitt-wins-eighth-straight-sweeps-aside-upstart-duke"
+    },
+    {
+      "date": "Nov 8",
+      "dateIso": "2026-11-08",
+      "time": "1 PM",
+      "opponent": "North Carolina",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://pittsburghpanthers.com/sports/womens-volleyball/stats/2026/north-carolina/boxscore/15273",
+      "recapUrl": "https://pittsburghpanthers.com/news/2026/11/8/volleyball-no-2-pitt-dismantles-no-20-north-carolina-in-sweep"
+    }
+  ]
+}

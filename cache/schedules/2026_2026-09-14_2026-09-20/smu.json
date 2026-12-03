@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-11-18T07:20:47.178133Z",
+  "season": "2026",
+  "team": "SMU",
+  "startDate": "2026-09-14",
+  "endDate": "2026-09-20",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 17",
+      "dateIso": "2026-09-17",
+      "time": "6:30pm CT",
+      "opponent": "Rice",
+      "location": "Home",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://smumustangs.com/sports/womens-volleyball/stats/2026/rice/boxscore/14556",
+      "recapUrl": "https://smumustangs.com/news/2026/9/17/volleyball-no-5-smu-sweeps-rice-in-fort-worth"
+    },
+    {
+      "date": "Sep 19",
+      "dateIso": "2026-09-19",
+      "time": "1pm CT",
+      "opponent": "Yale",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://smumustangs.com/sports/womens-volleyball/stats/2026/yale/boxscore/14557",
+      "recapUrl": "https://smumustangs.com/news/2026/9/19/no-5-smu-sweeps-yale-in-final-non-conference-match"
+    }
+  ]
+}

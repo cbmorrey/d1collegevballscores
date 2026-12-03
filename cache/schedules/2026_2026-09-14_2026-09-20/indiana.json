@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-11-18T07:20:54.784024Z",
+  "season": "2026",
+  "team": "Indiana",
+  "startDate": "2026-09-14",
+  "endDate": "2026-09-20",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 18",
+      "dateIso": "2026-09-18",
+      "time": "6 p.m.",
+      "opponent": "Coastal Carolina",
+      "location": "Away",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://iuhoosiers.com/sports/womens-volleyball/stats/2026/coastal-carolina/boxscore/28598",
+      "recapUrl": "https://iuhoosiers.com/news/2026/9/18/womens-volleyball-coastal-carolina-recap-1"
+    },
+    {
+      "date": "Sep 19",
+      "dateIso": "2026-09-19",
+      "time": "2 p.m.",
+      "opponent": "NC State",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://iuhoosiers.com/sports/womens-volleyball/stats/2026/nc-state/boxscore/28599",
+      "recapUrl": "https://iuhoosiers.com/news/2026/9/19/womens-volleyball-nc-state-recap-1"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-11-09T05:32:25.390787Z",
+  "season": "2026",
+  "team": "Nebraska",
+  "startDate": "2026-11-02",
+  "endDate": "2026-11-08",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 7",
+      "dateIso": "2026-11-07",
+      "time": "",
+      "opponent": "Oregon",
+      "location": "Away",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://huskers.com/boxscore/25154",
+      "recapUrl": "https://huskers.com/news/2026/11/8/murray-no-1-huskers-silence-no-12-ducks-on-saturday"
+    },
+    {
+      "date": "Nov 8",
+      "dateIso": "2026-11-08",
+      "time": "",
+      "opponent": "Washington",
+      "location": "Away",
+      "result": "W",
+      "score": "3-0 W, 3-0",
+      "boxScoreUrl": "https://huskers.com/boxscore/25155",
+      "recapUrl": "https://huskers.com/news/2026/11/9/huskers-clinch-share-of-big-ten-title-at-no-18-washington"
+    }
+  ]
+}

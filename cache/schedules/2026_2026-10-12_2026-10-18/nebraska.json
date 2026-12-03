@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-10-29T05:57:54.175606Z",
+  "season": "2026",
+  "team": "Nebraska",
+  "startDate": "2026-10-12",
+  "endDate": "2026-10-18",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Oct 15",
+      "dateIso": "2026-10-15",
+      "time": "",
+      "opponent": "Northwestern",
+      "location": "Away",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://huskers.com/boxscore/25149",
+      "recapUrl": "https://huskers.com/news/2026/10/16/no-1-nebraska-tames-wildcats-on-thursday"
+    },
+    {
+      "date": "Oct 17",
+      "dateIso": "2026-10-17",
+      "time": "",
+      "opponent": "Purdue",
+      "location": "Home",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://huskers.com/boxscore/25131",
+      "recapUrl": "https://huskers.com/news/2026/10/17/balanced-attack-leads-no-1-huskers-past-no-13-purdue1"
+    }
+  ]
+}

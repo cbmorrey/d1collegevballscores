@@ -1,0 +1,188 @@
+{
+  "cachedAt": "2026-11-03T08:21:47.122542Z",
+  "season": "2026",
+  "week": "week-10",
+  "isFinal": true,
+  "data": {
+    "pollTitle": "Nov. 2 AVCA-Taraflex Division I WVB Poll",
+    "weekStartDate": "2026-10-26",
+    "weekEndDate": "2026-11-01",
+    "rankings": [
+      {
+        "rank": 1,
+        "team": "Nebraska",
+        "record": "23-0",
+        "points": 1575,
+        "prev": 1
+      },
+      {
+        "rank": 2,
+        "team": "Pittsburgh",
+        "record": "21-1",
+        "points": 1512,
+        "prev": 2
+      },
+      {
+        "rank": 3,
+        "team": "Louisville",
+        "record": "22-2",
+        "points": 1442,
+        "prev": 3
+      },
+      {
+        "rank": 4,
+        "team": "Florida",
+        "record": "19-2",
+        "points": 1379,
+        "prev": 4
+      },
+      {
+        "rank": 5,
+        "team": "SMU",
+        "record": "18-4",
+        "points": 1292,
+        "prev": 5
+      },
+      {
+        "rank": 6,
+        "team": "Kentucky",
+        "record": "16-5",
+        "points": 1209,
+        "prev": 7
+      },
+      {
+        "rank": 7,
+        "team": "Wisconsin",
+        "record": "16-6",
+        "points": 1191,
+        "prev": 8
+      },
+      {
+        "rank": 8,
+        "team": "BYU",
+        "record": "18-1",
+        "points": 1133,
+        "prev": 9
+      },
+      {
+        "rank": 9,
+        "team": "Arizona State",
+        "record": "18-4",
+        "points": 1041,
+        "prev": 10
+      },
+      {
+        "rank": 10,
+        "team": "Tennessee",
+        "record": "16-5",
+        "points": 916,
+        "prev": 6
+      },
+      {
+        "rank": 11,
+        "team": "Penn State",
+        "record": "17-5",
+        "points": 901,
+        "prev": 13
+      },
+      {
+        "rank": 12,
+        "team": "Oregon",
+        "record": "19-3",
+        "points": 884,
+        "prev": 12
+      },
+      {
+        "rank": 13,
+        "team": "Texas",
+        "record": "12-7",
+        "points": 825,
+        "prev": 14
+      },
+      {
+        "rank": 14,
+        "team": "Purdue",
+        "record": "14-7",
+        "points": 767,
+        "prev": 11
+      },
+      {
+        "rank": 15,
+        "team": "Kansas",
+        "record": "16-5",
+        "points": 704,
+        "prev": 15
+      },
+      {
+        "rank": 16,
+        "team": "TCU",
+        "record": "17-5",
+        "points": 649,
+        "prev": 16
+      },
+      {
+        "rank": 17,
+        "team": "Texas A&M",
+        "record": "14-9",
+        "points": 582,
+        "prev": 17
+      },
+      {
+        "rank": 18,
+        "team": "Washington",
+        "record": "17-4",
+        "points": 429,
+        "prev": 20
+      },
+      {
+        "rank": 19,
+        "team": "Minnesota",
+        "record": "14-6",
+        "points": 405,
+        "prev": 21
+      },
+      {
+        "rank": 20,
+        "team": "North Carolina",
+        "record": "16-4",
+        "points": 355,
+        "prev": 22
+      },
+      {
+        "rank": 21,
+        "team": "Indiana",
+        "record": "13-8",
+        "points": 291,
+        "prev": 19
+      },
+      {
+        "rank": 21,
+        "team": "Vanderbilt",
+        "record": "17-3",
+        "points": 291,
+        "prev": 23
+      },
+      {
+        "rank": 23,
+        "team": "Stanford",
+        "record": "14-8",
+        "points": 278,
+        "prev": 18
+      },
+      {
+        "rank": 24,
+        "team": "Baylor",
+        "record": "13-7",
+        "points": 123,
+        "prev": 24
+      },
+      {
+        "rank": 25,
+        "team": "Colorado",
+        "record": "16-5",
+        "points": 85,
+        "prev": null
+      }
+    ]
+  }
+}

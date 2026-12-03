@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-10-29T05:57:17.633129Z",
+  "season": "2026",
+  "team": "Kentucky",
+  "startDate": "2026-10-19",
+  "endDate": "2026-10-25",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Oct 21",
+      "dateIso": "2026-10-21",
+      "time": "",
+      "opponent": "Tennessee",
+      "location": "Away",
+      "result": "L",
+      "score": "3-2",
+      "boxScoreUrl": "https://ukathletics.com/boxscore/tennessee-58/",
+      "recapUrl": "https://ukathletics.com/news/2026/10/21/no-3-kentucky-reverse-swept-by-no-9-tennessee/"
+    },
+    {
+      "date": "Oct 25",
+      "dateIso": "2026-10-25",
+      "time": "",
+      "opponent": "Texas A&M",
+      "location": "Neutral",
+      "result": "L",
+      "score": "3-0",
+      "boxScoreUrl": "https://ukathletics.com/boxscore/texas-am-42/",
+      "recapUrl": "https://ukathletics.com/news/2026/10/25/no-19-texas-am-snaps-no-4-kentuckys-home-court-winning-streak/"
+    }
+  ]
+}

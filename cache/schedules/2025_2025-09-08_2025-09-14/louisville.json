@@ -1,0 +1,54 @@
+{
+  "cachedAt": "2026-10-29T05:54:40.462471Z",
+  "season": "2025",
+  "team": "Louisville",
+  "startDate": "2025-09-08",
+  "endDate": "2025-09-14",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 10",
+      "dateIso": "2025-09-10",
+      "time": "9:00 p.m.",
+      "opponent": "Texas",
+      "location": "Neutral",
+      "result": "L",
+      "score": "2-3",
+      "boxScoreUrl": "https://gocards.com/sports/womens-volleyball/stats/2025/texas/boxscore/25735",
+      "recapUrl": "https://gocards.com/news/2025/9/10/womens-volleyball-no-4-cards-fall-to-no-2-texas-in-five-setter"
+    },
+    {
+      "date": "Sep 12",
+      "dateIso": "2025-09-12",
+      "time": "9:00 p.m.",
+      "opponent": "Creighton",
+      "location": "Away",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://gocards.com/sports/womens-volleyball/stats/2025/creighton/boxscore/25737",
+      "recapUrl": "https://gocards.com/news/2025/9/12/womens-volleyball-no-4-cardinals-beat-no-18-creighton-3-1"
+    },
+    {
+      "date": "Sep 13",
+      "dateIso": "2025-09-13",
+      "time": "7:30 p.m.",
+      "opponent": "University of Northern Iowa",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://gocards.com/sports/womens-volleyball/stats/2025/university-of-northern-iowa/boxscore/25738",
+      "recapUrl": "https://gocards.com/news/2025/9/13/womens-volleyball-no-4-cardinals-beat-northern-iowa-3-1"
+    },
+    {
+      "date": "Sep 14",
+      "dateIso": "2025-09-14",
+      "time": "1:00 p.m.",
+      "opponent": "Rice",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://gocards.com/sports/womens-volleyball/stats/2025/rice/boxscore/25739",
+      "recapUrl": "https://gocards.com/news/2025/9/14/womens-volleyball-no-4-cards-take-down-rice-to-win-bluejay-invitational"
+    }
+  ]
+}

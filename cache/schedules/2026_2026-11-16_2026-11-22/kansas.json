@@ -1,0 +1,21 @@
+{
+  "cachedAt": "2026-11-21T07:32:31.454531Z",
+  "season": "2026",
+  "team": "Kansas",
+  "startDate": "2026-11-16",
+  "endDate": "2026-11-22",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 20",
+      "dateIso": "2026-11-20",
+      "time": "7:30 p.m. CT",
+      "opponent": "West Virginia",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://kuathletics.com/sports/womens-volleyball/stats/2026/west-virginia/boxscore/20606",
+      "recapUrl": "https://kuathletics.com/news/2026/11/20/womens-volleyball-no-16-jayhawks-sweep-west-virginia-on-senior-night"
+    }
+  ]
+}

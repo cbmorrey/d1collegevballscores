@@ -1,0 +1,43 @@
+{
+  "cachedAt": "2026-11-18T07:20:57.581359Z",
+  "season": "2026",
+  "team": "Southern California",
+  "startDate": "2026-09-14",
+  "endDate": "2026-09-20",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 18",
+      "dateIso": "2026-09-18",
+      "time": "7:00 p.m. PT",
+      "opponent": "UC Davis",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://usctrojans.com/sports/womens-volleyball/stats/2026/uc-davis/boxscore/35367",
+      "recapUrl": "https://usctrojans.com/news/2026/9/18/no-19-usc-womens-volleyball-collects-four-set-win-over-uc-davis"
+    },
+    {
+      "date": "Sep 19",
+      "dateIso": "2026-09-19",
+      "time": "7:00 p.m. PT",
+      "opponent": "Pepperdine",
+      "location": "Neutral",
+      "result": "L",
+      "score": "0-3",
+      "boxScoreUrl": "https://usctrojans.com/sports/womens-volleyball/stats/2026/pepperdine/boxscore/35368",
+      "recapUrl": "https://usctrojans.com/news/2026/9/19/no-19-usc-womens-volleyball-falls-to-pepperdine"
+    },
+    {
+      "date": "Sep 20",
+      "dateIso": "2026-09-20",
+      "time": "2:00 p.m. PT",
+      "opponent": "UC Santa Barbara",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://usctrojans.com/sports/womens-volleyball/stats/2026/uc-santa-barbara/boxscore/35369",
+      "recapUrl": "https://usctrojans.com/news/2026/9/20/no-19-usc-womens-volleyball-grabs-straight-set-win-over-gauchos"
+    }
+  ]
+}

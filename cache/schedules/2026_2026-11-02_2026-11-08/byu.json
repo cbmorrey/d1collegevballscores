@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-11-09T05:32:32.857772Z",
+  "season": "2026",
+  "team": "BYU",
+  "startDate": "2026-11-02",
+  "endDate": "2026-11-08",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov. 5",
+      "dateIso": "2026-11-05",
+      "time": "7:00 PM MST",
+      "opponent": "#25 Colorado",
+      "location": "Away",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://byucougars.com/boxscore/25244",
+      "recapUrl": "https://byucougars.com/news/2026/11/3/no-8-byu-visits-no-25-colorado-iowa-state"
+    },
+    {
+      "date": "Nov. 7",
+      "dateIso": "2026-11-07",
+      "time": "1:00 PM MST",
+      "opponent": "Iowa State",
+      "location": "Away",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://byucougars.com/boxscore/25245",
+      "recapUrl": "https://byucougars.com/news/2026/11/3/no-8-byu-visits-no-25-colorado-iowa-state"
+    }
+  ]
+}

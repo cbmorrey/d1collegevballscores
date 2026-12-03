@@ -1,0 +1,717 @@
+{
+  "generatedAt": "2026-12-03T07:42:42.491903Z",
+  "seasons": [
+    {
+      "value": "2026",
+      "label": "2026 Season"
+    },
+    {
+      "value": "2025",
+      "label": "2025 Season"
+    },
+    {
+      "value": "2024",
+      "label": "2024 Season"
+    },
+    {
+      "value": "2023",
+      "label": "2023 Season"
+    },
+    {
+      "value": "2022",
+      "label": "2022 Season"
+    }
+  ],
+  "weeksBySeason": {
+    "2026": [
+      {
+        "value": "preseason",
+        "label": "Preseason (Aug. 10)",
+        "baseLabel": "Preseason",
+        "pollDate": "Aug. 10",
+        "cached": true,
+        "bundleReady": true
+      },
+      {
+        "value": "week-1",
+        "label": "Week 1 (Aug. 31)",
+        "baseLabel": "Week 1",
+        "pollDate": "Aug. 31",
+        "cached": true,
+        "bundleReady": false
+      },
+      {
+        "value": "week-2",
+        "label": "Week 2",
+        "baseLabel": "Week 2",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      },
+      {
+        "value": "week-3",
+        "label": "Week 3",
+        "baseLabel": "Week 3",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      },
+      {
+        "value": "week-4",
+        "label": "Week 4 (Sept. 21)",
+        "baseLabel": "Week 4",
+        "pollDate": "Sept. 21",
+        "cached": true,
+        "bundleReady": true
+      },
+      {
+        "value": "week-5",
+        "label": "Week 5",
+        "baseLabel": "Week 5",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      },
+      {
+        "value": "week-6",
+        "label": "Week 6",
+        "baseLabel": "Week 6",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      },
+      {
+        "value": "week-7",
+        "label": "Week 7",
+        "baseLabel": "Week 7",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      },
+      {
+        "value": "week-8",
+        "label": "Week 8 (Oct. 19)",
+        "baseLabel": "Week 8",
+        "pollDate": "Oct. 19",
+        "cached": true,
+        "bundleReady": true
+      },
+      {
+        "value": "week-9",
+        "label": "Week 9 (Oct. 26)",
+        "baseLabel": "Week 9",
+        "pollDate": "Oct. 26",
+        "cached": true,
+        "bundleReady": true
+      },
+      {
+        "value": "week-10",
+        "label": "Week 10 (Nov. 2)",
+        "baseLabel": "Week 10",
+        "pollDate": "Nov. 2",
+        "cached": true,
+        "bundleReady": true
+      },
+      {
+        "value": "week-11",
+        "label": "Week 11 (Nov. 9)",
+        "baseLabel": "Week 11",
+        "pollDate": "Nov. 9",
+        "cached": true,
+        "bundleReady": true
+      },
+      {
+        "value": "week-12",
+        "label": "Week 12 (Nov. 16)",
+        "baseLabel": "Week 12",
+        "pollDate": "Nov. 16",
+        "cached": true,
+        "bundleReady": true
+      },
+      {
+        "value": "week-13",
+        "label": "Week 13 (Nov. 23)",
+        "baseLabel": "Week 13",
+        "pollDate": "Nov. 23",
+        "cached": true,
+        "bundleReady": true
+      },
+      {
+        "value": "week-14",
+        "label": "Week 14 (Nov. 30)",
+        "baseLabel": "Week 14",
+        "pollDate": "Nov. 30",
+        "cached": true,
+        "bundleReady": true
+      },
+      {
+        "value": "week-15",
+        "label": "Week 15",
+        "baseLabel": "Week 15",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      },
+      {
+        "value": "final",
+        "label": "Final",
+        "baseLabel": "Final",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      }
+    ],
+    "2025": [
+      {
+        "value": "preseason",
+        "label": "Preseason",
+        "baseLabel": "Preseason",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      },
+      {
+        "value": "week-1",
+        "label": "Week 1",
+        "baseLabel": "Week 1",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      },
+      {
+        "value": "week-2",
+        "label": "Week 2 (Sept. 8)",
+        "baseLabel": "Week 2",
+        "pollDate": "Sept. 8",
+        "cached": true,
+        "bundleReady": false
+      },
+      {
+        "value": "week-3",
+        "label": "Week 3",
+        "baseLabel": "Week 3",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      },
+      {
+        "value": "week-4",
+        "label": "Week 4",
+        "baseLabel": "Week 4",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      },
+      {
+        "value": "week-5",
+        "label": "Week 5",
+        "baseLabel": "Week 5",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      },
+      {
+        "value": "week-6",
+        "label": "Week 6",
+        "baseLabel": "Week 6",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      },
+      {
+        "value": "week-7",
+        "label": "Week 7",
+        "baseLabel": "Week 7",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      },
+      {
+        "value": "week-8",
+        "label": "Week 8",
+        "baseLabel": "Week 8",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      },
+      {
+        "value": "week-9",
+        "label": "Week 9",
+        "baseLabel": "Week 9",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      },
+      {
+        "value": "week-10",
+        "label": "Week 10",
+        "baseLabel": "Week 10",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      },
+      {
+        "value": "week-11",
+        "label": "Week 11",
+        "baseLabel": "Week 11",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      },
+      {
+        "value": "week-12",
+        "label": "Week 12",
+        "baseLabel": "Week 12",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      },
+      {
+        "value": "week-13",
+        "label": "Week 13",
+        "baseLabel": "Week 13",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      },
+      {
+        "value": "week-14",
+        "label": "Week 14",
+        "baseLabel": "Week 14",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      },
+      {
+        "value": "week-15",
+        "label": "Week 15",
+        "baseLabel": "Week 15",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      },
+      {
+        "value": "final",
+        "label": "Final",
+        "baseLabel": "Final",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      }
+    ],
+    "2024": [
+      {
+        "value": "preseason",
+        "label": "Preseason",
+        "baseLabel": "Preseason",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      },
+      {
+        "value": "week-1",
+        "label": "Week 1",
+        "baseLabel": "Week 1",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      },
+      {
+        "value": "week-2",
+        "label": "Week 2",
+        "baseLabel": "Week 2",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      },
+      {
+        "value": "week-3",
+        "label": "Week 3",
+        "baseLabel": "Week 3",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      },
+      {
+        "value": "week-4",
+        "label": "Week 4",
+        "baseLabel": "Week 4",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      },
+      {
+        "value": "week-5",
+        "label": "Week 5",
+        "baseLabel": "Week 5",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      },
+      {
+        "value": "week-6",
+        "label": "Week 6",
+        "baseLabel": "Week 6",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      },
+      {
+        "value": "week-7",
+        "label": "Week 7",
+        "baseLabel": "Week 7",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      },
+      {
+        "value": "week-8",
+        "label": "Week 8",
+        "baseLabel": "Week 8",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      },
+      {
+        "value": "week-9",
+        "label": "Week 9",
+        "baseLabel": "Week 9",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      },
+      {
+        "value": "week-10",
+        "label": "Week 10",
+        "baseLabel": "Week 10",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      },
+      {
+        "value": "week-11",
+        "label": "Week 11",
+        "baseLabel": "Week 11",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      },
+      {
+        "value": "week-12",
+        "label": "Week 12",
+        "baseLabel": "Week 12",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      },
+      {
+        "value": "week-13",
+        "label": "Week 13",
+        "baseLabel": "Week 13",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      },
+      {
+        "value": "week-14",
+        "label": "Week 14",
+        "baseLabel": "Week 14",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      },
+      {
+        "value": "week-15",
+        "label": "Week 15",
+        "baseLabel": "Week 15",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      },
+      {
+        "value": "final",
+        "label": "Final",
+        "baseLabel": "Final",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      }
+    ],
+    "2023": [
+      {
+        "value": "preseason",
+        "label": "Preseason",
+        "baseLabel": "Preseason",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      },
+      {
+        "value": "week-1",
+        "label": "Week 1",
+        "baseLabel": "Week 1",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      },
+      {
+        "value": "week-2",
+        "label": "Week 2",
+        "baseLabel": "Week 2",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      },
+      {
+        "value": "week-3",
+        "label": "Week 3",
+        "baseLabel": "Week 3",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      },
+      {
+        "value": "week-4",
+        "label": "Week 4",
+        "baseLabel": "Week 4",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      },
+      {
+        "value": "week-5",
+        "label": "Week 5",
+        "baseLabel": "Week 5",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      },
+      {
+        "value": "week-6",
+        "label": "Week 6",
+        "baseLabel": "Week 6",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      },
+      {
+        "value": "week-7",
+        "label": "Week 7",
+        "baseLabel": "Week 7",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      },
+      {
+        "value": "week-8",
+        "label": "Week 8",
+        "baseLabel": "Week 8",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      },
+      {
+        "value": "week-9",
+        "label": "Week 9",
+        "baseLabel": "Week 9",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      },
+      {
+        "value": "week-10",
+        "label": "Week 10",
+        "baseLabel": "Week 10",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      },
+      {
+        "value": "week-11",
+        "label": "Week 11",
+        "baseLabel": "Week 11",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      },
+      {
+        "value": "week-12",
+        "label": "Week 12",
+        "baseLabel": "Week 12",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      },
+      {
+        "value": "week-13",
+        "label": "Week 13",
+        "baseLabel": "Week 13",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      },
+      {
+        "value": "week-14",
+        "label": "Week 14",
+        "baseLabel": "Week 14",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      },
+      {
+        "value": "week-15",
+        "label": "Week 15",
+        "baseLabel": "Week 15",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      },
+      {
+        "value": "final",
+        "label": "Final",
+        "baseLabel": "Final",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      }
+    ],
+    "2022": [
+      {
+        "value": "preseason",
+        "label": "Preseason",
+        "baseLabel": "Preseason",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      },
+      {
+        "value": "week-1",
+        "label": "Week 1",
+        "baseLabel": "Week 1",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      },
+      {
+        "value": "week-2",
+        "label": "Week 2",
+        "baseLabel": "Week 2",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      },
+      {
+        "value": "week-3",
+        "label": "Week 3",
+        "baseLabel": "Week 3",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      },
+      {
+        "value": "week-4",
+        "label": "Week 4",
+        "baseLabel": "Week 4",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      },
+      {
+        "value": "week-5",
+        "label": "Week 5",
+        "baseLabel": "Week 5",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      },
+      {
+        "value": "week-6",
+        "label": "Week 6",
+        "baseLabel": "Week 6",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      },
+      {
+        "value": "week-7",
+        "label": "Week 7",
+        "baseLabel": "Week 7",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      },
+      {
+        "value": "week-8",
+        "label": "Week 8",
+        "baseLabel": "Week 8",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      },
+      {
+        "value": "week-9",
+        "label": "Week 9",
+        "baseLabel": "Week 9",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      },
+      {
+        "value": "week-10",
+        "label": "Week 10",
+        "baseLabel": "Week 10",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      },
+      {
+        "value": "week-11",
+        "label": "Week 11",
+        "baseLabel": "Week 11",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      },
+      {
+        "value": "week-12",
+        "label": "Week 12",
+        "baseLabel": "Week 12",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      },
+      {
+        "value": "week-13",
+        "label": "Week 13",
+        "baseLabel": "Week 13",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      },
+      {
+        "value": "week-14",
+        "label": "Week 14",
+        "baseLabel": "Week 14",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      },
+      {
+        "value": "week-15",
+        "label": "Week 15",
+        "baseLabel": "Week 15",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      },
+      {
+        "value": "final",
+        "label": "Final",
+        "baseLabel": "Final",
+        "pollDate": null,
+        "cached": false,
+        "bundleReady": false
+      }
+    ]
+  }
+}

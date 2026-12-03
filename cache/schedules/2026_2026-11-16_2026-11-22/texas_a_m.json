@@ -1,0 +1,21 @@
+{
+  "cachedAt": "2026-11-21T07:32:35.262039Z",
+  "season": "2026",
+  "team": "Texas A&M",
+  "startDate": "2026-11-16",
+  "endDate": "2026-11-22",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 21",
+      "dateIso": "2026-11-21",
+      "time": "4:00 PM",
+      "opponent": "LSU",
+      "location": "Home",
+      "result": "",
+      "score": "",
+      "boxScoreUrl": "",
+      "recapUrl": ""
+    }
+  ]
+}

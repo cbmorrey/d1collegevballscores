@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-11-09T05:32:45.845370Z",
+  "season": "2026",
+  "team": "Minnesota",
+  "startDate": "2026-11-02",
+  "endDate": "2026-11-08",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 6",
+      "dateIso": "2026-11-06",
+      "time": "6:00 PM",
+      "opponent": "#16 Penn State",
+      "location": "Neutral",
+      "result": "L",
+      "score": "1-3",
+      "boxScoreUrl": "https://gophersports.com/sports/womens-volleyball/stats/2026/penn-state/boxscore/22937",
+      "recapUrl": "https://gophersports.com/news/2026/11/6/volleyball-no-19-minnesota-falls-no-11-penn-state-in-four"
+    },
+    {
+      "date": "Nov 8",
+      "dateIso": "2026-11-08",
+      "time": "2:00 PM",
+      "opponent": "Iowa",
+      "location": "Away",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://gophersports.com/sports/womens-volleyball/stats/2026/iowa/boxscore/22928",
+      "recapUrl": "https://gophersports.com/news/2026/11/8/volleyball-no-19-minnesota-sweeps-iowa-on-the-road"
+    }
+  ]
+}

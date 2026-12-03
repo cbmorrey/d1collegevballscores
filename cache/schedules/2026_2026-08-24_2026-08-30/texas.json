@@ -1,0 +1,43 @@
+{
+  "cachedAt": "2026-10-29T05:56:51.678429Z",
+  "season": "2026",
+  "team": "Texas",
+  "startDate": "2026-08-24",
+  "endDate": "2026-08-30",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Aug 24",
+      "dateIso": "2026-08-24",
+      "time": "7 p.m. CT",
+      "opponent": "RV Marquette",
+      "location": "Home",
+      "result": "W",
+      "score": "3-2",
+      "boxScoreUrl": "https://texassports.com/sports/womens-volleyball/stats/2026/marquette/boxscore/22689",
+      "recapUrl": "https://texassports.com/news/2026/8/24/no-2-volleyball-tops-marquette-in-avca-first-serve-finale"
+    },
+    {
+      "date": "Aug 29",
+      "dateIso": "2026-08-29",
+      "time": "9 p.m. CT / 7 p.m. PT",
+      "opponent": "#18 TCU",
+      "location": "Home",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://texassports.com/sports/womens-volleyball/stats/2026/tcu/boxscore/22690",
+      "recapUrl": "https://texassports.com/news/2026/8/30/no-2-volleyball-sweeps-no-18-tcu-in-players-era-showcase"
+    },
+    {
+      "date": "Aug 30",
+      "dateIso": "2026-08-30",
+      "time": "2:30 p.m. CT / 12:30 p.m. PT",
+      "opponent": "#1 Nebraska",
+      "location": "Home",
+      "result": "L",
+      "score": "0-3",
+      "boxScoreUrl": "https://texassports.com/sports/womens-volleyball/stats/2026/nebraska/boxscore/22691",
+      "recapUrl": "https://texassports.com/news/2026/8/30/no-2-volleyball-falls-to-no-1-nebraska-at-players-era-showcase"
+    }
+  ]
+}

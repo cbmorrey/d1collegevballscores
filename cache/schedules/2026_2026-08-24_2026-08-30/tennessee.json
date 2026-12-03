@@ -1,0 +1,43 @@
+{
+  "cachedAt": "2026-10-29T05:57:03.726934Z",
+  "season": "2026",
+  "team": "Tennessee",
+  "startDate": "2026-08-24",
+  "endDate": "2026-08-30",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Aug 28",
+      "dateIso": "2026-08-28",
+      "time": "7 p.m. ET",
+      "opponent": "Colgate",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://utsports.com/sports/womens-volleyball/stats/2026/colgate/boxscore/30083",
+      "recapUrl": "https://utsports.com/news/2026/8/28/volleyball-record-breaking-crowd-spurs-22-lady-vols-to-season-opening-sweep-over-colgate"
+    },
+    {
+      "date": "Aug 29",
+      "dateIso": "2026-08-29",
+      "time": "1 p.m. ET",
+      "opponent": "Morehead State",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://utsports.com/sports/womens-volleyball/stats/2026/morehead-state/boxscore/30084",
+      "recapUrl": "https://utsports.com/news/2026/8/29/volleyball-williams-dostic-combine-for-22-kills-in-saturday-sweep-over-morehead-state"
+    },
+    {
+      "date": "Aug 29",
+      "dateIso": "2026-08-29",
+      "time": "6 p.m. ET",
+      "opponent": "Fairfield",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://utsports.com/sports/womens-volleyball/stats/2026/fairfield/boxscore/30085",
+      "recapUrl": "https://utsports.com/news/2026/8/29/volleyball-22-lady-vols-cap-opening-weekend-with-win-over-fairfield"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-10-29T05:57:56.492439Z",
+  "season": "2026",
+  "team": "TCU",
+  "startDate": "2026-10-12",
+  "endDate": "2026-10-18",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Oct 16",
+      "dateIso": "2026-10-16",
+      "time": "6:30 PM",
+      "opponent": "Texas Tech",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://gofrogs.com/sports/womens-volleyball/stats/2026/texas-tech/boxscore/20177",
+      "recapUrl": "https://gofrogs.com/news/2026/10/16/womens-volleyball-no-10-volleyball-sweeps-texas-tech"
+    },
+    {
+      "date": "Oct 18",
+      "dateIso": "2026-10-18",
+      "time": "2 PM",
+      "opponent": "Baylor",
+      "location": "Neutral",
+      "result": "L",
+      "score": "0-3",
+      "boxScoreUrl": "https://gofrogs.com/sports/womens-volleyball/stats/2026/baylor/boxscore/20178",
+      "recapUrl": "https://gofrogs.com/news/2026/10/18/womens-volleyball-volleyball-falls-to-baylor-in-three-sets"
+    }
+  ]
+}

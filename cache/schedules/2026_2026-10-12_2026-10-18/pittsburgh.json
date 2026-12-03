@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-10-29T05:57:53.678431Z",
+  "season": "2026",
+  "team": "Pittsburgh",
+  "startDate": "2026-10-12",
+  "endDate": "2026-10-18",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Oct 16",
+      "dateIso": "2026-10-16",
+      "time": "7 PM",
+      "opponent": "Florida State",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://pittsburghpanthers.com/sports/womens-volleyball/stats/2026/florida-state/boxscore/15266",
+      "recapUrl": "https://pittsburghpanthers.com/news/2026/10/16/volleyball-no-2-pitt-remains-unblemished-in-victory-heights-with-sweep-of-florida-state"
+    },
+    {
+      "date": "Oct 18",
+      "dateIso": "2026-10-18",
+      "time": "12 PM",
+      "opponent": "Miami",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://pittsburghpanthers.com/sports/womens-volleyball/stats/2026/miami/boxscore/15267",
+      "recapUrl": "https://pittsburghpanthers.com/news/2026/10/18/volleyball-babcock-bayless-bring-firepower-in-sweep-of-miami"
+    }
+  ]
+}

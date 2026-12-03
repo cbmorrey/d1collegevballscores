@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-11-09T05:32:40.881958Z",
+  "season": "2026",
+  "team": "Kansas",
+  "startDate": "2026-11-02",
+  "endDate": "2026-11-08",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 5",
+      "dateIso": "2026-11-05",
+      "time": "6 p.m. CT",
+      "opponent": "#24 Baylor",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://kuathletics.com/sports/womens-volleyball/stats/2026/baylor/boxscore/20602",
+      "recapUrl": "https://kuathletics.com/news/2026/11/5/womens-volleyball-no-15-jayhawks-sweep-no-24-baylor"
+    },
+    {
+      "date": "Nov 8",
+      "dateIso": "2026-11-08",
+      "time": "1 p.m. CT",
+      "opponent": "Cincinnati",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://kuathletics.com/sports/womens-volleyball/stats/2026/cincinnati/boxscore/20603",
+      "recapUrl": "https://kuathletics.com/news/2026/11/8/womens-volleyball-no-15-jayhawks-defeat-cincinnati-in-straight-sets"
+    }
+  ]
+}

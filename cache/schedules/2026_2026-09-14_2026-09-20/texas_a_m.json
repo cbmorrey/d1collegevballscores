@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-11-18T07:20:55.843417Z",
+  "season": "2026",
+  "team": "Texas A&M",
+  "startDate": "2026-09-14",
+  "endDate": "2026-09-20",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 15",
+      "dateIso": "2026-09-15",
+      "time": "6:00 PM",
+      "opponent": "SFA",
+      "location": "Home",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://12thman.com/boxscore/14981",
+      "recapUrl": "https://12thman.com/news/2026/09/15/no-15-volleyball-sweeps-sfa-for-fifth-win-3-0#highlights"
+    },
+    {
+      "date": "Sep 20",
+      "dateIso": "2026-09-20",
+      "time": "4:00 PM",
+      "opponent": "#20 Creighton",
+      "location": "Away",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://12thman.com/boxscore/14983",
+      "recapUrl": "https://12thman.com/news/2026/09/20/no-15-volleyball-downs-no-20-creighton-3-1#highlights"
+    }
+  ]
+}

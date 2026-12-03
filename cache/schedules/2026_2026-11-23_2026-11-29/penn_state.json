@@ -1,0 +1,21 @@
+{
+  "cachedAt": "2026-12-01T16:38:27.075306Z",
+  "season": "2026",
+  "team": "Penn State",
+  "startDate": "2026-11-23",
+  "endDate": "2026-11-29",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 24",
+      "dateIso": "2026-11-24",
+      "time": "",
+      "opponent": "#8 Wisconsin",
+      "location": "Home",
+      "result": "L",
+      "score": "1-3",
+      "boxScoreUrl": "https://gopsusports.com/boxscore/20520",
+      "recapUrl": "https://gopsusports.com/news/2026/11/24/no-7-womens-volleyball-drops-b1g-semifinal-to-no-8-wisconsin"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "cachedAt": "2026-10-29T05:56:55.411393Z",
+  "season": "2026",
+  "team": "Purdue",
+  "startDate": "2026-08-24",
+  "endDate": "2026-08-30",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Aug 28",
+      "dateIso": "2026-08-28",
+      "time": "",
+      "opponent": "Creighton",
+      "location": "Home",
+      "result": "L",
+      "score": "2-3",
+      "boxScoreUrl": "https://purduesports.com/boxscore/16786",
+      "recapUrl": "https://purduesports.com/news/2026/08/29/boilermakers-fall-in-5"
+    }
+  ]
+}

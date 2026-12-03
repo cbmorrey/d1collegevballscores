@@ -1,0 +1,43 @@
+{
+  "cachedAt": "2026-11-18T07:20:53.023252Z",
+  "season": "2026",
+  "team": "Stanford",
+  "startDate": "2026-09-14",
+  "endDate": "2026-09-20",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 17",
+      "dateIso": "2026-09-17",
+      "time": "2:30 PM",
+      "opponent": "#12 Arizona State",
+      "location": "Neutral",
+      "result": "L",
+      "score": "0-3",
+      "boxScoreUrl": "https://gostanford.com/boxscore/27593",
+      "recapUrl": "https://gostanford.com/news/2026/09/17/stanford-falls-in-top-15-battle"
+    },
+    {
+      "date": "Sep 18",
+      "dateIso": "2026-09-18",
+      "time": "2:30 PM",
+      "opponent": "Santa Clara",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://gostanford.com/boxscore/27594",
+      "recapUrl": "https://gostanford.com/news/2026/09/18/card-defeats-santa-clara-in-slo-classic"
+    },
+    {
+      "date": "Sep 20",
+      "dateIso": "2026-09-20",
+      "time": "3:00 PM",
+      "opponent": "Cal Poly",
+      "location": "Away",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://gostanford.com/boxscore/27595",
+      "recapUrl": "https://gostanford.com/news/2026/09/20/stanford-downs-cal-poly"
+    }
+  ]
+}

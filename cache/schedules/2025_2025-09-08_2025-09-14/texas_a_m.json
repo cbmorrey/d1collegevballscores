@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-10-29T05:54:46.226531Z",
+  "season": "2025",
+  "team": "Texas A&M",
+  "startDate": "2025-09-08",
+  "endDate": "2025-09-14",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 9",
+      "dateIso": "2025-09-09",
+      "time": "6:00 PM",
+      "opponent": "#10 SMU",
+      "location": "Away",
+      "result": "L",
+      "score": "0-3",
+      "boxScoreUrl": "https://12thman.com/boxscore/15010",
+      "recapUrl": "https://12thman.com/news/2025/09/9/no-8-aggies-drop-first-match-of-season-at-no-10-smu-3-0"
+    },
+    {
+      "date": "Sep 10",
+      "dateIso": "2025-09-10",
+      "time": "6:30 PM",
+      "opponent": "#15 TCU",
+      "location": "Away",
+      "result": "L",
+      "score": "2-3",
+      "boxScoreUrl": "https://12thman.com/boxscore/15011",
+      "recapUrl": "https://12thman.com/news/2025/09/10/no-8-aggies-fall-in-five-set-battle-at-no-15-tcu-3-2"
+    }
+  ]
+}

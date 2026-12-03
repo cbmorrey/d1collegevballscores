@@ -1,0 +1,206 @@
+{
+    "schools": {
+        "Alabama": {
+            "domain": "rolltide.com",
+            "scheduleUrl": "https://rolltide.com/sports/womens-volleyball/schedule"
+        },
+        "Arizona": {
+            "domain": "arizonawildcats.com",
+            "scheduleUrl": "https://arizonawildcats.com/sports/womens-volleyball/schedule"
+        },
+        "Arkansas": {
+            "domain": "arkansasrazorbacks.com",
+            "scheduleUrl": "https://arkansasrazorbacks.com/sports/womens-volleyball/schedule"
+        },
+        "BYU": {
+            "domain": "byucougars.com",
+            "scheduleUrl": "https://byucougars.com/sports/womens-volleyball/schedule/season"
+        },
+        "Baylor": {
+            "domain": "baylorbears.com",
+            "scheduleUrl": "https://baylorbears.com/sports/womens-volleyball/schedule"
+        },
+        "Cincinnati": {
+            "domain": "gobearcats.com",
+            "scheduleUrl": "https://gobearcats.com/sports/womens-volleyball/schedule"
+        },
+        "Creighton": {
+            "domain": "gocreighton.com",
+            "scheduleUrl": "https://gocreighton.com/sports/womens-volleyball/schedule"
+        },
+        "Florida": {
+            "domain": "floridagators.com",
+            "scheduleUrl": "https://floridagators.com/sports/womens-volleyball/schedule"
+        },
+        "Georgia Tech": {
+            "domain": "ramblinwreck.com",
+            "scheduleUrl": "https://ramblinwreck.com/sports/w-volley/schedule/season",
+            "seasonFormat": "YYYY-YY"
+        },
+        "Gonzaga": {
+            "domain": "gonzagabulldogs.com",
+            "scheduleUrl": "https://gonzagabulldogs.com/sports/womens-volleyball/schedule"
+        },
+        "Houston": {
+            "domain": "uhcougars.com",
+            "scheduleUrl": "https://uhcougars.com/sports/womens-volleyball/schedule"
+        },
+        "Illinois": {
+            "domain": "fightingillini.com",
+            "scheduleUrl": "https://fightingillini.com/sports/womens-volleyball/schedule"
+        },
+        "Kansas": {
+            "domain": "kuathletics.com",
+            "scheduleUrl": "https://kuathletics.com/sports/womens-volleyball/schedule"
+        },
+        "Kentucky": {
+            "domain": "ukathletics.com",
+            "scheduleUrl": "https://ukathletics.com/sports/wvball/schedule/season"
+        },
+        "Long Beach State": {
+            "domain": "longbeachstate.com",
+            "scheduleUrl": "https://longbeachstate.com/sports/womens-volleyball/schedule"
+        },
+        "Louisville": {
+            "domain": "gocards.com",
+            "scheduleUrl": "https://gocards.com/sports/womens-volleyball/schedule"
+        },
+        "LSU": {
+            "domain": "lsusports.net",
+            "scheduleUrl": "https://lsusports.net/sports/w-volley/schedule"
+        },
+        "Michigan": {
+            "domain": "mgoblue.com",
+            "scheduleUrl": "https://mgoblue.com/sports/womens-volleyball/schedule"
+        },
+        "Minnesota": {
+            "domain": "gophersports.com",
+            "scheduleUrl": "https://gophersports.com/sports/womens-volleyball/schedule"
+        },
+        "Missouri": {
+            "domain": "mutigers.com",
+            "scheduleUrl": "https://mutigers.com/sports/womens-volleyball/schedule"
+        },
+        "Nebraska": {
+            "domain": "huskers.com",
+            "scheduleUrl": "https://huskers.com/sports/volleyball/schedule/season"
+        },
+        "Ohio State": {
+            "domain": "ohiostatebuckeyes.com",
+            "scheduleUrl": "https://ohiostatebuckeyes.com/sports/womens-volleyball/schedule"
+        },
+        "Oregon": {
+            "domain": "goducks.com",
+            "scheduleUrl": "https://goducks.com/sports/womens-volleyball/schedule"
+        },
+        "Penn State": {
+            "domain": "gopsusports.com",
+            "scheduleUrl": "https://gopsusports.com/sports/womens-volleyball/schedule/season"
+        },
+        "Pepperdine": {
+            "domain": "pepperdinewaves.com",
+            "scheduleUrl": "https://pepperdinewaves.com/sports/womens-volleyball/schedule"
+        },
+        "Pittsburgh": {
+            "domain": "pittsburghpanthers.com",
+            "scheduleUrl": "https://pittsburghpanthers.com/sports/womens-volleyball/schedule"
+        },
+        "Purdue": {
+            "domain": "purduesports.com",
+            "scheduleUrl": "https://purduesports.com/sports/volleyball/schedule/season"
+        },
+        "San Diego": {
+            "domain": "toreroathletics.com",
+            "scheduleUrl": "https://toreroathletics.com/sports/womens-volleyball/schedule"
+        },
+        "San Jose State": {
+            "domain": "sjsuspartans.com",
+            "scheduleUrl": "https://sjsuspartans.com/sports/womens-volleyball/schedule"
+        },
+        "South Carolina": {
+            "domain": "gamecocksonline.com",
+            "scheduleUrl": "https://gamecocksonline.com/sports/womens-volleyball/schedule"
+        },
+        "Stanford": {
+            "domain": "gostanford.com",
+            "scheduleUrl": "https://gostanford.com/sports/womens-volleyball/schedule/season"
+        },
+        "Tennessee": {
+            "domain": "utsports.com",
+            "scheduleUrl": "https://utsports.com/sports/womens-volleyball/schedule"
+        },
+        "Texas": {
+            "domain": "texassports.com",
+            "scheduleUrl": "https://texassports.com/sports/womens-volleyball/schedule"
+        },
+        "Texas A&M": {
+            "domain": "12thman.com",
+            "scheduleUrl": "https://12thman.com/sports/volleyball/schedule/season"
+        },
+        "UCF": {
+            "domain": "ucfknights.com",
+            "scheduleUrl": "https://ucfknights.com/sports/womens-volleyball/schedule"
+        },
+        "UCLA": {
+            "domain": "uclabruins.com",
+            "scheduleUrl": "https://uclabruins.com/sports/womens-volleyball/schedule/season"
+        },
+        "Utah": {
+            "domain": "utahutes.com",
+            "scheduleUrl": "https://utahutes.com/sports/womens-volleyball/schedule"
+        },
+        "Washington": {
+            "domain": "gohuskies.com",
+            "scheduleUrl": "https://gohuskies.com/sports/womens-volleyball/schedule"
+        },
+        "Arizona State": {
+            "domain": "thesundevils.com",
+            "scheduleUrl": "https://thesundevils.com/sports/volleyball/schedule/season"
+        },
+        "Dayton": {
+            "domain": "daytonflyers.com",
+            "scheduleUrl": "https://daytonflyers.com/sports/womens-volleyball/schedule"
+        },
+        "SMU": {
+            "domain": "smumustangs.com",
+            "scheduleUrl": "https://smumustangs.com/sports/womens-volleyball/schedule"
+        },
+        "Southern California": {
+            "domain": "usctrojans.com",
+            "scheduleUrl": "https://usctrojans.com/sports/womens-volleyball/schedule"
+        },
+        "TCU": {
+            "domain": "gofrogs.com",
+            "scheduleUrl": "https://gofrogs.com/sports/womens-volleyball/schedule"
+        },
+        "Wisconsin": {
+            "domain": "uwbadgers.com",
+            "scheduleUrl": "https://uwbadgers.com/sports/womens-volleyball/schedule"
+        },
+        "Cal Poly": {
+            "domain": "gopoly.com",
+            "scheduleUrl": "https://gopoly.com/sports/womens-volleyball/schedule"
+        },
+        "Colorado": {
+            "domain": "cubuffs.com",
+            "scheduleUrl": "https://cubuffs.com/sports/womens-volleyball/schedule"
+        },
+        "Indiana": {
+            "domain": "iuhoosiers.com",
+            "scheduleUrl": "https://iuhoosiers.com/sports/womens-volleyball/schedule"
+        },
+        "Iowa State": {
+            "domain": "cyclones.com",
+            "scheduleUrl": "https://cyclones.com/sports/womens-volleyball/schedule"
+        },
+        "Miami": {
+            "domain": "miamihurricanes.com",
+            "scheduleUrl": "https://miamihurricanes.com/sports/wvball/schedule/season",
+            "seasonFormat": "YYYY-YY"
+        },
+        "North Carolina": {
+            "domain": "goheels.com",
+            "scheduleUrl": "https://goheels.com/sports/womens-volleyball/schedule"
+        }
+    }
+}

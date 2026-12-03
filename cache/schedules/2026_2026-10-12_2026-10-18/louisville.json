@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-10-29T05:57:54.126080Z",
+  "season": "2026",
+  "team": "Louisville",
+  "startDate": "2026-10-12",
+  "endDate": "2026-10-18",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Oct 16",
+      "dateIso": "2026-10-16",
+      "time": "7:00 p.m.",
+      "opponent": "Duke",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://gocards.com/sports/womens-volleyball/stats/2026/duke/boxscore/26423",
+      "recapUrl": "https://gocards.com/news/2026/10/16/womens-volleyball-no-3-cards-sweep-duke-to-stay-undefeated-in-acc-play"
+    },
+    {
+      "date": "Oct 18",
+      "dateIso": "2026-10-18",
+      "time": "1:00 p.m.",
+      "opponent": "#23 North Carolina",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://gocards.com/sports/womens-volleyball/stats/2026/-23-north-carolina/boxscore/26424",
+      "recapUrl": "https://gocards.com/news/2026/10/18/womens-volleyball-no-3-cards-earn-three-set-victory-against-no-23-north-carolina"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-10-29T05:57:58.032530Z",
+  "season": "2026",
+  "team": "Indiana",
+  "startDate": "2026-10-12",
+  "endDate": "2026-10-18",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Oct 16",
+      "dateIso": "2026-10-16",
+      "time": "9 p.m.",
+      "opponent": "#11 Oregon",
+      "location": "Away",
+      "result": "L",
+      "score": "2-3",
+      "boxScoreUrl": "https://iuhoosiers.com/sports/womens-volleyball/stats/2026/-11-oregon/boxscore/28604",
+      "recapUrl": "https://iuhoosiers.com/news/2026/10/16/womens-volleyball-oregon-recap-1"
+    },
+    {
+      "date": "Oct 18",
+      "dateIso": "2026-10-18",
+      "time": "5 p.m.",
+      "opponent": "#20 Washington",
+      "location": "Away",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://iuhoosiers.com/sports/womens-volleyball/stats/2026/-20-washington/boxscore/28605",
+      "recapUrl": "https://iuhoosiers.com/news/2026/10/18/womens-volleyball-washington-recap-1"
+    }
+  ]
+}

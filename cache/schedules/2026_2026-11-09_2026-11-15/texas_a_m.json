@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-11-16T06:35:55.363749Z",
+  "season": "2026",
+  "team": "Texas A&M",
+  "startDate": "2026-11-09",
+  "endDate": "2026-11-15",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 13",
+      "dateIso": "2026-11-13",
+      "time": "6:30 PM",
+      "opponent": "LSU",
+      "location": "Home",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://12thman.com/boxscore/15001",
+      "recapUrl": "https://12thman.com/news/2026/11/13/sharps-error-free-evening-ensures-sweep-of-lsu-3-0#highlights"
+    },
+    {
+      "date": "Nov 15",
+      "dateIso": "2026-11-15",
+      "time": "12:00 PM",
+      "opponent": "Ole Miss",
+      "location": "Home",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://12thman.com/boxscore/15000",
+      "recapUrl": "https://12thman.com/news/2026/11/15/no-21-aggies-sweep-ole-miss-to-close-regular-season-3-0#highlights"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "cachedAt": "2026-12-01T16:38:33.684242Z",
+  "season": "2026",
+  "team": "Purdue",
+  "startDate": "2026-11-23",
+  "endDate": "2026-11-29",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 24",
+      "dateIso": "2026-11-24",
+      "time": "",
+      "opponent": "Nebraska",
+      "location": "Home",
+      "result": "L",
+      "score": "1-3",
+      "boxScoreUrl": "https://purduesports.com/boxscore/17357",
+      "recapUrl": "https://purduesports.com/news/2026/11/24/125-purdue-falls-to-11-nebraska-in-four-frames"
+    }
+  ]
+}

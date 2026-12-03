@@ -1,0 +1,21 @@
+{
+  "cachedAt": "2026-11-14T17:49:07.774176Z",
+  "season": "2026",
+  "team": "Kansas",
+  "startDate": "2026-11-09",
+  "endDate": "2026-11-15",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 12",
+      "dateIso": "2026-11-12",
+      "time": "8 p.m. CT",
+      "opponent": "Colorado",
+      "location": "Away",
+      "result": "L",
+      "score": "0-3",
+      "boxScoreUrl": "https://kuathletics.com/sports/womens-volleyball/stats/2026/colorado/boxscore/20604",
+      "recapUrl": "https://kuathletics.com/news/2026/11/12/womens-volleyball-jayhawks-come-up-short-in-loss-to-colorado"
+    }
+  ]
+}

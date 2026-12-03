@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-10-29T05:57:04.195512Z",
+  "season": "2026",
+  "team": "BYU",
+  "startDate": "2026-08-24",
+  "endDate": "2026-08-30",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Aug. 28",
+      "dateIso": "2026-08-28",
+      "time": "12:00 PM MDT",
+      "opponent": "Florida State",
+      "location": "Home",
+      "result": "W",
+      "score": "3-2",
+      "boxScoreUrl": "https://byucougars.com/boxscore/25274",
+      "recapUrl": "https://byucougars.com/news/2026/08/26/no-24-byu-opens-season-at-fgcu-invitational"
+    },
+    {
+      "date": "Aug. 29",
+      "dateIso": "2026-08-29",
+      "time": "3:00 PM MDT",
+      "opponent": "Florida Gulf Coast",
+      "location": "Away",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://byucougars.com/boxscore/25273",
+      "recapUrl": "https://byucougars.com/news/2026/08/26/no-24-byu-opens-season-at-fgcu-invitational"
+    }
+  ]
+}

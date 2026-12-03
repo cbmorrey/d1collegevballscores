@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-10-29T05:57:23.280307Z",
+  "season": "2026",
+  "team": "Purdue",
+  "startDate": "2026-10-26",
+  "endDate": "2026-11-01",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Oct 29",
+      "dateIso": "2026-10-29",
+      "time": "",
+      "opponent": "Rutgers",
+      "location": "Home",
+      "result": "",
+      "score": "",
+      "boxScoreUrl": "",
+      "recapUrl": ""
+    },
+    {
+      "date": "Oct 31",
+      "dateIso": "2026-10-31",
+      "time": "",
+      "opponent": "Penn State",
+      "location": "Away",
+      "result": "",
+      "score": "",
+      "boxScoreUrl": "",
+      "recapUrl": ""
+    }
+  ]
+}

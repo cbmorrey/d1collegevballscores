@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-10-29T05:57:01.165712Z",
+  "season": "2026",
+  "team": "Southern California",
+  "startDate": "2026-08-24",
+  "endDate": "2026-08-30",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Aug 29",
+      "dateIso": "2026-08-29",
+      "time": "2:00 p.m. CT / 12:00 p.m. PT",
+      "opponent": "#12 Arizona State",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://usctrojans.com/sports/womens-volleyball/stats/2026/arizona-state/boxscore/35328",
+      "recapUrl": "https://usctrojans.com/news/2026/8/29/no-20-usc-womens-volleyball-sweeps-no-12-sun-devils-in-season-opener"
+    },
+    {
+      "date": "Aug 30",
+      "dateIso": "2026-08-30",
+      "time": "12:00 p.m. CT / 10:00 a.m. PT",
+      "opponent": "#13 Creighton",
+      "location": "Neutral",
+      "result": "L",
+      "score": "1-3",
+      "boxScoreUrl": "https://usctrojans.com/sports/womens-volleyball/stats/2026/creighton/boxscore/35329",
+      "recapUrl": "https://usctrojans.com/news/2026/8/30/no-20-usc-womens-volleyball-falls-to-no-13-creighton-in-four"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-11-15T18:06:57.627917Z",
+  "season": "2026",
+  "team": "BYU",
+  "startDate": "2026-11-09",
+  "endDate": "2026-11-15",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov. 12",
+      "dateIso": "2026-11-12",
+      "time": "6:00 PM MST",
+      "opponent": "#23 Baylor",
+      "location": "Away",
+      "result": "L",
+      "score": "1-3",
+      "boxScoreUrl": "https://byucougars.com/boxscore/25246",
+      "recapUrl": "https://byucougars.com/news/2026/11/10/no-7-byu-visits-no-23-baylor-hosts-texas-tech"
+    },
+    {
+      "date": "Nov. 14",
+      "dateIso": "2026-11-14",
+      "time": "2:00 PM MST",
+      "opponent": "Texas Tech",
+      "location": "Home",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://byucougars.com/boxscore/25247",
+      "recapUrl": "https://byucougars.com/news/2026/11/10/no-7-byu-visits-no-23-baylor-hosts-texas-tech"
+    }
+  ]
+}

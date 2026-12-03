@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-11-21T07:32:20.485798Z",
+  "season": "2026",
+  "team": "Penn State",
+  "startDate": "2026-11-16",
+  "endDate": "2026-11-22",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 17",
+      "dateIso": "2026-11-17",
+      "time": "",
+      "opponent": "Rutgers",
+      "location": "Home",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://gopsusports.com/boxscore/19440",
+      "recapUrl": "https://gopsusports.com/news/2026/11/17/no-7-womens-volleyball-sweeps-rutgers-in-regular-season-finale"
+    },
+    {
+      "date": "Nov 22",
+      "dateIso": "2026-11-22",
+      "time": "",
+      "opponent": "B1G Quarterfinal",
+      "location": "Home",
+      "result": "",
+      "score": "",
+      "boxScoreUrl": "",
+      "recapUrl": ""
+    }
+  ]
+}

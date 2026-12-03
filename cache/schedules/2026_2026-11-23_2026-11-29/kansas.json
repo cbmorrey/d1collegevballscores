@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-12-01T16:38:37.509111Z",
+  "season": "2026",
+  "team": "Kansas",
+  "startDate": "2026-11-23",
+  "endDate": "2026-11-29",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 25",
+      "dateIso": "2026-11-25",
+      "time": "7 p.m. CT",
+      "opponent": "Arizona",
+      "location": "Away",
+      "result": "W",
+      "score": "3-2",
+      "boxScoreUrl": "https://kuathletics.com/sports/womens-volleyball/stats/2026/arizona/boxscore/20607",
+      "recapUrl": "https://kuathletics.com/news/2026/11/25/womens-volleyball-kansas-battles-to-five-set-win-over-arizona"
+    },
+    {
+      "date": "Nov 27",
+      "dateIso": "2026-11-27",
+      "time": "8 p.m. CT",
+      "opponent": "Arizona State",
+      "location": "Away",
+      "result": "L",
+      "score": "2-3",
+      "boxScoreUrl": "https://kuathletics.com/sports/womens-volleyball/stats/2026/arizona-state/boxscore/20608",
+      "recapUrl": "https://kuathletics.com/news/2026/11/27/womens-volleyball-no-16-kansas-falls-to-no-9-arizona-state-in-five-set-thriller"
+    }
+  ]
+}

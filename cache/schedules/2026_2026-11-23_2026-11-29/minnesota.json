@@ -1,0 +1,21 @@
+{
+  "cachedAt": "2026-12-01T16:38:39.605304Z",
+  "season": "2026",
+  "team": "Minnesota",
+  "startDate": "2026-11-23",
+  "endDate": "2026-11-29",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 28",
+      "dateIso": "2026-11-28",
+      "time": "1:00 PM",
+      "opponent": "High Point",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://gophersports.com/sports/womens-volleyball/stats/2026/high-point/boxscore/22952",
+      "recapUrl": "https://gophersports.com/news/2026/11/28/volleyball-no-18-minnesota-defeats-high-point-on-senior-day"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-10-29T05:57:25.124359Z",
+  "season": "2026",
+  "team": "Baylor",
+  "startDate": "2026-10-19",
+  "endDate": "2026-10-25",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Oct 23",
+      "dateIso": "2026-10-23",
+      "time": "7 p.m.",
+      "opponent": "Houston",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-2",
+      "boxScoreUrl": "https://baylorbears.com/sports/womens-volleyball/stats/2026/houston/boxscore/29808",
+      "recapUrl": "https://baylorbears.com/news/2026/10/23/volleyball-no-24-baylor-vb-clips-houston-for-ryan-mcguyres-250th-win"
+    },
+    {
+      "date": "Oct 25",
+      "dateIso": "2026-10-25",
+      "time": "2 p.m.",
+      "opponent": "#17 Kansas",
+      "location": "Neutral",
+      "result": "L",
+      "score": "2-3",
+      "boxScoreUrl": "https://baylorbears.com/sports/womens-volleyball/stats/2026/kansas/boxscore/29809",
+      "recapUrl": "https://baylorbears.com/news/2026/10/25/volleyball-no-24-vb-drops-five-set-thriller-to-no-17-kansas"
+    }
+  ]
+}

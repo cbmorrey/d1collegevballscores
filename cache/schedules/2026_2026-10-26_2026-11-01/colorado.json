@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-11-03T08:15:49.441348Z",
+  "season": "2026",
+  "team": "Colorado",
+  "startDate": "2026-10-26",
+  "endDate": "2026-11-01",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Oct 29",
+      "dateIso": "2026-10-29",
+      "time": "7 p.m.",
+      "opponent": "Cincinnati",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-2",
+      "boxScoreUrl": "https://cubuffs.com/sports/womens-volleyball/stats/2026/cincinnati/boxscore/18021",
+      "recapUrl": "https://cubuffs.com/news/2026/10/29/volleyball-colorado-fights-through-five-to-take-down-cincinnati"
+    },
+    {
+      "date": "Nov 1",
+      "dateIso": "2026-11-01",
+      "time": "1 p.m.",
+      "opponent": "Texas Tech",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://cubuffs.com/sports/womens-volleyball/stats/2026/texas-tech/boxscore/18022",
+      "recapUrl": "https://cubuffs.com/news/2026/11/1/volleyball-buffaloes-sweep-texas-tech-in-straight-sets"
+    }
+  ]
+}

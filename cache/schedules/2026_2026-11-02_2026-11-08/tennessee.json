@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-11-09T05:32:35.080740Z",
+  "season": "2026",
+  "team": "Tennessee",
+  "startDate": "2026-11-02",
+  "endDate": "2026-11-08",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 6",
+      "dateIso": "2026-11-06",
+      "time": "6:30 p.m. ET",
+      "opponent": "Mississippi State",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://utsports.com/sports/womens-volleyball/stats/2026/mississippi-state/boxscore/30061",
+      "recapUrl": "https://utsports.com/news/2026/11/6/volleyball-10-lady-vols-post-13th-sweep-of-the-season-in-win-over-mississippi-state"
+    },
+    {
+      "date": "Nov 8",
+      "dateIso": "2026-11-08",
+      "time": "2 p.m. ET",
+      "opponent": "Alabama",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://utsports.com/sports/womens-volleyball/stats/2026/alabama/boxscore/30062",
+      "recapUrl": "https://utsports.com/news/2026/11/8/volleyball-10-lady-vols-deliver-senior-day-sweep-against-alabama"
+    }
+  ]
+}

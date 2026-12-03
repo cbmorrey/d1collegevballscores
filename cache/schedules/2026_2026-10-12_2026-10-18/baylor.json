@@ -1,0 +1,21 @@
+{
+  "cachedAt": "2026-10-29T05:57:59.041379Z",
+  "season": "2026",
+  "team": "Baylor",
+  "startDate": "2026-10-12",
+  "endDate": "2026-10-18",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Oct 18",
+      "dateIso": "2026-10-18",
+      "time": "2 p.m.",
+      "opponent": "#10 TCU",
+      "location": "Away",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://baylorbears.com/sports/womens-volleyball/stats/2026/tcu/boxscore/29807",
+      "recapUrl": ""
+    }
+  ]
+}

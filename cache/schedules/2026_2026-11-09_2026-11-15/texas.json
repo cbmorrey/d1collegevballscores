@@ -1,0 +1,21 @@
+{
+  "cachedAt": "2026-11-14T17:49:08.879251Z",
+  "season": "2026",
+  "team": "Texas",
+  "startDate": "2026-11-09",
+  "endDate": "2026-11-15",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 13",
+      "dateIso": "2026-11-13",
+      "time": "6:30 p.m. CT",
+      "opponent": "Ole Miss",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://texassports.com/sports/womens-volleyball/stats/2026/ole-miss/boxscore/22709",
+      "recapUrl": "https://texassports.com/news/2026/11/13/no-16-volleyball-sweeps-ole-miss-on-senior-night"
+    }
+  ]
+}

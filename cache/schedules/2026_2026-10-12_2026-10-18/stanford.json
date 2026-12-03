@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-10-29T05:57:56.806312Z",
+  "season": "2026",
+  "team": "Stanford",
+  "startDate": "2026-10-12",
+  "endDate": "2026-10-18",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Oct 16",
+      "dateIso": "2026-10-16",
+      "time": "7:00 PM",
+      "opponent": "Wake Forest",
+      "location": "Home",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://gostanford.com/boxscore/27602",
+      "recapUrl": "https://gostanford.com/news/2026/10/17/stanford-sweeps-wake-forest-wvb-2026"
+    },
+    {
+      "date": "Oct 18",
+      "dateIso": "2026-10-18",
+      "time": "1:00 PM",
+      "opponent": "NC State",
+      "location": "Home",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://gostanford.com/boxscore/27603",
+      "recapUrl": "https://gostanford.com/news/2026/10/19/pink-match-victory"
+    }
+  ]
+}

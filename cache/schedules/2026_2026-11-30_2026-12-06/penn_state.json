@@ -1,0 +1,43 @@
+{
+  "cachedAt": "2026-12-01T16:39:02.458317Z",
+  "season": "2026",
+  "team": "Penn State",
+  "startDate": "2026-11-30",
+  "endDate": "2026-12-06",
+  "isFinal": false,
+  "data": [
+    {
+      "date": "Dec 4",
+      "dateIso": "2026-12-04",
+      "time": "",
+      "opponent": "Western Kentucky vs. Yale",
+      "location": "Home",
+      "result": "",
+      "score": "",
+      "boxScoreUrl": "",
+      "recapUrl": ""
+    },
+    {
+      "date": "Dec 4",
+      "dateIso": "2026-12-04",
+      "time": "",
+      "opponent": "Fairfield",
+      "location": "Home",
+      "result": "",
+      "score": "",
+      "boxScoreUrl": "",
+      "recapUrl": ""
+    },
+    {
+      "date": "Dec 5",
+      "dateIso": "2026-12-05",
+      "time": "",
+      "opponent": "Western Kentucky/Yale",
+      "location": "Home",
+      "result": "",
+      "score": "",
+      "boxScoreUrl": "",
+      "recapUrl": ""
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-11-18T07:20:46.763719Z",
+  "season": "2026",
+  "team": "Louisville",
+  "startDate": "2026-09-14",
+  "endDate": "2026-09-20",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 16",
+      "dateIso": "2026-09-16",
+      "time": "7:00 pm",
+      "opponent": "Western Kentucky",
+      "location": "Away",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://gocards.com/sports/womens-volleyball/stats/2026/western-kentucky/boxscore/26416",
+      "recapUrl": "https://gocards.com/news/2026/9/16/womens-volleyball-no-3-cardinals-top-western-kentucky-in-three-sets"
+    },
+    {
+      "date": "Sep 20",
+      "dateIso": "2026-09-20",
+      "time": "3:00 p.m.",
+      "opponent": "#4 Kentucky",
+      "location": "Away",
+      "result": "L",
+      "score": "1-3",
+      "boxScoreUrl": "https://gocards.com/sports/womens-volleyball/stats/2026/-4-kentucky/boxscore/26312",
+      "recapUrl": "https://gocards.com/news/2026/9/20/womens-volleyball-no-3-cardinals-fall-to-no-4-kentucky-in-four-sets"
+    }
+  ]
+}

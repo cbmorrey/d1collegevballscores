@@ -1,0 +1,21 @@
+{
+  "cachedAt": "2026-11-14T17:49:12.319737Z",
+  "season": "2026",
+  "team": "Minnesota",
+  "startDate": "2026-11-09",
+  "endDate": "2026-11-15",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 11",
+      "dateIso": "2026-11-11",
+      "time": "7:00 PM",
+      "opponent": "#22 Indiana",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://gophersports.com/sports/womens-volleyball/stats/2026/indiana/boxscore/22930",
+      "recapUrl": "https://gophersports.com/news/2026/11/11/volleyball-no-19-minnesota-defeats-no-22-indiana"
+    }
+  ]
+}

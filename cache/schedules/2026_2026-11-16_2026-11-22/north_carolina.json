@@ -1,0 +1,21 @@
+{
+  "cachedAt": "2026-11-21T07:32:37.505030Z",
+  "season": "2026",
+  "team": "North Carolina",
+  "startDate": "2026-11-16",
+  "endDate": "2026-11-22",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 20",
+      "dateIso": "2026-11-20",
+      "time": "7:00 PM",
+      "opponent": "Miami",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://goheels.com/sports/womens-volleyball/stats/2026/miami/boxscore/26987",
+      "recapUrl": "https://goheels.com/news/2026/11/20/no-21-volleyball-earns-hard-fought-win-over-miami-3-1"
+    }
+  ]
+}

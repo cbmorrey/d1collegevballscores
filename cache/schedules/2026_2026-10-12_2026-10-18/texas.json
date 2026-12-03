@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-10-29T05:57:56.765503Z",
+  "season": "2026",
+  "team": "Texas",
+  "startDate": "2026-10-12",
+  "endDate": "2026-10-18",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Oct 16",
+      "dateIso": "2026-10-16",
+      "time": "6:30 p.m. CT",
+      "opponent": "Auburn",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://texassports.com/sports/womens-volleyball/stats/2026/auburn/boxscore/22702",
+      "recapUrl": "https://texassports.com/news/2026/10/16/no-12-volleyball-sweeps-auburn-to-remain-unbeaten-at-home"
+    },
+    {
+      "date": "Oct 18",
+      "dateIso": "2026-10-18",
+      "time": "7:30 p.m. CT",
+      "opponent": "#7 Florida",
+      "location": "Neutral",
+      "result": "L",
+      "score": "2-3",
+      "boxScoreUrl": "https://texassports.com/sports/womens-volleyball/stats/2026/florida/boxscore/22703",
+      "recapUrl": "https://texassports.com/news/2026/10/18/no-12-volleyball-drops-five-set-showdown-to-no-7-florida"
+    }
+  ]
+}

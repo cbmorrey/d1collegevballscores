@@ -1,0 +1,43 @@
+{
+  "cachedAt": "2026-11-18T07:20:57.809514Z",
+  "season": "2026",
+  "team": "Creighton",
+  "startDate": "2026-09-14",
+  "endDate": "2026-09-20",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 16",
+      "dateIso": "2026-09-16",
+      "time": "6:00 PM",
+      "opponent": "#1 Nebraska",
+      "location": "Away",
+      "result": "L",
+      "score": "0-3",
+      "boxScoreUrl": "https://gocreighton.com/sports/womens-volleyball/stats/2026/nebraska/boxscore/16848",
+      "recapUrl": "https://gocreighton.com/news/2026/9/16/volleyball-at-nebraska"
+    },
+    {
+      "date": "Sep 18",
+      "dateIso": "2026-09-18",
+      "time": "7:00 PM",
+      "opponent": "Kansas State",
+      "location": "Home",
+      "result": "L",
+      "score": "1-3",
+      "boxScoreUrl": "https://gocreighton.com/sports/womens-volleyball/stats/2026/kansas-state/boxscore/16849",
+      "recapUrl": "https://gocreighton.com/news/2026/9/18/slow-starts-doom-volleyball-in-loss-to-k-state"
+    },
+    {
+      "date": "Sep 20",
+      "dateIso": "2026-09-20",
+      "time": "4:00 PM",
+      "opponent": "#15 Texas A&M",
+      "location": "Home",
+      "result": "L",
+      "score": "1-3",
+      "boxScoreUrl": "https://gocreighton.com/sports/womens-volleyball/stats/2026/texas-am/boxscore/16850",
+      "recapUrl": "https://gocreighton.com/news/2026/9/20/defending-champion-aggies-top-20-volleyball-in-non-conference-finale"
+    }
+  ]
+}

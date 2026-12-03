@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-11-21T07:32:14.095456Z",
+  "season": "2026",
+  "team": "Nebraska",
+  "startDate": "2026-11-16",
+  "endDate": "2026-11-22",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 17",
+      "dateIso": "2026-11-17",
+      "time": "",
+      "opponent": "Minnesota",
+      "location": "Home",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://huskers.com/boxscore/25126",
+      "recapUrl": "https://huskers.com/news/2026/11/17/no-1-huskers-close-regular-season-undefeated"
+    },
+    {
+      "date": "Nov 22",
+      "dateIso": "2026-11-22",
+      "time": "",
+      "opponent": "#23 Indiana/#25 UCLA",
+      "location": "Neutral",
+      "result": "",
+      "score": "",
+      "boxScoreUrl": "",
+      "recapUrl": ""
+    }
+  ]
+}

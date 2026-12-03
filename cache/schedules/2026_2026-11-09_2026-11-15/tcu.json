@@ -1,0 +1,21 @@
+{
+  "cachedAt": "2026-11-14T17:49:10.060290Z",
+  "season": "2026",
+  "team": "TCU",
+  "startDate": "2026-11-09",
+  "endDate": "2026-11-15",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 13",
+      "dateIso": "2026-11-13",
+      "time": "6:30 PM",
+      "opponent": "Kansas State",
+      "location": "Away",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://gofrogs.com/sports/womens-volleyball/stats/2026/kansas-state/boxscore/20184",
+      "recapUrl": "https://gofrogs.com/news/2026/11/14/womens-volleyball-no-17-volleyball-rallies-past-kansas-state-in-four"
+    }
+  ]
+}

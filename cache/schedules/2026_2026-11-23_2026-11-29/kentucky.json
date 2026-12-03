@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-12-01T16:38:24.507302Z",
+  "season": "2026",
+  "team": "Kentucky",
+  "startDate": "2026-11-23",
+  "endDate": "2026-11-29",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 23",
+      "dateIso": "2026-11-23",
+      "time": "",
+      "opponent": "Vanderbilt",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://ukathletics.com/boxscore/sec-tournament-semifinals/",
+      "recapUrl": "https://ukathletics.com/news/2026/11/24/deleyes-16-kills-bolster-2-kentucky-into-sec-tournament-final/"
+    },
+    {
+      "date": "Nov 24",
+      "dateIso": "2026-11-24",
+      "time": "",
+      "opponent": "Georgia",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://ukathletics.com/boxscore/sec-tournament-championship-match/",
+      "recapUrl": "https://ukathletics.com/news/2026/11/24/2-kentucky-wins-2026-sec-volleyball-tournament-in-3-0-sweep/"
+    }
+  ]
+}

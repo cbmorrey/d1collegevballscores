@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-11-18T07:20:48.213659Z",
+  "season": "2026",
+  "team": "Louisville",
+  "startDate": "2026-09-21",
+  "endDate": "2026-09-27",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 25",
+      "dateIso": "2026-09-25",
+      "time": "6:00 p.m.",
+      "opponent": "Syracuse",
+      "location": "Away",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://gocards.com/sports/womens-volleyball/stats/2026/syracuse/boxscore/26417",
+      "recapUrl": "https://gocards.com/news/2026/9/25/womens-volleyball-no-4-cards-sweep-syracuse-to-open-acc-play"
+    },
+    {
+      "date": "Sep 27",
+      "dateIso": "2026-09-27",
+      "time": "1:00 p.m.",
+      "opponent": "Boston College",
+      "location": "Away",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://gocards.com/sports/womens-volleyball/stats/2026/boston-college/boxscore/26418",
+      "recapUrl": "https://gocards.com/news/2026/9/27/womens-volleyball-no-4-cardinals-soar-past-boston-college-in-three-sets"
+    }
+  ]
+}

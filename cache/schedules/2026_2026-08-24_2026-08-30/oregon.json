@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-10-29T05:57:04.406128Z",
+  "season": "2026",
+  "team": "Oregon",
+  "startDate": "2026-08-24",
+  "endDate": "2026-08-30",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Aug 28",
+      "dateIso": "2026-08-28",
+      "time": "4:00 PM",
+      "opponent": "Western Kentucky (RV)",
+      "location": "Home",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://goducks.com/sports/womens-volleyball/stats/2026/western-kentucky-rv-/boxscore/24479",
+      "recapUrl": "https://goducks.com/news/2026/8/28/womens-volleyball-ducks-sweep-wku-in-season-opener"
+    },
+    {
+      "date": "Aug 29",
+      "dateIso": "2026-08-29",
+      "time": "4:00 PM",
+      "opponent": "Southeast Missouri",
+      "location": "Home",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://goducks.com/sports/womens-volleyball/stats/2026/southeast-missouri/boxscore/24480",
+      "recapUrl": "https://goducks.com/news/2026/8/29/womens-volleyball-vaulet-puts-down-21-kills-in-win-at-semo"
+    }
+  ]
+}

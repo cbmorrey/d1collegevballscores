@@ -1,0 +1,21 @@
+{
+  "cachedAt": "2026-10-29T05:57:59.132822Z",
+  "season": "2026",
+  "team": "Colorado",
+  "startDate": "2026-10-12",
+  "endDate": "2026-10-18",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Oct 15",
+      "dateIso": "2026-10-15",
+      "time": "5:30 p.m.",
+      "opponent": "Iowa State",
+      "location": "Away",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://cubuffs.com/sports/womens-volleyball/stats/2026/iowa-state/boxscore/18018",
+      "recapUrl": "https://cubuffs.com/news/2026/10/15/volleyball-no-25-colorado-stuns-iowa-state-in-three-sets"
+    }
+  ]
+}

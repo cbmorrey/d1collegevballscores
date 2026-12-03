@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-12-01T16:38:23.013341Z",
+  "season": "2026",
+  "team": "SMU",
+  "startDate": "2026-11-23",
+  "endDate": "2026-11-29",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 25",
+      "dateIso": "2026-11-25",
+      "time": "1pm CT",
+      "opponent": "Georgia Tech",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://smumustangs.com/sports/womens-volleyball/stats/2026/georgia-tech/boxscore/14576",
+      "recapUrl": "https://smumustangs.com/news/2026/11/25/volleyball-no-3-mustangs-down-georgia-tech-for-12th-straight-win"
+    },
+    {
+      "date": "Nov 28",
+      "dateIso": "2026-11-28",
+      "time": "12pm CT",
+      "opponent": "#4 Louisville",
+      "location": "Away",
+      "result": "L",
+      "score": "1-3",
+      "boxScoreUrl": "https://smumustangs.com/sports/womens-volleyball/stats/2026/louisville/boxscore/14577",
+      "recapUrl": "https://smumustangs.com/news/2026/11/28/volleyball-no-3-mustangs-come-up-short-at-no-4-louisville"
+    }
+  ]
+}

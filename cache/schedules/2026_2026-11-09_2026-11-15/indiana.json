@@ -1,0 +1,21 @@
+{
+  "cachedAt": "2026-11-14T17:49:15.300577Z",
+  "season": "2026",
+  "team": "Indiana",
+  "startDate": "2026-11-09",
+  "endDate": "2026-11-15",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 11",
+      "dateIso": "2026-11-11",
+      "time": "8 p.m.",
+      "opponent": "#19 Minnesota",
+      "location": "Away",
+      "result": "L",
+      "score": "1-3",
+      "boxScoreUrl": "https://iuhoosiers.com/sports/womens-volleyball/stats/2026/-19-minnesota/boxscore/28612",
+      "recapUrl": "https://iuhoosiers.com/news/2026/11/11/womens-volleyball-minnesota-recap-1"
+    }
+  ]
+}

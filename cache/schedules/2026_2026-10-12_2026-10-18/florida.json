@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-10-29T05:57:54.223478Z",
+  "season": "2026",
+  "team": "Florida",
+  "startDate": "2026-10-12",
+  "endDate": "2026-10-18",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Oct 16",
+      "dateIso": "2026-10-16",
+      "time": "7 PM",
+      "opponent": "#19 Texas A&M",
+      "location": "Away",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://floridagators.com/sports/womens-volleyball/stats/2026/-19-texas-am/boxscore/27985",
+      "recapUrl": "https://floridagators.com/news/2026/10/16/volleyball-no-7-gators-wall-up-in-3-1-victory-over-no-19-texas-am"
+    },
+    {
+      "date": "Oct 18",
+      "dateIso": "2026-10-18",
+      "time": "8:30 PM",
+      "opponent": "#12 Texas",
+      "location": "Away",
+      "result": "W",
+      "score": "3-2",
+      "boxScoreUrl": "https://floridagators.com/sports/womens-volleyball/stats/2026/-12-texas/boxscore/27986",
+      "recapUrl": "https://floridagators.com/news/2026/10/18/volleyball-career-performances-help-lift-no-7-gators-to-gritty-victory-at-no-12-texas"
+    }
+  ]
+}

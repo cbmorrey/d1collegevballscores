@@ -1,0 +1,43 @@
+{
+  "cachedAt": "2026-10-29T05:54:54.826408Z",
+  "season": "2025",
+  "team": "Purdue",
+  "startDate": "2025-09-08",
+  "endDate": "2025-09-14",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 9",
+      "dateIso": "2025-09-09",
+      "time": "",
+      "opponent": "Butler",
+      "location": "Away",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://purduesports.com/boxscore/13431",
+      "recapUrl": "https://purduesports.com/news/2025/09/9/volleyball-wins-3-0-at-butler"
+    },
+    {
+      "date": "Sep 13",
+      "dateIso": "2025-09-13",
+      "time": "",
+      "opponent": "Houston",
+      "location": "Home",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://purduesports.com/boxscore/15693",
+      "recapUrl": "https://purduesports.com/news/2025/09/13/14-purdue-sweeps-houston"
+    },
+    {
+      "date": "Sep 14",
+      "dateIso": "2025-09-14",
+      "time": "",
+      "opponent": "SMU",
+      "location": "Home",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://purduesports.com/boxscore/15694",
+      "recapUrl": "https://purduesports.com/news/2025/09/14/14-purdue-downs-10-smu-3-1"
+    }
+  ]
+}

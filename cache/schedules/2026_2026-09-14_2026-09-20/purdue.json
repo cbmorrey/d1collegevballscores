@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-11-18T07:20:49.926046Z",
+  "season": "2026",
+  "team": "Purdue",
+  "startDate": "2026-09-14",
+  "endDate": "2026-09-20",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 17",
+      "dateIso": "2026-09-17",
+      "time": "",
+      "opponent": "UAlbany",
+      "location": "Home",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://purduesports.com/boxscore/16885",
+      "recapUrl": "https://purduesports.com/news/2026/09/17/boilers-sweep-great-danes"
+    },
+    {
+      "date": "Sep 19",
+      "dateIso": "2026-09-19",
+      "time": "",
+      "opponent": "UCF",
+      "location": "Home",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://purduesports.com/boxscore/16887",
+      "recapUrl": "https://purduesports.com/news/2026/09/19/11-purdue-rockets-past-ucf"
+    }
+  ]
+}

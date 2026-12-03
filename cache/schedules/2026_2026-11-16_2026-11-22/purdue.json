@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-11-21T07:32:28.968744Z",
+  "season": "2026",
+  "team": "Purdue",
+  "startDate": "2026-11-16",
+  "endDate": "2026-11-22",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 17",
+      "dateIso": "2026-11-17",
+      "time": "",
+      "opponent": "Indiana",
+      "location": "Away",
+      "result": "L",
+      "score": "0-3",
+      "boxScoreUrl": "https://purduesports.com/boxscore/16833",
+      "recapUrl": "https://purduesports.com/news/2026/11/17/13-purdue-upended-at-23-indiana"
+    },
+    {
+      "date": "Nov 21",
+      "dateIso": "2026-11-21",
+      "time": "",
+      "opponent": "Michigan",
+      "location": "Home",
+      "result": "",
+      "score": "",
+      "boxScoreUrl": "",
+      "recapUrl": "https://bigten.org/news/2026/4/13/2026-4-16-blog-volleyball-tournament-faqs-59826.aspx"
+    }
+  ]
+}

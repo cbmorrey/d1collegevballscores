@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-10-29T05:57:00.914035Z",
+  "season": "2026",
+  "team": "North Carolina",
+  "startDate": "2026-08-24",
+  "endDate": "2026-08-30",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Aug 29",
+      "dateIso": "2026-08-29",
+      "time": "2:00 PM",
+      "opponent": "Davidson",
+      "location": "Away",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://goheels.com/sports/womens-volleyball/stats/2026/davidson/boxscore/26942",
+      "recapUrl": "https://goheels.com/news/2026/8/29/volleyball-opens-2026-season-with-sweep-of-davidson"
+    },
+    {
+      "date": "Aug 30",
+      "dateIso": "2026-08-30",
+      "time": "4:00 PM",
+      "opponent": "UNCW",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://goheels.com/sports/womens-volleyball/stats/2026/uncw/boxscore/26943",
+      "recapUrl": "https://goheels.com/news/2026/8/30/no-19-volleyball-has-efficient-sweep-against-uncw"
+    }
+  ]
+}

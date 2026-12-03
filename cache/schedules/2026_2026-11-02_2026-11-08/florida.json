@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-11-09T05:32:28.631761Z",
+  "season": "2026",
+  "team": "Florida",
+  "startDate": "2026-11-02",
+  "endDate": "2026-11-08",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 6",
+      "dateIso": "2026-11-06",
+      "time": "7 PM",
+      "opponent": "South Carolina",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://floridagators.com/sports/womens-volleyball/stats/2026/south-carolina/boxscore/27991",
+      "recapUrl": "https://floridagators.com/news/2026/11/6/no-4-volleyball-sweeps-south-carolina"
+    },
+    {
+      "date": "Nov 8",
+      "dateIso": "2026-11-08",
+      "time": "1 PM",
+      "opponent": "Georgia",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://floridagators.com/sports/womens-volleyball/stats/2026/georgia/boxscore/27992",
+      "recapUrl": "https://floridagators.com/news/2026/11/8/volleyball-gators-secure-share-of-26th-sec-title-with-victory-over-georgia"
+    }
+  ]
+}

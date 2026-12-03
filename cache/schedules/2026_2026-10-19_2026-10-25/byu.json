@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-10-29T05:57:18.625674Z",
+  "season": "2026",
+  "team": "BYU",
+  "startDate": "2026-10-19",
+  "endDate": "2026-10-25",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Oct. 22",
+      "dateIso": "2026-10-22",
+      "time": "6:30 PM MDT",
+      "opponent": "#25 Colorado",
+      "location": "Home",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://byucougars.com/boxscore/25241",
+      "recapUrl": "https://byucougars.com/news/2026/10/20/no-11-byu-hosts-pair-of-top-25-matchups-in-no-25-colorado-no-8-arizona-state"
+    },
+    {
+      "date": "Oct. 24",
+      "dateIso": "2026-10-24",
+      "time": "6:30 PM MDT",
+      "opponent": "#8 Arizona State",
+      "location": "Home",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://byucougars.com/boxscore/25242",
+      "recapUrl": "https://byucougars.com/news/2026/10/20/no-11-byu-hosts-pair-of-top-25-matchups-in-no-25-colorado-no-8-arizona-state"
+    }
+  ]
+}

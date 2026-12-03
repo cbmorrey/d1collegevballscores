@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-12-01T16:38:42.133386Z",
+  "season": "2026",
+  "team": "Baylor",
+  "startDate": "2026-11-23",
+  "endDate": "2026-11-29",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 25",
+      "dateIso": "2026-11-25",
+      "time": "1 p.m.",
+      "opponent": "West Virginia",
+      "location": "Away",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://baylorbears.com/sports/womens-volleyball/stats/2026/west-virginia/boxscore/29817",
+      "recapUrl": ""
+    },
+    {
+      "date": "Nov 27",
+      "dateIso": "2026-11-27",
+      "time": "12 p.m.",
+      "opponent": "Cincinnati",
+      "location": "Away",
+      "result": "L",
+      "score": "2-3",
+      "boxScoreUrl": "https://baylorbears.com/sports/womens-volleyball/stats/2026/cincinnati/boxscore/29818",
+      "recapUrl": "https://baylorbears.com/news/2026/11/27/volleyball-no-20-vb-falls-in-five-at-cincinnati"
+    }
+  ]
+}

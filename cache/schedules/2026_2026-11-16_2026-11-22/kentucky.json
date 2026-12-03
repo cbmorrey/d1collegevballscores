@@ -1,0 +1,21 @@
+{
+  "cachedAt": "2026-11-21T07:32:19.207482Z",
+  "season": "2026",
+  "team": "Kentucky",
+  "startDate": "2026-11-16",
+  "endDate": "2026-11-22",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 22",
+      "dateIso": "2026-11-22",
+      "time": "5:00 pm",
+      "opponent": "Texas A&M / LSU / South Carolina",
+      "location": "Neutral",
+      "result": "",
+      "score": "",
+      "boxScoreUrl": "",
+      "recapUrl": ""
+    }
+  ]
+}

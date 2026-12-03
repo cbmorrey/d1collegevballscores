@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-11-21T07:32:22.369241Z",
+  "season": "2026",
+  "team": "Arizona State",
+  "startDate": "2026-11-16",
+  "endDate": "2026-11-22",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 20",
+      "dateIso": "2026-11-20",
+      "time": "",
+      "opponent": "#17 TCU",
+      "location": "Away",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://thesundevils.com/boxscore/19087",
+      "recapUrl": "https://thesundevils.com/news/2026/11/20/8-volleyball-sweeps-17-tcu-on-the-road"
+    },
+    {
+      "date": "Nov 22",
+      "dateIso": "2026-11-22",
+      "time": "",
+      "opponent": "#20 Baylor",
+      "location": "Away",
+      "result": "",
+      "score": "",
+      "boxScoreUrl": "",
+      "recapUrl": "https://thesundevils.com/news/2026/11/17/8-volleyball-back-in-the-lone-star-state-last-big-12-road-matches"
+    }
+  ]
+}

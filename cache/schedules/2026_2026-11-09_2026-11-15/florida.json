@@ -1,0 +1,21 @@
+{
+  "cachedAt": "2026-11-14T17:48:56.544003Z",
+  "season": "2026",
+  "team": "Florida",
+  "startDate": "2026-11-09",
+  "endDate": "2026-11-15",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 13",
+      "dateIso": "2026-11-13",
+      "time": "8 PM",
+      "opponent": "Mississippi State",
+      "location": "Away",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://floridagators.com/sports/womens-volleyball/stats/2026/mississippi-state/boxscore/27993",
+      "recapUrl": "https://floridagators.com/news/2026/11/13/florida-volleyball-wins-outright-2026-sec-title"
+    }
+  ]
+}

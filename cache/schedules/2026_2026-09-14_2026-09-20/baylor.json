@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-11-18T07:20:55.246521Z",
+  "season": "2026",
+  "team": "Baylor",
+  "startDate": "2026-09-14",
+  "endDate": "2026-09-20",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 16",
+      "dateIso": "2026-09-16",
+      "time": "7 p.m.",
+      "opponent": "UIW",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://baylorbears.com/sports/womens-volleyball/stats/2026/uiw/boxscore/29833",
+      "recapUrl": "https://baylorbears.com/news/2026/9/16/volleyball-no-18-baylor-vb-opens-baylor-classic-with-3-1-win-over-uiw"
+    },
+    {
+      "date": "Sep 18",
+      "dateIso": "2026-09-18",
+      "time": "7 p.m.",
+      "opponent": "UTEP",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://baylorbears.com/sports/womens-volleyball/stats/2026/utep/boxscore/29834",
+      "recapUrl": "https://baylorbears.com/news/2026/9/18/volleyball-no-18-vb-wraps-up-baylor-classic-with-a-3-0-sweep-over-utep"
+    }
+  ]
+}

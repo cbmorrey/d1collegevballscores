@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-10-29T05:57:17.028759Z",
+  "season": "2026",
+  "team": "Florida",
+  "startDate": "2026-10-19",
+  "endDate": "2026-10-25",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Oct 23",
+      "dateIso": "2026-10-23",
+      "time": "7 PM",
+      "opponent": "LSU",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://floridagators.com/sports/womens-volleyball/stats/2026/lsu/boxscore/27987",
+      "recapUrl": "https://floridagators.com/news/2026/10/23/volleyball-no-5-gators-roll-past-tigers-3-0"
+    },
+    {
+      "date": "Oct 25",
+      "dateIso": "2026-10-25",
+      "time": "1 PM",
+      "opponent": "Ole Miss",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://floridagators.com/sports/womens-volleyball/stats/2026/ole-miss/boxscore/27988",
+      "recapUrl": "https://floridagators.com/news/2026/10/25/volleyball-no-5-florida-overpowers-ole-miss-in-three-set-sweep"
+    }
+  ]
+}

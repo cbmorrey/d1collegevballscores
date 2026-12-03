@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-11-09T05:32:34.052964Z",
+  "season": "2026",
+  "team": "Arizona State",
+  "startDate": "2026-11-02",
+  "endDate": "2026-11-08",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 6",
+      "dateIso": "2026-11-06",
+      "time": "",
+      "opponent": "Texas Tech",
+      "location": "Away",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://thesundevils.com/boxscore/19085",
+      "recapUrl": "https://thesundevils.com/news/2026/11/7/offense-unstoppable-in-sweep-at-texas-tech"
+    },
+    {
+      "date": "Nov 8",
+      "dateIso": "2026-11-08",
+      "time": "",
+      "opponent": "Utah",
+      "location": "Home",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://thesundevils.com/boxscore/19079",
+      "recapUrl": "https://thesundevils.com/news/2026/11/8/blocking-leads-9-volleyball-to-win-over-utah"
+    }
+  ]
+}

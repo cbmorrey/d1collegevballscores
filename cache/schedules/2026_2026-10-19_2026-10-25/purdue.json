@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-10-29T05:57:19.709640Z",
+  "season": "2026",
+  "team": "Purdue",
+  "startDate": "2026-10-19",
+  "endDate": "2026-10-25",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Oct 23",
+      "dateIso": "2026-10-23",
+      "time": "",
+      "opponent": "Minnesota",
+      "location": "Home",
+      "result": "W",
+      "score": "3-2",
+      "boxScoreUrl": "https://purduesports.com/boxscore/16825",
+      "recapUrl": "https://purduesports.com/news/2026/10/23/boilers-win-vs-minnesota-photo-gallery"
+    },
+    {
+      "date": "Oct 25",
+      "dateIso": "2026-10-25",
+      "time": "",
+      "opponent": "Northwestern",
+      "location": "Home",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://purduesports.com/boxscore/16826",
+      "recapUrl": "https://purduesports.com/news/2026/10/25/boilers-sweep-northwestern-photo-gallery"
+    }
+  ]
+}

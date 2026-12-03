@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-10-29T05:56:54.536715Z",
+  "season": "2026",
+  "team": "Wisconsin",
+  "startDate": "2026-08-24",
+  "endDate": "2026-08-30",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Aug 28",
+      "dateIso": "2026-08-28",
+      "time": "8 PM",
+      "opponent": "#5 Stanford",
+      "location": "Neutral",
+      "result": "L",
+      "score": "1-3",
+      "boxScoreUrl": "https://uwbadgers.com/sports/womens-volleyball/stats/2026/stanford/boxscore/17240",
+      "recapUrl": "https://uwbadgers.com/news/2026/8/28/volleyball-no-6-badgers-drop-four-set-battle-to-no-5-stanford"
+    },
+    {
+      "date": "Aug 30",
+      "dateIso": "2026-08-30",
+      "time": "11 AM",
+      "opponent": "#4 Pittsburgh",
+      "location": "Away",
+      "result": "L",
+      "score": "0-3",
+      "boxScoreUrl": "https://uwbadgers.com/sports/womens-volleyball/stats/2026/pittsburgh/boxscore/17241",
+      "recapUrl": "https://uwbadgers.com/news/2026/8/30/volleyball-no-6-badgers-fall-to-no-4-pitt"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-10-29T05:57:54.677000Z",
+  "season": "2026",
+  "team": "SMU",
+  "startDate": "2026-10-12",
+  "endDate": "2026-10-18",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Oct 16",
+      "dateIso": "2026-10-16",
+      "time": "7pm CT",
+      "opponent": "Miami",
+      "location": "Neutral",
+      "result": "L",
+      "score": "2-3",
+      "boxScoreUrl": "https://smumustangs.com/sports/womens-volleyball/stats/2026/miami/boxscore/14564",
+      "recapUrl": "https://smumustangs.com/news/2026/10/16/volleyball-no-5-mustangs-fall-in-five-to-miami"
+    },
+    {
+      "date": "Oct 18",
+      "dateIso": "2026-10-18",
+      "time": "1pm CT",
+      "opponent": "Florida State",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://smumustangs.com/sports/womens-volleyball/stats/2026/florida-state/boxscore/14565",
+      "recapUrl": "https://smumustangs.com/news/2026/10/18/volleyball-livings-11-kills-leads-no-5-smu-in-sweep-of-florida-state"
+    }
+  ]
+}

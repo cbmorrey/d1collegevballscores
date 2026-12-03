@@ -1,0 +1,43 @@
+{
+  "cachedAt": "2026-10-29T05:54:53.628453Z",
+  "season": "2025",
+  "team": "Minnesota",
+  "startDate": "2025-09-08",
+  "endDate": "2025-09-14",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 12",
+      "dateIso": "2025-09-12",
+      "time": "6:00 PM",
+      "opponent": "South Florida",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://gophersports.com/sports/womens-volleyball/stats/2025/south-florida/boxscore/21889",
+      "recapUrl": "https://gophersports.com/news/2025/9/12/volleyball-minnesota-south-florida-recap"
+    },
+    {
+      "date": "Sep 13",
+      "dateIso": "2025-09-13",
+      "time": "5:00 PM",
+      "opponent": "Dayton",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://gophersports.com/sports/womens-volleyball/stats/2025/dayton/boxscore/21890",
+      "recapUrl": "https://gophersports.com/news/2025/9/13/volleyball-dayton-recap"
+    },
+    {
+      "date": "Sep 14",
+      "dateIso": "2025-09-14",
+      "time": "3:00 PM",
+      "opponent": "South Dakota State",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://gophersports.com/sports/womens-volleyball/stats/2025/south-dakota-state/boxscore/21893",
+      "recapUrl": "https://gophersports.com/news/2025/9/14/volleyball-south-dakota-state-recap"
+    }
+  ]
+}

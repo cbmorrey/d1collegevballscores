@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-10-29T05:56:58.640947Z",
+  "season": "2026",
+  "team": "Kansas",
+  "startDate": "2026-08-24",
+  "endDate": "2026-08-30",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Aug 28",
+      "dateIso": "2026-08-28",
+      "time": "5:30 p.m. CT",
+      "opponent": "#4 Pittsburgh",
+      "location": "Away",
+      "result": "L",
+      "score": "1-3",
+      "boxScoreUrl": "https://kuathletics.com/sports/womens-volleyball/stats/2026/pittsburgh/boxscore/20581",
+      "recapUrl": "https://kuathletics.com/news/2026/8/28/womens-volleyball-kansas-falls-to-no-4-pittsburgh-in-season-opener"
+    },
+    {
+      "date": "Aug 30",
+      "dateIso": "2026-08-30",
+      "time": "1:30 p.m. CT",
+      "opponent": "#5 Stanford",
+      "location": "Neutral",
+      "result": "L",
+      "score": "1-3",
+      "boxScoreUrl": "https://kuathletics.com/sports/womens-volleyball/stats/2026/stanford/boxscore/20582",
+      "recapUrl": "https://kuathletics.com/news/2026/8/30/womens-volleyball-kansas-drops-four-set-match-to-no-5-stanford"
+    }
+  ]
+}

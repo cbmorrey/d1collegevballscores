@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-10-29T05:56:58.306857Z",
+  "season": "2026",
+  "team": "Minnesota",
+  "startDate": "2026-08-24",
+  "endDate": "2026-08-30",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Aug 28",
+      "dateIso": "2026-08-28",
+      "time": "8:00 PM",
+      "opponent": "#12 Arizona State",
+      "location": "Neutral",
+      "result": "L",
+      "score": "0-3",
+      "boxScoreUrl": "https://gophersports.com/sports/womens-volleyball/stats/2026/arizona-state/boxscore/22916",
+      "recapUrl": "https://gophersports.com/news/2026/8/29/volleyball-no-14-gophers-fall-to-no-12-sun-devils-in-season-opener"
+    },
+    {
+      "date": "Aug 29",
+      "dateIso": "2026-08-29",
+      "time": "4:00 PM",
+      "opponent": "#13 Creighton",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://gophersports.com/sports/womens-volleyball/stats/2026/creighton/boxscore/22917",
+      "recapUrl": "https://gophersports.com/news/2026/8/29/volleyball-gophers-sweep-no-13-creighton"
+    }
+  ]
+}

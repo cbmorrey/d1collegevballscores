@@ -1,0 +1,21 @@
+{
+  "cachedAt": "2026-12-01T16:39:00.892905Z",
+  "season": "2026",
+  "team": "Kentucky",
+  "startDate": "2026-11-30",
+  "endDate": "2026-12-06",
+  "isFinal": false,
+  "data": [
+    {
+      "date": "Dec 3",
+      "dateIso": "2026-12-03",
+      "time": "7:00 pm",
+      "opponent": "Furman",
+      "location": "Neutral",
+      "result": "",
+      "score": "",
+      "boxScoreUrl": "",
+      "recapUrl": ""
+    }
+  ]
+}

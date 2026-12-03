@@ -1,0 +1,21 @@
+{
+  "cachedAt": "2026-11-21T07:32:39.826181Z",
+  "season": "2026",
+  "team": "Indiana",
+  "startDate": "2026-11-16",
+  "endDate": "2026-11-22",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 17",
+      "dateIso": "2026-11-17",
+      "time": "7 p.m.",
+      "opponent": "#13 Purdue",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://iuhoosiers.com/sports/womens-volleyball/stats/2026/-13-purdue/boxscore/28614",
+      "recapUrl": "https://iuhoosiers.com/news/2026/11/17/womens-volleyball-purdue-recap-1"
+    }
+  ]
+}

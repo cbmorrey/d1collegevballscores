@@ -1,0 +1,21 @@
+{
+  "cachedAt": "2026-11-14T17:48:57.725058Z",
+  "season": "2026",
+  "team": "SMU",
+  "startDate": "2026-11-09",
+  "endDate": "2026-11-15",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 12",
+      "dateIso": "2026-11-12",
+      "time": "7pm CT",
+      "opponent": "#3 Louisville",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://smumustangs.com/sports/womens-volleyball/stats/2026/louisville/boxscore/14823",
+      "recapUrl": "https://smumustangs.com/news/2026/11/12/volleyball-no-5-smu-downs-no-3-louisville-ends-cardinals-14-match-winning-streak"
+    }
+  ]
+}

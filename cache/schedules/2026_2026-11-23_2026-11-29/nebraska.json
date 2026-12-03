@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-12-01T16:38:20.669670Z",
+  "season": "2026",
+  "team": "Nebraska",
+  "startDate": "2026-11-23",
+  "endDate": "2026-11-29",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 24",
+      "dateIso": "2026-11-24",
+      "time": "",
+      "opponent": "Purdue",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://huskers.com/boxscore/25877",
+      "recapUrl": "https://huskers.com/news/2026/11/24/no-1-huskers-advance-to-big-ten-championship"
+    },
+    {
+      "date": "Nov 25",
+      "dateIso": "2026-11-25",
+      "time": "",
+      "opponent": "Wisconsin",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://huskers.com/boxscore/25901",
+      "recapUrl": "https://huskers.com/news/2026/11/25/no-1-huskers-crowned-big-ten-tournament-champions"
+    }
+  ]
+}

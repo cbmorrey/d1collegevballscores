@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-11-09T05:32:37.349471Z",
+  "season": "2026",
+  "team": "Oregon",
+  "startDate": "2026-11-02",
+  "endDate": "2026-11-08",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 7",
+      "dateIso": "2026-11-07",
+      "time": "7:00 PM",
+      "opponent": "#1 Nebraska",
+      "location": "Home",
+      "result": "L",
+      "score": "0-3",
+      "boxScoreUrl": "https://goducks.com/sports/womens-volleyball/stats/2026/nebraska/boxscore/24471",
+      "recapUrl": "https://goducks.com/news/2026/11/7/womens-volleyball-ducks-swept-by-no-1-nebraska"
+    },
+    {
+      "date": "Nov 8",
+      "dateIso": "2026-11-08",
+      "time": "6:00 PM",
+      "opponent": "Northwestern",
+      "location": "Home",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://goducks.com/sports/womens-volleyball/stats/2026/northwestern/boxscore/24472",
+      "recapUrl": "https://goducks.com/news/2026/11/8/womens-volleyball-ducks-bounce-back-with-four-set-win"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-10-29T05:57:55.124546Z",
+  "season": "2026",
+  "team": "Tennessee",
+  "startDate": "2026-10-12",
+  "endDate": "2026-10-18",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Oct 16",
+      "dateIso": "2026-10-16",
+      "time": "8 p.m. ET",
+      "opponent": "Arkansas",
+      "location": "Away",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://utsports.com/sports/womens-volleyball/stats/2026/arkansas/boxscore/30055",
+      "recapUrl": "https://utsports.com/news/2026/10/16/volleyball-9-lady-vols-top-arkansas-in-four-set-road-win"
+    },
+    {
+      "date": "Oct 18",
+      "dateIso": "2026-10-18",
+      "time": "3 p.m. ET",
+      "opponent": "Oklahoma",
+      "location": "Away",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://utsports.com/sports/womens-volleyball/stats/2026/oklahoma/boxscore/30056",
+      "recapUrl": "https://utsports.com/news/2026/10/18/volleyball-9-lady-vols-tally-12th-sweep-of-the-season-in-road-win-over-oklahoma"
+    }
+  ]
+}

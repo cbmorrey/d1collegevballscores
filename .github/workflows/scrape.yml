@@ -1,0 +1,86 @@
+name: Scrape & Publish Volleyball Data
+
+run-name: ${{ github.event_name == 'workflow_dispatch' && format('Scrape {0} {1}', inputs.season, inputs.week) || 'Scheduled Auto-Scrape' }}
+
+on:
+  workflow_dispatch:
+    inputs:
+      season:
+        description: 'Season year (e.g. 2026)'
+        required: true
+        default: '2026'
+        type: string
+      week:
+        description: 'Poll week (preseason, week-1..week-15, final)'
+        required: true
+        default: 'week-14'
+        type: string
+      force:
+        description: 'Force refresh non-final schedule scores'
+        required: false
+        default: 'false'
+        type: string
+
+  schedule:
+    # Mondays (Aug-Dec) at 19:20, 21:20, 23:20 UTC to catch new AVCA poll releases
+    - cron: '20 19,21,23 * 8-12 1'
+    # Thu-Sun (Aug-Dec) at 02:30, 05:30, 21:30 UTC to refresh live match scores
+    - cron: '30 2,5,21 * 8-12 0,4,5,6'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: scrape-and-publish
+  cancel-in-progress: false
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+          cache-dependency-path: 'python/requirements.txt'
+
+      - name: Install Python dependencies & Playwright Chromium
+        run: |
+          pip install -r python/requirements.txt
+          python -m playwright install --with-deps chromium
+
+      - name: Run scraper & static bundle builder
+        env:
+          INPUT_SEASON: ${{ inputs.season }}
+          INPUT_WEEK: ${{ inputs.week }}
+          INPUT_FORCE: ${{ inputs.force }}
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          if [ "$EVENT_NAME" = "workflow_dispatch" ]; then
+            FORCE_FLAG=""
+            if [ "$INPUT_FORCE" = "true" ]; then
+              FORCE_FLAG="--force"
+            fi
+            python python/build_static_data.py --season "$INPUT_SEASON" --week "$INPUT_WEEK" $FORCE_FLAG
+          else
+            python python/build_static_data.py --auto
+          fi
+
+      - name: Commit & push updated cache and static data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add cache/ public/data/
+          if git diff --cached --quiet; then
+            echo "No data changes to commit."
+          else
+            git commit -m "chore(data): update volleyball rankings and schedules"
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi

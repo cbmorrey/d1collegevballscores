@@ -1,0 +1,21 @@
+{
+  "cachedAt": "2026-11-21T07:32:36.301915Z",
+  "season": "2026",
+  "team": "Baylor",
+  "startDate": "2026-11-16",
+  "endDate": "2026-11-22",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 20",
+      "dateIso": "2026-11-20",
+      "time": "7 pm",
+      "opponent": "Iowa State",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-2",
+      "boxScoreUrl": "https://baylorbears.com/sports/womens-volleyball/stats/2026/iowa-state/boxscore/29815",
+      "recapUrl": "https://baylorbears.com/news/2026/11/20/volleyball-no-20-vb-weathers-the-five-set-storm-to-down-the-cyclones"
+    }
+  ]
+}

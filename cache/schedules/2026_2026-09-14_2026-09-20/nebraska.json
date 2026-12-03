@@ -1,0 +1,43 @@
+{
+  "cachedAt": "2026-11-18T07:20:47.831319Z",
+  "season": "2026",
+  "team": "Nebraska",
+  "startDate": "2026-09-14",
+  "endDate": "2026-09-20",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 16",
+      "dateIso": "2026-09-16",
+      "time": "",
+      "opponent": "Creighton",
+      "location": "Home",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://huskers.com/boxscore/25160",
+      "recapUrl": "https://huskers.com/news/2026/09/16/no-1-nebraska-soars-past-no-20-bluejays"
+    },
+    {
+      "date": "Sep 18",
+      "dateIso": "2026-09-18",
+      "time": "",
+      "opponent": "North Carolina",
+      "location": "Home",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://huskers.com/boxscore/25161",
+      "recapUrl": "https://huskers.com/news/2026/09/18/no-1-huskers-set-devaney-center-record-on-friday-night"
+    },
+    {
+      "date": "Sep 20",
+      "dateIso": "2026-09-20",
+      "time": "",
+      "opponent": "FGCU",
+      "location": "Home",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://huskers.com/boxscore/25162",
+      "recapUrl": "https://huskers.com/news/2026/09/20/no-1-huskers-block-party-sinks-fgcu-on-sunday"
+    }
+  ]
+}

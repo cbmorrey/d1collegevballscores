@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-10-29T05:57:00.678195Z",
+  "season": "2026",
+  "team": "TCU",
+  "startDate": "2026-08-24",
+  "endDate": "2026-08-30",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Aug 29",
+      "dateIso": "2026-08-29",
+      "time": "9 PM",
+      "opponent": "#2 Texas",
+      "location": "Neutral",
+      "result": "L",
+      "score": "0-3",
+      "boxScoreUrl": "https://gofrogs.com/sports/womens-volleyball/stats/2026/texas/boxscore/20200",
+      "recapUrl": "https://gofrogs.com/news/2026/8/30/womens-volleyball-volleyball-falls-to-no-2-texas-in-vegas"
+    },
+    {
+      "date": "Aug 30",
+      "dateIso": "2026-08-30",
+      "time": "5 PM",
+      "opponent": "UNLV",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://gofrogs.com/sports/womens-volleyball/stats/2026/unlv/boxscore/20201",
+      "recapUrl": "https://gofrogs.com/news/2026/8/30/womens-volleyball-volleyball-sweeps-unlv-to-close-out-players-era-showcase"
+    }
+  ]
+}

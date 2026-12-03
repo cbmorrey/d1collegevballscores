@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-10-29T05:57:42.575151Z",
+  "season": "2026",
+  "team": "Colorado",
+  "startDate": "2026-10-19",
+  "endDate": "2026-10-25",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Oct 22",
+      "dateIso": "2026-10-22",
+      "time": "6:30 p.m.",
+      "opponent": "#11 BYU",
+      "location": "Away",
+      "result": "L",
+      "score": "1-3",
+      "boxScoreUrl": "https://cubuffs.com/sports/womens-volleyball/stats/2026/-11-byu/boxscore/18019",
+      "recapUrl": "https://cubuffs.com/news/2026/10/22/volleyball-no-25-colorado-falls-to-no-11-byu"
+    },
+    {
+      "date": "Oct 25",
+      "dateIso": "2026-10-25",
+      "time": "1 p.m.",
+      "opponent": "Utah",
+      "location": "Away",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://cubuffs.com/sports/womens-volleyball/stats/2026/utah/boxscore/18020",
+      "recapUrl": "https://cubuffs.com/news/2026/10/25/volleyball-no-25-colorado-throws-block-party-to-take-down-utah"
+    }
+  ]
+}

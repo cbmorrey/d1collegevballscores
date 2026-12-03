@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-11-09T05:32:29.545447Z",
+  "season": "2026",
+  "team": "SMU",
+  "startDate": "2026-11-02",
+  "endDate": "2026-11-08",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 6",
+      "dateIso": "2026-11-06",
+      "time": "12pm CT",
+      "opponent": "#20 North Carolina",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://smumustangs.com/sports/womens-volleyball/stats/2026/north-carolina/boxscore/14570",
+      "recapUrl": "https://smumustangs.com/news/2026/11/6/volleyball-no-5-mustangs-thrash-no-20-tar-heels-win-sixth-straight-match"
+    },
+    {
+      "date": "Nov 8",
+      "dateIso": "2026-11-08",
+      "time": "12pm CT",
+      "opponent": "Duke",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://smumustangs.com/sports/womens-volleyball/stats/2026/duke/boxscore/14571",
+      "recapUrl": "https://smumustangs.com/news/2026/11/8/volleyball-daviss-16-kill-leads-no-5-smu-to-sweep-versus-duke"
+    }
+  ]
+}

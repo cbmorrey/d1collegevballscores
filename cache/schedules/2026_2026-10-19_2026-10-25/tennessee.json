@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-10-29T05:57:17.917457Z",
+  "season": "2026",
+  "team": "Tennessee",
+  "startDate": "2026-10-19",
+  "endDate": "2026-10-25",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Oct 21",
+      "dateIso": "2026-10-21",
+      "time": "7 p.m. ET",
+      "opponent": "#4 Kentucky",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-2",
+      "boxScoreUrl": "https://utsports.com/sports/womens-volleyball/stats/2026/kentucky/boxscore/30057",
+      "recapUrl": "https://utsports.com/news/2026/10/22/volleyball-9-lady-vols-rally-for-reverse-sweep-victory-over-4-kentucky"
+    },
+    {
+      "date": "Oct 25",
+      "dateIso": "2026-10-25",
+      "time": "1 p.m. ET",
+      "opponent": "#22 Vanderbilt",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://utsports.com/sports/womens-volleyball/stats/2026/vanderbilt/boxscore/30058",
+      "recapUrl": "https://utsports.com/news/2026/10/25/volleyball-9-lady-vols-extend-winning-streak-with-four-set-win-over-22-vanderbilt"
+    }
+  ]
+}

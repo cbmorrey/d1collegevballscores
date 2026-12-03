@@ -1,0 +1,43 @@
+{
+  "cachedAt": "2026-10-29T05:57:03.947780Z",
+  "season": "2026",
+  "team": "Colorado",
+  "startDate": "2026-08-24",
+  "endDate": "2026-08-30",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Aug 28",
+      "dateIso": "2026-08-28",
+      "time": "6 p.m.",
+      "opponent": "CSUN",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://cubuffs.com/sports/womens-volleyball/stats/2026/csun/boxscore/18039",
+      "recapUrl": "https://cubuffs.com/news/2026/8/28/volleyball-buffs-sweep-csun-in-home-opener"
+    },
+    {
+      "date": "Aug 29",
+      "dateIso": "2026-08-29",
+      "time": "6 p.m.",
+      "opponent": "Central Arkansas",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://cubuffs.com/sports/womens-volleyball/stats/2026/central-arkansas/boxscore/18042",
+      "recapUrl": "https://cubuffs.com/news/2026/8/29/2026-volleyball-colorado-wins-in-three-against-central-arkansas"
+    },
+    {
+      "date": "Aug 30",
+      "dateIso": "2026-08-30",
+      "time": "2 p.m.",
+      "opponent": "Denver",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://cubuffs.com/sports/womens-volleyball/stats/2026/denver/boxscore/18044",
+      "recapUrl": "https://cubuffs.com/news/2026/8/30/volleyball-colorado-sweeps-denver-wins-buff-classic-tournament"
+    }
+  ]
+}

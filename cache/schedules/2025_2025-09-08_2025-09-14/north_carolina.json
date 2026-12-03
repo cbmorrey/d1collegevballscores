@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-10-29T05:55:10.748684Z",
+  "season": "2025",
+  "team": "North Carolina",
+  "startDate": "2025-09-08",
+  "endDate": "2025-09-14",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 9",
+      "dateIso": "2025-09-09",
+      "time": "7 PM",
+      "opponent": "#11 Florida",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://goheels.com/sports/womens-volleyball/stats/2025/-11-florida/boxscore/26150",
+      "recapUrl": "https://goheels.com/news/2025/9/9/volleyball-shuts-down-no-11-florida-in-a-3-0-sweep"
+    },
+    {
+      "date": "Sep 12",
+      "dateIso": "2025-09-12",
+      "time": "6 PM",
+      "opponent": "South Carolina",
+      "location": "Away",
+      "result": "L",
+      "score": "2-3",
+      "boxScoreUrl": "https://goheels.com/sports/womens-volleyball/stats/2025/south-carolina/boxscore/26151",
+      "recapUrl": "https://goheels.com/news/2025/9/12/volleyball-falls-in-five-on-the-road-at-south-carolina"
+    }
+  ]
+}

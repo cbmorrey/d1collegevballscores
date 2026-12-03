@@ -1,0 +1,43 @@
+{
+  "cachedAt": "2026-11-18T07:20:58.050424Z",
+  "season": "2026",
+  "team": "BYU",
+  "startDate": "2026-09-14",
+  "endDate": "2026-09-20",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep. 15",
+      "dateIso": "2026-09-15",
+      "time": "6:30 PM MDT",
+      "opponent": "Utah Valley",
+      "location": "Home",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://byucougars.com/boxscore/25279",
+      "recapUrl": "https://byucougars.com/news/2026/09/14/no-24-byu-set-to-face-trio-of-in-state-opponents"
+    },
+    {
+      "date": "Sep. 17",
+      "dateIso": "2026-09-17",
+      "time": "6:00 PM MDT",
+      "opponent": "Weber State",
+      "location": "Away",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://byucougars.com/boxscore/25280",
+      "recapUrl": "https://byucougars.com/news/2026/09/14/no-24-byu-set-to-face-trio-of-in-state-opponents"
+    },
+    {
+      "date": "Sep. 19",
+      "dateIso": "2026-09-19",
+      "time": "1:00 PM MDT",
+      "opponent": "Utah State",
+      "location": "Home",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://byucougars.com/boxscore/25281",
+      "recapUrl": "https://byucougars.com/news/2026/09/14/no-24-byu-set-to-face-trio-of-in-state-opponents"
+    }
+  ]
+}

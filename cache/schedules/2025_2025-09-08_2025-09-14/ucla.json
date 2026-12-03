@@ -1,0 +1,43 @@
+{
+  "cachedAt": "2026-10-29T05:55:09.358066Z",
+  "season": "2025",
+  "team": "UCLA",
+  "startDate": "2025-09-08",
+  "endDate": "2025-09-14",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 11",
+      "dateIso": "2025-09-11",
+      "time": "5:00 PM PDT",
+      "opponent": "UTEP",
+      "location": "Away",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://uclabruins.com/boxscore/16331",
+      "recapUrl": "https://uclabruins.com/news/2025/09/11/bruins-blaze-past-utep-in-statement-sweep-to-open-sun-city-classic"
+    },
+    {
+      "date": "Sep 12",
+      "dateIso": "2025-09-12",
+      "time": "3:00 PM PDT",
+      "opponent": "Oral Roberts",
+      "location": "Away",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://uclabruins.com/boxscore/16351",
+      "recapUrl": "https://uclabruins.com/news/2025/09/12/no-24-ucla-sweeps-oral-roberts"
+    },
+    {
+      "date": "Sep 13",
+      "dateIso": "2025-09-13",
+      "time": "9:00 AM PDT",
+      "opponent": "Texas Southern",
+      "location": "Away",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://uclabruins.com/boxscore/16332",
+      "recapUrl": "https://uclabruins.com/news/2025/09/13/no-24-ucla-caps-unbeaten-weekend-with-dominant-sweep-of-texas-southern"
+    }
+  ]
+}

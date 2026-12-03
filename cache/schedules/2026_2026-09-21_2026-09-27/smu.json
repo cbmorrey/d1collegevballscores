@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-11-18T07:20:48.369292Z",
+  "season": "2026",
+  "team": "SMU",
+  "startDate": "2026-09-21",
+  "endDate": "2026-09-27",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 25",
+      "dateIso": "2026-09-25",
+      "time": "8pm CT",
+      "opponent": "#12 Stanford",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://smumustangs.com/sports/womens-volleyball/stats/2026/stanford/boxscore/14558",
+      "recapUrl": "https://smumustangs.com/news/2026/9/25/volleyball-no-5-smu-dominates-no-12-stanford-in-acc-opener"
+    },
+    {
+      "date": "Sep 27",
+      "dateIso": "2026-09-27",
+      "time": "1pm CT",
+      "opponent": "California",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://smumustangs.com/sports/womens-volleyball/stats/2026/california/boxscore/14559",
+      "recapUrl": "https://smumustangs.com/news/2026/9/27/volleyball-no-5-smu-extends-home-winning-streak-defeats-cal-3-1"
+    }
+  ]
+}

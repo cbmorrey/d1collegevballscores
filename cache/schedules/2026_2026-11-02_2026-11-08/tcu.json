@@ -1,0 +1,21 @@
+{
+  "cachedAt": "2026-11-09T05:32:42.139148Z",
+  "season": "2026",
+  "team": "TCU",
+  "startDate": "2026-11-02",
+  "endDate": "2026-11-08",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 6",
+      "dateIso": "2026-11-06",
+      "time": "6:30 PM",
+      "opponent": "Houston",
+      "location": "Away",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://gofrogs.com/sports/womens-volleyball/stats/2026/houston/boxscore/20183",
+      "recapUrl": "https://gofrogs.com/news/2026/11/6/womens-volleyball-no-16-volleyball-sweeps-houston-on-the-road"
+    }
+  ]
+}

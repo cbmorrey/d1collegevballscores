@@ -1,0 +1,43 @@
+{
+  "cachedAt": "2026-11-18T07:20:55.184833Z",
+  "season": "2026",
+  "team": "Kansas",
+  "startDate": "2026-09-14",
+  "endDate": "2026-09-20",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 15",
+      "dateIso": "2026-09-15",
+      "time": "6 p.m. CT",
+      "opponent": "Wichita State",
+      "location": "Away",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://kuathletics.com/sports/womens-volleyball/stats/2026/wichita-state/boxscore/20588",
+      "recapUrl": ""
+    },
+    {
+      "date": "Sep 18",
+      "dateIso": "2026-09-18",
+      "time": "6 p.m. CT",
+      "opponent": "Ole Miss",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://kuathletics.com/sports/womens-volleyball/stats/2026/ole-miss/boxscore/20589",
+      "recapUrl": "https://kuathletics.com/news/2026/9/18/womens-volleyball-jayhawks-sweep-rebels"
+    },
+    {
+      "date": "Sep 20",
+      "dateIso": "2026-09-20",
+      "time": "2 p.m. CT",
+      "opponent": "Grand Canyon",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://kuathletics.com/sports/womens-volleyball/stats/2026/grand-canyon/boxscore/20590",
+      "recapUrl": "https://kuathletics.com/news/2026/9/20/womens-volleyball-kansas-closes-out-jayhawk-classic-with-sweep-of-grand-canyon"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-12-01T16:38:38.513642Z",
+  "season": "2026",
+  "team": "TCU",
+  "startDate": "2026-11-23",
+  "endDate": "2026-11-29",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 25",
+      "dateIso": "2026-11-25",
+      "time": "8 PM",
+      "opponent": "Utah",
+      "location": "Away",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://gofrogs.com/sports/womens-volleyball/stats/2026/utah/boxscore/20188",
+      "recapUrl": "https://gofrogs.com/news/2026/11/26/womens-volleyball-defense-shines-as-no-17-volleyball-tops-utah-3-1"
+    },
+    {
+      "date": "Nov 27",
+      "dateIso": "2026-11-27",
+      "time": "7:30 PM",
+      "opponent": "BYU",
+      "location": "Away",
+      "result": "L",
+      "score": "1-3",
+      "boxScoreUrl": "https://gofrogs.com/sports/womens-volleyball/stats/2026/byu/boxscore/20189",
+      "recapUrl": "https://gofrogs.com/news/2026/11/28/womens-volleyball-no-17-volleyball-falls-to-no-10-byu"
+    }
+  ]
+}

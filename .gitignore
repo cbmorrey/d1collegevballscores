@@ -1,0 +1,16 @@
+# Python bytecode & environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Atomic cache write temp files
+*.tmp.*
+
+# Scratch / debug HTML dumps in repo root
+/*.html
+
+# OS files
+.DS_Store
+Thumbs.db

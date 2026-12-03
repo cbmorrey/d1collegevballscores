@@ -1,0 +1,43 @@
+{
+  "cachedAt": "2026-10-29T05:56:52.060867Z",
+  "season": "2026",
+  "team": "Pittsburgh",
+  "startDate": "2026-08-24",
+  "endDate": "2026-08-30",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Aug 24",
+      "dateIso": "2026-08-24",
+      "time": "6 PM",
+      "opponent": "Xavier",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://pittsburghpanthers.com/sports/womens-volleyball/stats/2026/xavier/boxscore/15251",
+      "recapUrl": "https://pittsburghpanthers.com/news/2026/8/24/volleyball-no-4-panthers-sweep-xavier-to-close-avca-first-serve"
+    },
+    {
+      "date": "Aug 28",
+      "dateIso": "2026-08-28",
+      "time": "6:30 PM",
+      "opponent": "#15 Kansas",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://pittsburghpanthers.com/sports/womens-volleyball/stats/2026/kansas/boxscore/15252",
+      "recapUrl": "https://pittsburghpanthers.com/news/2026/8/28/volleyball-no-4-pitt-beats-no-15-kansas-for-53rd-straight-home-victory"
+    },
+    {
+      "date": "Aug 30",
+      "dateIso": "2026-08-30",
+      "time": "12 PM",
+      "opponent": "#6 Wisconsin",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://pittsburghpanthers.com/sports/womens-volleyball/stats/2026/wisconsin/boxscore/15253",
+      "recapUrl": "https://pittsburghpanthers.com/news/2026/8/30/volleyball-no-4-pitt-sweeps-no-6-badgers-to-move-to-4-0"
+    }
+  ]
+}

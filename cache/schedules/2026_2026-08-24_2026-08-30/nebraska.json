@@ -1,0 +1,54 @@
+{
+  "cachedAt": "2026-10-29T05:56:51.516367Z",
+  "season": "2026",
+  "team": "Nebraska",
+  "startDate": "2026-08-24",
+  "endDate": "2026-08-30",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Aug 27",
+      "dateIso": "2026-08-27",
+      "time": "",
+      "opponent": "Florida",
+      "location": "Neutral",
+      "result": "W",
+      "score": "2-0",
+      "boxScoreUrl": "https://storage.googleapis.com/huskers-com-prod/2026/08/28/8iY78a4lNbigotTYvYIjJhMEIieZIFcVvbfSOBS3.pdf",
+      "recapUrl": "https://huskers.com/news/2026/08/28/huskers-capture-spikes-under-the-lights-title"
+    },
+    {
+      "date": "Aug 27",
+      "dateIso": "2026-08-27",
+      "time": "",
+      "opponent": "SMU",
+      "location": "Neutral",
+      "result": "W",
+      "score": "2-0",
+      "boxScoreUrl": "https://storage.googleapis.com/huskers-com-prod/2026/08/28/OTbVlYofWCfYQ6jP3446nn86adrUs1bTLkbVol0b.pdf",
+      "recapUrl": "https://huskers.com/news/2026/08/28/huskers-capture-spikes-under-the-lights-title"
+    },
+    {
+      "date": "Aug 29",
+      "dateIso": "2026-08-29",
+      "time": "",
+      "opponent": "UNLV",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://huskers.com/boxscore/24983",
+      "recapUrl": "https://huskers.com/news/2026/08/30/no-1-huskers-begin-season-with-sweep-of-unlv"
+    },
+    {
+      "date": "Aug 30",
+      "dateIso": "2026-08-30",
+      "time": "",
+      "opponent": "Texas",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://huskers.com/boxscore/24984",
+      "recapUrl": "https://huskers.com/news/2026/08/30/no-1-nebraska-sweeps-no-2-texas-in-players-era-showcase"
+    }
+  ]
+}

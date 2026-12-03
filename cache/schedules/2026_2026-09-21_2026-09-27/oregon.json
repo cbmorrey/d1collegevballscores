@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-11-18T07:20:56.566053Z",
+  "season": "2026",
+  "team": "Oregon",
+  "startDate": "2026-09-21",
+  "endDate": "2026-09-27",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 24",
+      "dateIso": "2026-09-24",
+      "time": "5:00 PM",
+      "opponent": "#6 Wisconsin",
+      "location": "Home",
+      "result": "L",
+      "score": "1-3",
+      "boxScoreUrl": "https://goducks.com/sports/womens-volleyball/stats/2026/wisconsin/boxscore/24459",
+      "recapUrl": "https://goducks.com/news/2026/9/24/womens-volleyball-ducks-drop-big-ten-opener-at-no-6-wisconsin"
+    },
+    {
+      "date": "Sep 26",
+      "dateIso": "2026-09-26",
+      "time": "4:00 PM",
+      "opponent": "#15 Minnesota",
+      "location": "Home",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://goducks.com/sports/womens-volleyball/stats/2026/minnesota/boxscore/24460",
+      "recapUrl": "https://goducks.com/news/2026/9/26/womens-volleyball-top-20-road-win-over-no-15-minnesota"
+    }
+  ]
+}

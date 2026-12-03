@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-11-09T05:32:44.775491Z",
+  "season": "2026",
+  "team": "Washington",
+  "startDate": "2026-11-02",
+  "endDate": "2026-11-08",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 6",
+      "dateIso": "2026-11-06",
+      "time": "7:00 PM",
+      "opponent": "Northwestern",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://gohuskies.com/sports/womens-volleyball/stats/2026/northwestern/boxscore/25299",
+      "recapUrl": "https://gohuskies.com/news/2026/11/6/volleyball-no-18-huskies-sweep-wildcats-for-third-straight-win"
+    },
+    {
+      "date": "Nov 8",
+      "dateIso": "2026-11-08",
+      "time": "3:30 PM",
+      "opponent": "Nebraska",
+      "location": "Neutral",
+      "result": "L",
+      "score": "0-3",
+      "boxScoreUrl": "https://gohuskies.com/sports/womens-volleyball/stats/2026/nebraska/boxscore/25300",
+      "recapUrl": "https://gohuskies.com/news/2026/11/8/volleyball-huskies-battle-but-fall-to-no-1-nebraska"
+    }
+  ]
+}

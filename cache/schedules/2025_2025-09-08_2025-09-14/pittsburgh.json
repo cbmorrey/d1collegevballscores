@@ -1,0 +1,43 @@
+{
+  "cachedAt": "2026-10-29T05:54:44.939464Z",
+  "season": "2025",
+  "team": "Pittsburgh",
+  "startDate": "2025-09-08",
+  "endDate": "2025-09-14",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 10",
+      "dateIso": "2025-09-10",
+      "time": "6:30 PM",
+      "opponent": "#3 Kentucky",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://pittsburghpanthers.com/sports/womens-volleyball/stats/2025/-3-kentucky/boxscore/14777",
+      "recapUrl": "https://pittsburghpanthers.com/news/2025/9/10/volleyball-no-7-panthers-sweep-no-3-kentucky-in-acc-sec-showcase-wednesday-night"
+    },
+    {
+      "date": "Sep 12",
+      "dateIso": "2025-09-12",
+      "time": "6 PM",
+      "opponent": "Wright State",
+      "location": "Away",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://pittsburghpanthers.com/sports/womens-volleyball/stats/2025/wright-state/boxscore/14779",
+      "recapUrl": "https://pittsburghpanthers.com/news/2025/9/12/volleyball-no-7-pitt-beats-wright-state-3-0-friday-night"
+    },
+    {
+      "date": "Sep 13",
+      "dateIso": "2025-09-13",
+      "time": "2 PM",
+      "opponent": "Ohio",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://pittsburghpanthers.com/sports/womens-volleyball/stats/2025/ohio/boxscore/14778",
+      "recapUrl": "https://pittsburghpanthers.com/news/2025/9/13/volleyball-no-7-panthers-sweep-ohio-saturday-afternoon"
+    }
+  ]
+}

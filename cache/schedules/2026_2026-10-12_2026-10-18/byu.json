@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-10-29T05:57:56.524486Z",
+  "season": "2026",
+  "team": "BYU",
+  "startDate": "2026-10-12",
+  "endDate": "2026-10-18",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Oct. 15",
+      "dateIso": "2026-10-15",
+      "time": "7:00 PM MDT",
+      "opponent": "Utah",
+      "location": "Away",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://byucougars.com/boxscore/25239",
+      "recapUrl": "https://byucougars.com/news/2026/10/13/no-14-byu-visits-utah-arizona"
+    },
+    {
+      "date": "Oct. 17",
+      "dateIso": "2026-10-17",
+      "time": "7:00 PM MDT",
+      "opponent": "Arizona",
+      "location": "Away",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://byucougars.com/boxscore/25240",
+      "recapUrl": "https://byucougars.com/news/2026/10/13/no-14-byu-visits-utah-arizona"
+    }
+  ]
+}

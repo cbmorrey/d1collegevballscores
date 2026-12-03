@@ -1,0 +1,21 @@
+{
+  "cachedAt": "2026-11-16T06:35:53.349760Z",
+  "season": "2026",
+  "team": "Arizona State",
+  "startDate": "2026-11-09",
+  "endDate": "2026-11-15",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 15",
+      "dateIso": "2026-11-15",
+      "time": "",
+      "opponent": "Arizona",
+      "location": "Away",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://thesundevils.com/boxscore/19086",
+      "recapUrl": "https://thesundevils.com/news/2026/11/15/two-earn-double-doubles-in-8-volleyballs-rivalry-win"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-11-09T05:32:27.596080Z",
+  "season": "2026",
+  "team": "Louisville",
+  "startDate": "2026-11-02",
+  "endDate": "2026-11-08",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 6",
+      "dateIso": "2026-11-06",
+      "time": "7:00 p.m.",
+      "opponent": "Virginia",
+      "location": "Away",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://gocards.com/sports/womens-volleyball/stats/2026/virginia/boxscore/26429",
+      "recapUrl": "https://gocards.com/news/2026/11/6/womens-volleyball-no-3-louisville-cruises-past-virginia-in-three-sets"
+    },
+    {
+      "date": "Nov 8",
+      "dateIso": "2026-11-08",
+      "time": "1:00 p.m.",
+      "opponent": "Virginia Tech",
+      "location": "Away",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://gocards.com/sports/womens-volleyball/stats/2026/virginia-tech/boxscore/26430",
+      "recapUrl": "https://gocards.com/news/2026/11/8/womens-volleyball-no-3-cardinals-take-down-virginia-tech-in-three-sets"
+    }
+  ]
+}

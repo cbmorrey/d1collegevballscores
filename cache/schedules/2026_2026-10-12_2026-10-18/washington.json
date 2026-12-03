@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-10-29T05:57:59.036093Z",
+  "season": "2026",
+  "team": "Washington",
+  "startDate": "2026-10-12",
+  "endDate": "2026-10-18",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Oct 16",
+      "dateIso": "2026-10-16",
+      "time": "7:00 PM",
+      "opponent": "Rutgers",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://gohuskies.com/sports/womens-volleyball/stats/2026/rutgers/boxscore/25293",
+      "recapUrl": "https://gohuskies.com/news/2026/10/16/volleyball-huskies-win-marathon-fourth-to-finish-off-rutgers"
+    },
+    {
+      "date": "Oct 18",
+      "dateIso": "2026-10-18",
+      "time": "2:00 PM",
+      "opponent": "Indiana",
+      "location": "Neutral",
+      "result": "L",
+      "score": "0-3",
+      "boxScoreUrl": "https://gohuskies.com/sports/womens-volleyball/stats/2026/indiana/boxscore/25294",
+      "recapUrl": "https://gohuskies.com/news/2026/10/18/volleyball-huskies-fall-to-hoosiers-in-three"
+    }
+  ]
+}

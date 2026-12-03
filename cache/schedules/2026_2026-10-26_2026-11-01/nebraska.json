@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-10-29T05:57:17.144844Z",
+  "season": "2026",
+  "team": "Nebraska",
+  "startDate": "2026-10-26",
+  "endDate": "2026-11-01",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Oct 30",
+      "dateIso": "2026-10-30",
+      "time": "",
+      "opponent": "Michigan",
+      "location": "Away",
+      "result": "",
+      "score": "",
+      "boxScoreUrl": "",
+      "recapUrl": ""
+    },
+    {
+      "date": "Oct 31",
+      "dateIso": "2026-10-31",
+      "time": "",
+      "opponent": "Michigan State",
+      "location": "Away",
+      "result": "",
+      "score": "",
+      "boxScoreUrl": "",
+      "recapUrl": ""
+    }
+  ]
+}

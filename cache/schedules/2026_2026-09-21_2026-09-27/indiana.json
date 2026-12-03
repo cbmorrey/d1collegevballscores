@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-11-18T07:20:56.068230Z",
+  "season": "2026",
+  "team": "Indiana",
+  "startDate": "2026-09-21",
+  "endDate": "2026-09-27",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 24",
+      "dateIso": "2026-09-24",
+      "time": "7 p.m.",
+      "opponent": "(RV) UCLA",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://iuhoosiers.com/sports/womens-volleyball/stats/2026/-rv-ucla/boxscore/28592",
+      "recapUrl": "https://iuhoosiers.com/news/2026/9/24/womens-volleyball-ucla-recap-1"
+    },
+    {
+      "date": "Sep 26",
+      "dateIso": "2026-09-26",
+      "time": "7 p.m.",
+      "opponent": "Maryland",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://iuhoosiers.com/sports/womens-volleyball/stats/2026/maryland/boxscore/28593",
+      "recapUrl": "https://iuhoosiers.com/news/2026/9/26/womens-volleyball-maryland-recap-1"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-10-29T05:57:55.655254Z",
+  "season": "2026",
+  "team": "Arizona State",
+  "startDate": "2026-10-12",
+  "endDate": "2026-10-18",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Oct 15",
+      "dateIso": "2026-10-15",
+      "time": "",
+      "opponent": "Arizona",
+      "location": "Home",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://thesundevils.com/boxscore/19076",
+      "recapUrl": "https://thesundevils.com/news/2026/10/16/seven-straight-8-volleyball-beats-arizona-in-front-of-7190"
+    },
+    {
+      "date": "Oct 18",
+      "dateIso": "2026-10-18",
+      "time": "",
+      "opponent": "#17 Kansas",
+      "location": "Away",
+      "result": "W",
+      "score": "3-2",
+      "boxScoreUrl": "https://thesundevils.com/boxscore/19082",
+      "recapUrl": "https://thesundevils.com/news/2026/10/18/8-volleyball-completes-reverse-sweep-at-17-kansas"
+    }
+  ]
+}

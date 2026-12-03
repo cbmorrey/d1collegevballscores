@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-11-09T05:32:29.945753Z",
+  "season": "2026",
+  "team": "Kentucky",
+  "startDate": "2026-11-02",
+  "endDate": "2026-11-08",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 6",
+      "dateIso": "2026-11-06",
+      "time": "",
+      "opponent": "Alabama",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "",
+      "recapUrl": "https://ukathletics.com/news/2026/11/06/gracison-saylors-shines-in-sec-debut-no-6-kentucky-sweeps-bama/"
+    },
+    {
+      "date": "Nov 8",
+      "dateIso": "2026-11-08",
+      "time": "1:00 pm",
+      "opponent": "Mississippi State",
+      "location": "Neutral",
+      "result": "",
+      "score": "",
+      "boxScoreUrl": "",
+      "recapUrl": ""
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-11-18T07:20:55.890640Z",
+  "season": "2026",
+  "team": "Baylor",
+  "startDate": "2026-09-21",
+  "endDate": "2026-09-27",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 25",
+      "dateIso": "2026-09-25",
+      "time": "9:00 PM",
+      "opponent": "#22 BYU",
+      "location": "Away",
+      "result": "L",
+      "score": "2-3",
+      "boxScoreUrl": "https://baylorbears.com/sports/womens-volleyball/stats/2026/byu/boxscore/29801",
+      "recapUrl": "https://baylorbears.com/news/2026/9/26/volleyball-no-17-vb-drops-heartbreaker-at-no-22-byu"
+    },
+    {
+      "date": "Sep 27",
+      "dateIso": "2026-09-27",
+      "time": "2 p.m.",
+      "opponent": "Utah",
+      "location": "Away",
+      "result": "L",
+      "score": "1-3",
+      "boxScoreUrl": "https://baylorbears.com/sports/womens-volleyball/stats/2026/utah/boxscore/29802",
+      "recapUrl": "https://baylorbears.com/news/2026/9/27/volleyball-no-17-baylor-vb-falls-3-1-at-utah"
+    }
+  ]
+}

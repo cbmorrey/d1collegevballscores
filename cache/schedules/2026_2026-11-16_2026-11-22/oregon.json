@@ -1,0 +1,21 @@
+{
+  "cachedAt": "2026-11-21T07:32:27.462131Z",
+  "season": "2026",
+  "team": "Oregon",
+  "startDate": "2026-11-16",
+  "endDate": "2026-11-22",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 17",
+      "dateIso": "2026-11-17",
+      "time": "6:00 PM",
+      "opponent": "#22 Washington",
+      "location": "Home",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://goducks.com/sports/womens-volleyball/stats/2026/washington/boxscore/24475",
+      "recapUrl": "https://goducks.com/news/2026/11/17/womens-volleyball-ducks-close-regular-season-by-sweeping-uw"
+    }
+  ]
+}

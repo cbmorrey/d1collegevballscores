@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-10-29T05:57:20.541194Z",
+  "season": "2026",
+  "team": "Kansas",
+  "startDate": "2026-10-19",
+  "endDate": "2026-10-25",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Oct 23",
+      "dateIso": "2026-10-23",
+      "time": "7 p.m. CT",
+      "opponent": "#13 TCU",
+      "location": "Away",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://kuathletics.com/sports/womens-volleyball/stats/2026/tcu/boxscore/20598",
+      "recapUrl": "https://kuathletics.com/news/2026/10/23/womens-volleyball-no-17-kansas-sweeps-no-13-tcu"
+    },
+    {
+      "date": "Oct 25",
+      "dateIso": "2026-10-25",
+      "time": "2 p.m. CT",
+      "opponent": "#24 Baylor",
+      "location": "Away",
+      "result": "W",
+      "score": "3-2",
+      "boxScoreUrl": "https://kuathletics.com/sports/womens-volleyball/stats/2026/baylor/boxscore/20599",
+      "recapUrl": "https://kuathletics.com/news/2026/10/25/womens-volleyball-no-17-jayhawks-reverse-sweep-no-24-baylor"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-10-29T05:57:55.610417Z",
+  "season": "2026",
+  "team": "Oregon",
+  "startDate": "2026-10-12",
+  "endDate": "2026-10-18",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Oct 16",
+      "dateIso": "2026-10-16",
+      "time": "6:00 PM",
+      "opponent": "#18 Indiana",
+      "location": "Home",
+      "result": "W",
+      "score": "3-2",
+      "boxScoreUrl": "https://goducks.com/sports/womens-volleyball/stats/2026/indiana/boxscore/24465",
+      "recapUrl": "https://goducks.com/news/2026/10/16/womens-volleyball-no-11-ducks-beat-no-18-indiana-in-five"
+    },
+    {
+      "date": "Oct 18",
+      "dateIso": "2026-10-18",
+      "time": "1:00 PM",
+      "opponent": "Rutgers",
+      "location": "Home",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://goducks.com/sports/womens-volleyball/stats/2026/rutgers/boxscore/24466",
+      "recapUrl": "https://goducks.com/news/2026/10/18/womens-volleyball-make-it-seven-straight-for-uo-volleyball"
+    }
+  ]
+}

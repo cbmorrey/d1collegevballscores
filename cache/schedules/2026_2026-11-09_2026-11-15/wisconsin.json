@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-11-14T17:49:01.806362Z",
+  "season": "2026",
+  "team": "Wisconsin",
+  "startDate": "2026-11-09",
+  "endDate": "2026-11-15",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 12",
+      "dateIso": "2026-11-12",
+      "time": "5 PM",
+      "opponent": "Rutgers",
+      "location": "Away",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://uwbadgers.com/sports/womens-volleyball/stats/2026/rutgers/boxscore/17262",
+      "recapUrl": "https://uwbadgers.com/news/2026/11/12/volleyball-no-9-badgers-cruise-past-rutgers"
+    },
+    {
+      "date": "Nov 13",
+      "dateIso": "2026-11-13",
+      "time": "6 PM",
+      "opponent": "Ohio State",
+      "location": "Away",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://uwbadgers.com/sports/womens-volleyball/stats/2026/ohio-state/boxscore/17263",
+      "recapUrl": "https://uwbadgers.com/news/2026/11/13/volleyball-no-9-badgers-defeat-ohio-state-in-four-sets"
+    }
+  ]
+}

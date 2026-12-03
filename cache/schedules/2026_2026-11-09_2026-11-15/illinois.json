@@ -1,0 +1,21 @@
+{
+  "cachedAt": "2026-11-14T17:49:18.765993Z",
+  "season": "2026",
+  "team": "Illinois",
+  "startDate": "2026-11-09",
+  "endDate": "2026-11-15",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 12",
+      "dateIso": "2026-11-12",
+      "time": "6 PM CT",
+      "opponent": "#1 Nebraska",
+      "location": "Away",
+      "result": "L",
+      "score": "0-3",
+      "boxScoreUrl": "https://fightingillini.com/sports/womens-volleyball/stats/2026/nebraska/boxscore/29308",
+      "recapUrl": "https://fightingillini.com/news/2026/11/12/volleyball-25-illinois-battles-to-road-loss-at-1-nebraska"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "cachedAt": "2026-10-29T05:56:54.783168Z",
+  "season": "2026",
+  "team": "Louisville",
+  "startDate": "2026-08-24",
+  "endDate": "2026-08-30",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Aug 28",
+      "dateIso": "2026-08-28",
+      "time": "7:00 p.m.",
+      "opponent": "#16 Indiana",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://gocards.com/sports/womens-volleyball/stats/2026/-16-indiana/boxscore/26410",
+      "recapUrl": "https://gocards.com/news/2026/8/28/womens-volleyball-no-7-cards-sweep-no-16-indiana-in-home-opener"
+    }
+  ]
+}

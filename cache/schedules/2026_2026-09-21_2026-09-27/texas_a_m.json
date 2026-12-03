@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-11-18T07:20:55.463826Z",
+  "season": "2026",
+  "team": "Texas A&M",
+  "startDate": "2026-09-21",
+  "endDate": "2026-09-27",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 22",
+      "dateIso": "2026-09-22",
+      "time": "6:00 PM",
+      "opponent": "Rice",
+      "location": "Home",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://12thman.com/boxscore/14985",
+      "recapUrl": "https://12thman.com/news/2026/09/22/no-16-volleyball-sweep-rice-to-close-non-conference-slate#highlights"
+    },
+    {
+      "date": "Sep 27",
+      "dateIso": "2026-09-27",
+      "time": "2:30 PM",
+      "opponent": "South Carolina",
+      "location": "Home",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://12thman.com/boxscore/14986",
+      "recapUrl": "https://12thman.com/news/2026/09/27/morris-career-outing-propels-no-16-aggies-past-south-carolina-3-0#highlights"
+    }
+  ]
+}

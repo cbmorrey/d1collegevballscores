@@ -1,0 +1,43 @@
+{
+  "cachedAt": "2026-10-29T05:54:48.958455Z",
+  "season": "2025",
+  "team": "SMU",
+  "startDate": "2025-09-08",
+  "endDate": "2025-09-14",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 9",
+      "dateIso": "2025-09-09",
+      "time": "6pm CT",
+      "opponent": "#8 Texas A&M",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://smumustangs.com/sports/womens-volleyball/stats/2025/texas-am/boxscore/14034",
+      "recapUrl": "https://smumustangs.com/news/2025/9/9/volleyball-no-10-mustangs-sweep-no-8-texas-am-improve-to-6-0"
+    },
+    {
+      "date": "Sep 13",
+      "dateIso": "2025-09-13",
+      "time": "2pm CT",
+      "opponent": "#3 Kentucky",
+      "location": "Away",
+      "result": "L",
+      "score": "1-3",
+      "boxScoreUrl": "https://smumustangs.com/sports/womens-volleyball/stats/2025/kentucky/boxscore/14027",
+      "recapUrl": "https://smumustangs.com/news/2025/9/13/volleyball-no-10-mustangs-fall-to-no-3-kentucky"
+    },
+    {
+      "date": "Sep 14",
+      "dateIso": "2025-09-14",
+      "time": "10am CT",
+      "opponent": "#14 Purdue",
+      "location": "Neutral",
+      "result": "L",
+      "score": "1-3",
+      "boxScoreUrl": "https://smumustangs.com/sports/womens-volleyball/stats/2025/purdue/boxscore/14028",
+      "recapUrl": "https://smumustangs.com/news/2025/9/14/volleyball-no-10-smu-falls-3-1-to-no-14-purdue"
+    }
+  ]
+}

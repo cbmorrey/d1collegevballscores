@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-10-29T05:57:19.008813Z",
+  "season": "2026",
+  "team": "Arizona State",
+  "startDate": "2026-10-19",
+  "endDate": "2026-10-25",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Oct 22",
+      "dateIso": "2026-10-22",
+      "time": "",
+      "opponent": "Utah",
+      "location": "Away",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://thesundevils.com/boxscore/19083",
+      "recapUrl": "https://thesundevils.com/news/2026/10/23/glovers-hot-streak-continues-in-8-volleyballs-win-at-utah"
+    },
+    {
+      "date": "Oct 24",
+      "dateIso": "2026-10-24",
+      "time": "",
+      "opponent": "#11 BYU",
+      "location": "Away",
+      "result": "L",
+      "score": "1-3",
+      "boxScoreUrl": "https://thesundevils.com/boxscore/19084",
+      "recapUrl": "https://thesundevils.com/news/2026/10/25/top-15-matchup-sees-8-volleyball-fall-at-11-byu"
+    }
+  ]
+}

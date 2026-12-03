@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-11-15T18:07:05.214594Z",
+  "season": "2026",
+  "team": "Stanford",
+  "startDate": "2026-11-09",
+  "endDate": "2026-11-15",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 13",
+      "dateIso": "2026-11-13",
+      "time": "7:00 PM",
+      "opponent": "Clemson",
+      "location": "Home",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://gostanford.com/boxscore/27610",
+      "recapUrl": "https://gostanford.com/news/2026/11/13/trio-powers-card-past-clemson"
+    },
+    {
+      "date": "Nov 14",
+      "dateIso": "2026-11-14",
+      "time": "7:00 PM",
+      "opponent": "Georgia Tech",
+      "location": "Home",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://gostanford.com/boxscore/27611",
+      "recapUrl": "https://gostanford.com/news/2026/11/14/stanford-sweeps-georgia-tech-wvb-2026"
+    }
+  ]
+}

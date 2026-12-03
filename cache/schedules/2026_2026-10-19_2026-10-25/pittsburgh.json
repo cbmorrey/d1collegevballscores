@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-10-29T05:57:16.222205Z",
+  "season": "2026",
+  "team": "Pittsburgh",
+  "startDate": "2026-10-19",
+  "endDate": "2026-10-25",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Oct 23",
+      "dateIso": "2026-10-23",
+      "time": "7 PM",
+      "opponent": "Georgia Tech",
+      "location": "Away",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://pittsburghpanthers.com/sports/womens-volleyball/stats/2026/georgia-tech/boxscore/15268",
+      "recapUrl": "https://pittsburghpanthers.com/news/2026/10/23/volleyball-no-2-pitt-rolls-past-georgia-tech-in-sweep"
+    },
+    {
+      "date": "Oct 25",
+      "dateIso": "2026-10-25",
+      "time": "1 PM",
+      "opponent": "Clemson",
+      "location": "Away",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://pittsburghpanthers.com/sports/womens-volleyball/stats/2026/clemson/boxscore/15269",
+      "recapUrl": "https://pittsburghpanthers.com/news/2026/10/25/volleyball-no-2-pitt-stays-unbeaten-on-the-road-by-overwhelming-clemson"
+    }
+  ]
+}

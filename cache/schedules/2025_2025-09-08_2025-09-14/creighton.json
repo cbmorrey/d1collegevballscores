@@ -1,0 +1,76 @@
+{
+  "cachedAt": "2026-10-29T05:55:00.252358Z",
+  "season": "2025",
+  "team": "Creighton",
+  "startDate": "2025-09-08",
+  "endDate": "2025-09-14",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 12",
+      "dateIso": "2025-09-12",
+      "time": "4:30 PM",
+      "opponent": "Rice vs. Northern Iowa",
+      "location": "Home",
+      "result": "",
+      "score": "",
+      "boxScoreUrl": "",
+      "recapUrl": ""
+    },
+    {
+      "date": "Sep 12",
+      "dateIso": "2025-09-12",
+      "time": "8:00 PM",
+      "opponent": "#4 Louisville",
+      "location": "Home",
+      "result": "L",
+      "score": "1-3",
+      "boxScoreUrl": "https://gocreighton.com/sports/womens-volleyball/stats/2025/louisville/boxscore/16326",
+      "recapUrl": "https://gocreighton.com/news/2025/9/12/-4-volleyball-hands-18-volleyball-rare-home-loss"
+    },
+    {
+      "date": "Sep 13",
+      "dateIso": "2025-09-13",
+      "time": "4:00 PM",
+      "opponent": "Rice",
+      "location": "Home",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://gocreighton.com/sports/womens-volleyball/stats/2025/rice/boxscore/16327",
+      "recapUrl": "https://gocreighton.com/news/2025/9/13/-18-volleyball-sweeps-rice-for-first-home-win"
+    },
+    {
+      "date": "Sep 13",
+      "dateIso": "2025-09-13",
+      "time": "6:30 PM",
+      "opponent": "Northern Iowa vs. #4 Louisville",
+      "location": "Home",
+      "result": "",
+      "score": "",
+      "boxScoreUrl": "",
+      "recapUrl": ""
+    },
+    {
+      "date": "Sep 14",
+      "dateIso": "2025-09-14",
+      "time": "12:00 PM",
+      "opponent": "Rice vs. #4 Louisville",
+      "location": "Home",
+      "result": "",
+      "score": "",
+      "boxScoreUrl": "",
+      "recapUrl": ""
+    },
+    {
+      "date": "Sep 14",
+      "dateIso": "2025-09-14",
+      "time": "3:30 PM",
+      "opponent": "Northern Iowa",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://gocreighton.com/sports/womens-volleyball/stats/2025/northern-iowa/boxscore/16328",
+      "recapUrl": "https://gocreighton.com/news/2025/9/14/-18-volleyball-serves-uni-3-0-defeat"
+    }
+  ]
+}

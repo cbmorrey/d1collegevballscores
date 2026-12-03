@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-10-29T05:57:26.075417Z",
+  "season": "2026",
+  "team": "Stanford",
+  "startDate": "2026-10-26",
+  "endDate": "2026-11-01",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Oct 28",
+      "dateIso": "2026-10-28",
+      "time": "7:00 PM",
+      "opponent": "California",
+      "location": "Away",
+      "result": "L",
+      "score": "0-3",
+      "boxScoreUrl": "https://gostanford.com/boxscore/27606",
+      "recapUrl": "https://gostanford.com/news/2026/10/29/bears-sweep-cardinal"
+    },
+    {
+      "date": "Oct 30",
+      "dateIso": "2026-10-30",
+      "time": "7:00 PM",
+      "opponent": "California",
+      "location": "Home",
+      "result": "",
+      "score": "",
+      "boxScoreUrl": "",
+      "recapUrl": "https://gostanford.com/news/2026/10/27/home-and-home-with-the-bears"
+    }
+  ]
+}

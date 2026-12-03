@@ -1,0 +1,21 @@
+{
+  "cachedAt": "2026-10-29T05:57:22.693275Z",
+  "season": "2026",
+  "team": "BYU",
+  "startDate": "2026-10-26",
+  "endDate": "2026-11-01",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Oct. 30",
+      "dateIso": "2026-10-30",
+      "time": "6:30 PM MDT",
+      "opponent": "Utah",
+      "location": "Home",
+      "result": "",
+      "score": "",
+      "boxScoreUrl": "",
+      "recapUrl": "https://byucougars.com/news/2026/10/27/no-9-byu-welcomes-utah-to-smith-fieldhouse-on-friday-night"
+    }
+  ]
+}

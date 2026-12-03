@@ -1,0 +1,43 @@
+{
+  "cachedAt": "2026-10-29T05:54:41.866365Z",
+  "season": "2025",
+  "team": "Stanford",
+  "startDate": "2025-09-08",
+  "endDate": "2025-09-14",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 9",
+      "dateIso": "2025-09-09",
+      "time": "6:30 PM",
+      "opponent": "#23 Missouri",
+      "location": "Away",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://gostanford.com/boxscore/25812",
+      "recapUrl": "https://gostanford.com/news/2025/09/10/rubin-sayer-power-card-past-mizzou"
+    },
+    {
+      "date": "Sep 12",
+      "dateIso": "2025-09-12",
+      "time": "6:00 PM",
+      "opponent": "Utah State",
+      "location": "Home",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://gostanford.com/boxscore/25813",
+      "recapUrl": "https://gostanford.com/news/2025/09/13/card-blocks-aggies"
+    },
+    {
+      "date": "Sep 14",
+      "dateIso": "2025-09-14",
+      "time": "3:00 PM",
+      "opponent": "UC Davis",
+      "location": "Home",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://gostanford.com/boxscore/25814",
+      "recapUrl": "https://gostanford.com/news/2025/09/15/sunday-sweep-wvb-2025"
+    }
+  ]
+}

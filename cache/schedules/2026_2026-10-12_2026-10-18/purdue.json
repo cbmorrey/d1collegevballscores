@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-10-29T05:57:56.699282Z",
+  "season": "2026",
+  "team": "Purdue",
+  "startDate": "2026-10-12",
+  "endDate": "2026-10-18",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Oct 15",
+      "dateIso": "2026-10-15",
+      "time": "",
+      "opponent": "Iowa",
+      "location": "Away",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://purduesports.com/boxscore/16823",
+      "recapUrl": "https://purduesports.com/news/2026/10/16/tindall-powers-13-purdue-to-sweep"
+    },
+    {
+      "date": "Oct 17",
+      "dateIso": "2026-10-17",
+      "time": "",
+      "opponent": "Nebraska",
+      "location": "Away",
+      "result": "L",
+      "score": "1-3",
+      "boxScoreUrl": "https://purduesports.com/boxscore/16824",
+      "recapUrl": "https://purduesports.com/news/2026/10/17/13-purdue-steals-set-from-1-nebraska"
+    }
+  ]
+}

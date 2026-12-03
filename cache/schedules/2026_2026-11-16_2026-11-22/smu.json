@@ -1,0 +1,21 @@
+{
+  "cachedAt": "2026-11-21T07:32:17.639834Z",
+  "season": "2026",
+  "team": "SMU",
+  "startDate": "2026-11-16",
+  "endDate": "2026-11-22",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 20",
+      "dateIso": "2026-11-20",
+      "time": "5pm CT",
+      "opponent": "Virginia Tech",
+      "location": "Away",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://smumustangs.com/sports/womens-volleyball/stats/2026/virginia-tech/boxscore/14574",
+      "recapUrl": "https://smumustangs.com/news/2026/11/20/volleyball-davis-erupts-for-17-kills-as-no-4-smu-sweeps-virginia-tech"
+    }
+  ]
+}

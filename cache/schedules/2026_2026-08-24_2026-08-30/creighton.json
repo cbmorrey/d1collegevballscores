@@ -1,0 +1,43 @@
+{
+  "cachedAt": "2026-10-29T05:56:58.039929Z",
+  "season": "2026",
+  "team": "Creighton",
+  "startDate": "2026-08-24",
+  "endDate": "2026-08-30",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Aug 28",
+      "dateIso": "2026-08-28",
+      "time": "6:00 PM",
+      "opponent": "#9 Purdue",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-2",
+      "boxScoreUrl": "https://gocreighton.com/sports/womens-volleyball/stats/2026/purdue/boxscore/16836",
+      "recapUrl": "https://gocreighton.com/news/2026/8/28/volleyball-vs-9-purdue"
+    },
+    {
+      "date": "Aug 29",
+      "dateIso": "2026-08-29",
+      "time": "4:00 PM",
+      "opponent": "#14 Minnesota",
+      "location": "Neutral",
+      "result": "L",
+      "score": "0-3",
+      "boxScoreUrl": "https://gocreighton.com/sports/womens-volleyball/stats/2026/minnesota/boxscore/16837",
+      "recapUrl": "https://gocreighton.com/news/2026/8/29/volleyball-vs-14-minnesota"
+    },
+    {
+      "date": "Aug 30",
+      "dateIso": "2026-08-30",
+      "time": "12:00 PM",
+      "opponent": "#20 USC",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://gocreighton.com/sports/womens-volleyball/stats/2026/usc/boxscore/16838",
+      "recapUrl": "https://gocreighton.com/news/2026/8/30/-13-volleyball-earns-b1g-four-set-win-over-20-usc"
+    }
+  ]
+}

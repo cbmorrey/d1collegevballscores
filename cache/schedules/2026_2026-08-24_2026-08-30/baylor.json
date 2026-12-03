@@ -1,0 +1,43 @@
+{
+  "cachedAt": "2026-10-29T05:57:02.462185Z",
+  "season": "2026",
+  "team": "Baylor",
+  "startDate": "2026-08-24",
+  "endDate": "2026-08-30",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Aug 28",
+      "dateIso": "2026-08-28",
+      "time": "9 p.m.",
+      "opponent": "San Diego",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://baylorbears.com/sports/womens-volleyball/stats/2026/san-diego/boxscore/29825",
+      "recapUrl": "https://baylorbears.com/news/2026/8/29/volleyball-no-21-vb-sweeps-away-san-diego-in-season-opener"
+    },
+    {
+      "date": "Aug 30",
+      "dateIso": "2026-08-30",
+      "time": "12 a.m.",
+      "opponent": "Hawaii",
+      "location": "Away",
+      "result": "W",
+      "score": "3-2",
+      "boxScoreUrl": "https://baylorbears.com/sports/womens-volleyball/stats/2026/hawaii/boxscore/29826",
+      "recapUrl": "https://baylorbears.com/news/2026/8/30/volleyball-no-21-vb-tops-hawaii-in-five-set-thriller"
+    },
+    {
+      "date": "Aug 30",
+      "dateIso": "2026-08-30",
+      "time": "7 pm",
+      "opponent": "Georgia Southern",
+      "location": "Home",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://baylorbears.com/sports/womens-volleyball/stats/2026/georgia-southern/boxscore/29827",
+      "recapUrl": "https://baylorbears.com/news/2026/8/30/no-21-vb-tops-georgia-southern-to-sweep-wahine-volleyball-classic"
+    }
+  ]
+}

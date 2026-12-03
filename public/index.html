@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>D1 Women's Volleyball Scores — AVCA Top 25 Dashboard</title>
+  <meta name="description" content="Track weekly scores and results for the AVCA Top 25 Division I Women's College Volleyball teams. Powered by official AVCA rankings and verified box score links." />
+  <meta property="og:title" content="D1 Volleyball Scores Dashboard" />
+  <meta property="og:description" content="Weekly scores for AVCA Top 25 D1 Women's Volleyball teams." />
+  <link rel="stylesheet" href="app.css" />
+</head>
+<body>
+
+  <!-- ── Site Header ── -->
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="/" class="logo" aria-label="D1 Volleyball Scores Home">
+        <div class="logo-icon" aria-hidden="true">🏐</div>
+        <div class="logo-text">
+          D1 VB Scores
+          <span>AVCA Top 25 · Women's Division I</span>
+        </div>
+      </a>
+      <div class="header-spacer"></div>
+      <div class="header-badge" id="server-status-badge">
+        <div class="status-dot"></div>
+        Live Dashboard
+      </div>
+    </div>
+  </header>
+
+  <!-- ── Main Content ── -->
+  <main class="main-wrapper" id="main-content" role="main">
+
+    <!-- Controls Panel -->
+    <section class="controls-panel" aria-label="Data filters">
+      <div class="control-group">
+        <label for="season-select">Season</label>
+        <select id="season-select" class="control-select" aria-label="Select season">
+          <option value="2026" selected>2026 Season</option>
+          <option value="2025">2025 Season</option>
+          <option value="2024">2024 Season</option>
+          <option value="2023">2023 Season</option>
+          <option value="2022">2022 Season</option>
+        </select>
+      </div>
+
+      <div class="control-group">
+        <label for="week-select">Poll Week</label>
+        <select id="week-select" class="control-select" aria-label="Select poll week">
+          <option value="preseason" selected>Preseason</option>
+          <option value="week-1">Week 1</option>
+          <option value="week-2">Week 2</option>
+          <option value="week-3">Week 3</option>
+          <option value="week-4">Week 4</option>
+          <option value="week-5">Week 5</option>
+          <option value="week-6">Week 6</option>
+          <option value="week-7">Week 7</option>
+          <option value="week-8">Week 8</option>
+          <option value="week-9">Week 9</option>
+          <option value="week-10">Week 10</option>
+          <option value="week-11">Week 11</option>
+          <option value="week-12">Week 12</option>
+          <option value="week-13">Week 13</option>
+          <option value="week-14">Week 14</option>
+          <option value="week-15">Week 15</option>
+          <option value="final">Final</option>
+        </select>
+      </div>
+
+      <button id="load-btn" class="btn-load" aria-label="Load rankings and scores">
+        <div class="spinner" aria-hidden="true"></div>
+        <span class="btn-label">Load Rankings</span>
+      </button>
+
+      <div id="poll-info-bar" class="poll-info-bar" style="display:none;" role="status" aria-live="polite">
+        <span class="info-label">Poll:</span>
+        <span class="info-value" id="poll-date-label">—</span>
+        <span class="info-sep">|</span>
+        <span class="info-label">Week Date Range:</span>
+        <span class="info-value" id="poll-daterange-label">—</span>
+        <button id="refresh-scrape-btn" class="btn-refresh-scrape" type="button" style="display:none;" title="Re-scrape live match scores via GitHub Actions">
+          ↻ Refresh Scores
+        </button>
+      </div>
+    </section>
+
+    <!-- Live Cloud Scrape Progress Banner -->
+    <div id="scrape-progress-banner" class="scrape-progress-banner" style="display:none;" role="status" aria-live="polite">
+      <div class="scrape-progress-spinner" aria-hidden="true"></div>
+      <span id="scrape-progress-text">Queueing cloud scrape on GitHub Actions…</span>
+      <span id="scrape-progress-elapsed" class="scrape-progress-elapsed">0:00</span>
+    </div>
+
+    <!-- Content Grid -->
+    <div class="content-grid">
+
+      <!-- Left: Rankings List -->
+      <aside aria-label="AVCA Top 25 Rankings">
+        <div class="section-header">
+          <span class="section-title">🏆 AVCA Top 25</span>
+          <span class="section-count" id="rankings-count" aria-live="polite"></span>
+        </div>
+
+        <div class="rankings-panel" role="region" aria-label="Top 25 rankings list">
+          <div class="rankings-panel-header">
+            <span class="panel-icon">📊</span>
+            <span class="panel-title">Rankings</span>
+            <span class="panel-subtitle" id="rankings-panel-subtitle">Select a season & week</span>
+          </div>
+          <ul class="rankings-list" id="rankings-list" role="list" aria-label="Team rankings">
+            <li style="padding:2rem; text-align:center; color:var(--c-text-muted); font-size:0.875rem;">
+              Select a season and week, then click <strong>Load Rankings</strong>
+            </li>
+          </ul>
+        </div>
+      </aside>
+
+      <!-- Right: Main Display Area (Results & Upcoming Slate) -->
+      <section class="main-display-area" aria-label="Scores and Upcoming Slate">
+
+        <!-- View Switcher Tabs -->
+        <div class="view-switcher" role="tablist" aria-label="View Selection">
+          <button class="view-tab active" id="tab-results" role="tab" aria-selected="true" aria-controls="results-section">
+            <span class="tab-icon" aria-hidden="true">📅</span>
+            <span class="tab-label" id="tab-results-label">Match Results</span>
+          </button>
+          <button class="view-tab" id="tab-slate" role="tab" aria-selected="false" aria-controls="slate-section">
+            <span class="tab-icon" aria-hidden="true">📋</span>
+            <span class="tab-label" id="tab-slate-label">Upcoming Slate</span>
+            <span class="tab-badge" id="slate-badge" style="display:none;">0</span>
+          </button>
+          <button class="view-tab" id="tab-both" role="tab" aria-selected="false" aria-controls="both-sections">
+            <span class="tab-icon" aria-hidden="true">👁️</span>
+            <span class="tab-label">View Both</span>
+          </button>
+        </div>
+
+        <!-- 1. Results Section -->
+        <div class="view-section active" id="results-section">
+          <div class="section-header">
+            <div class="section-title-group">
+              <span class="section-title">📅 Match Results</span>
+              <span class="section-count" id="scores-loaded-count" aria-live="polite"></span>
+            </div>
+            <button id="toggle-all-btn" class="btn-toggle-all" aria-label="Expand all match results" style="display:none;">
+              <span class="toggle-icon" aria-hidden="true">⤢</span>
+              <span class="toggle-text">Expand All</span>
+            </button>
+          </div>
+
+          <div id="scores-panel" class="scores-panel">
+            <div class="empty-state" id="scores-empty-state">
+              <div class="empty-icon">🏐</div>
+              <div class="empty-title">No data loaded yet</div>
+              <p class="empty-desc">Choose a season and poll week above, then click <strong>Load Rankings</strong> to fetch the Top 25 and their match results.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. Upcoming Slate Section -->
+        <div class="view-section" id="slate-section" style="display:none;">
+          <div class="section-header">
+            <div class="section-title-group">
+              <span class="section-title" id="slate-section-title">📋 Upcoming Match Slate</span>
+              <span class="section-count" id="slate-loaded-count" aria-live="polite"></span>
+            </div>
+            <div class="slate-date-badge" id="slate-daterange-badge" style="display:none;"></div>
+          </div>
+
+          <div id="slate-panel" class="slate-panel">
+            <div class="empty-state" id="slate-empty-state">
+              <div class="empty-icon">📋</div>
+              <div class="empty-title">No upcoming slate loaded</div>
+              <p class="empty-desc">Click <strong>Load Rankings</strong> to generate the upcoming week's match slate.</p>
+            </div>
+            <div id="slate-matches-list" class="slate-matches-list" style="display:none;"></div>
+          </div>
+        </div>
+
+      </section>
+
+    </div><!-- .content-grid -->
+
+  </main>
+
+  <!-- Passcode / Cloud Scrape Modal -->
+  <div id="scrape-modal" class="scrape-modal-backdrop" style="display:none;" role="dialog" aria-modal="true" aria-labelledby="scrape-modal-title">
+    <div class="scrape-modal-card">
+      <div class="scrape-modal-header">
+        <span class="scrape-modal-icon" aria-hidden="true">☁️</span>
+        <h2 id="scrape-modal-title" class="scrape-modal-title">Trigger Cloud Scrape</h2>
+      </div>
+      <p id="scrape-modal-desc" class="scrape-modal-desc">
+        Enter your passcode to run the GitHub Actions scraper and publish updated data (~60–90s).
+      </p>
+      <form id="scrape-modal-form" class="scrape-modal-form">
+        <label for="scrape-passcode-input" class="scrape-modal-label">Passcode</label>
+        <input
+          id="scrape-passcode-input"
+          class="scrape-modal-input"
+          type="password"
+          placeholder="Enter scrape passcode"
+          autocomplete="current-password"
+          required
+        />
+        <label class="scrape-remember-row">
+          <input type="checkbox" id="scrape-remember-cb" checked />
+          <span>Remember passcode in this browser</span>
+        </label>
+        <div id="scrape-modal-error" class="scrape-modal-error" style="display:none;"></div>
+        <div class="scrape-modal-actions">
+          <button type="button" id="scrape-cancel-btn" class="btn-modal-cancel">Cancel</button>
+          <button type="submit" id="scrape-submit-btn" class="btn-modal-submit">Start Scrape</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div id="toast-container" aria-live="assertive" aria-atomic="true"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

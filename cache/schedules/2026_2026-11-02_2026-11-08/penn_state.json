@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-11-09T05:32:36.266720Z",
+  "season": "2026",
+  "team": "Penn State",
+  "startDate": "2026-11-02",
+  "endDate": "2026-11-08",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 6",
+      "dateIso": "2026-11-06",
+      "time": "",
+      "opponent": "#19 Minnesota",
+      "location": "Away",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://gopsusports.com/boxscore/19436",
+      "recapUrl": "https://gopsusports.com/news/2026/11/7/martin-tallies-2000th-kill-in-womens-volleyballs-3-1-win-at-no-19-minnesota"
+    },
+    {
+      "date": "Nov 8",
+      "dateIso": "2026-11-08",
+      "time": "",
+      "opponent": "#7 Wisconsin",
+      "location": "Away",
+      "result": "W",
+      "score": "3-2",
+      "boxScoreUrl": "https://gopsusports.com/boxscore/19437",
+      "recapUrl": ""
+    }
+  ]
+}

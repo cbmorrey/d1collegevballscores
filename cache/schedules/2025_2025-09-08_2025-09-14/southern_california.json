@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-10-29T05:54:57.613926Z",
+  "season": "2025",
+  "team": "Southern California",
+  "startDate": "2025-09-08",
+  "endDate": "2025-09-14",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 11",
+      "dateIso": "2025-09-11",
+      "time": "6:00 p.m. PT",
+      "opponent": "#19 BYU",
+      "location": "Neutral",
+      "result": "L",
+      "score": "0-3",
+      "boxScoreUrl": "https://usctrojans.com/sports/womens-volleyball/stats/2025/byu/boxscore/34747",
+      "recapUrl": "https://usctrojans.com/news/2025/9/11/no-16-usc-womens-volleyball-falls-to-no-19-byu"
+    },
+    {
+      "date": "Sep 12",
+      "dateIso": "2025-09-12",
+      "time": "3:30 p.m. PT",
+      "opponent": "Western Michigan",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://usctrojans.com/sports/womens-volleyball/stats/2025/western-michigan/boxscore/34748",
+      "recapUrl": "https://usctrojans.com/news/2025/9/12/no-16-usc-womens-volleyball-bucks-broncos-at-the-bluff-in-3-0-sweep"
+    }
+  ]
+}

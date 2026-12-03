@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-10-29T05:57:24.010800Z",
+  "season": "2026",
+  "team": "Washington",
+  "startDate": "2026-10-19",
+  "endDate": "2026-10-25",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Oct 23",
+      "dateIso": "2026-10-23",
+      "time": "6:00 PM",
+      "opponent": "Wisconsin",
+      "location": "Away",
+      "result": "W",
+      "score": "3-2",
+      "boxScoreUrl": "https://gohuskies.com/sports/womens-volleyball/stats/2026/wisconsin/boxscore/25295",
+      "recapUrl": "https://gohuskies.com/news/2026/10/23/volleyball-mateskas-31-kills-power-upset-at-no-6-wisconsin"
+    },
+    {
+      "date": "Oct 25",
+      "dateIso": "2026-10-25",
+      "time": "11:00 AM",
+      "opponent": "Minnesota",
+      "location": "Away",
+      "result": "L",
+      "score": "0-3",
+      "boxScoreUrl": "https://gohuskies.com/sports/womens-volleyball/stats/2026/minnesota/boxscore/25296",
+      "recapUrl": "https://gohuskies.com/news/2026/10/25/volleyball-washington-can-t-find-footing-at-minnesota"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "cachedAt": "2026-11-14T17:49:16.536741Z",
+  "season": "2026",
+  "team": "Baylor",
+  "startDate": "2026-11-09",
+  "endDate": "2026-11-15",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 12",
+      "dateIso": "2026-11-12",
+      "time": "7 p.m.",
+      "opponent": "BYU",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://baylorbears.com/sports/womens-volleyball/stats/2026/byu/boxscore/29813",
+      "recapUrl": "https://baylorbears.com/news/2026/11/12/volleyball-23-vb-takes-down-7-byu-in-four-set-thriller"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-10-29T05:56:51.810735Z",
+  "season": "2026",
+  "team": "Kentucky",
+  "startDate": "2026-08-24",
+  "endDate": "2026-08-30",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Aug 28",
+      "dateIso": "2026-08-28",
+      "time": "",
+      "opponent": "Utah State",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://ukathletics.com/boxscore/ukvb-non-conference-schedule-finalized-with-bluegrass-battle/",
+      "recapUrl": "https://ukathletics.com/news/2026/08/28/no-3-kentucky-sweeps-utah-state-in-home-opener/"
+    },
+    {
+      "date": "Aug 29",
+      "dateIso": "2026-08-29",
+      "time": "",
+      "opponent": "South Florida",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://ukathletics.com/boxscore/south-florida/",
+      "recapUrl": "https://ukathletics.com/news/2026/08/29/craig-skinner-wins-500th-game-in-sweep-of-south-florida/"
+    }
+  ]
+}

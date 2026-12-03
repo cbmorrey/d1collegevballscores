@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-11-18T07:20:51.571516Z",
+  "season": "2026",
+  "team": "Purdue",
+  "startDate": "2026-09-21",
+  "endDate": "2026-09-27",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 24",
+      "dateIso": "2026-09-24",
+      "time": "",
+      "opponent": "Maryland",
+      "location": "Home",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://purduesports.com/boxscore/16817",
+      "recapUrl": "https://purduesports.com/news/2026/09/24/the-streak-continues-purdue-sweeps-maryland"
+    },
+    {
+      "date": "Sep 27",
+      "dateIso": "2026-09-27",
+      "time": "",
+      "opponent": "Wisconsin",
+      "location": "Home",
+      "result": "L",
+      "score": "0-3",
+      "boxScoreUrl": "https://purduesports.com/boxscore/16818",
+      "recapUrl": "https://purduesports.com/news/2026/09/27/10-purdue-falls-to-6-wisconsin"
+    }
+  ]
+}

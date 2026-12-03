@@ -1,0 +1,21 @@
+{
+  "cachedAt": "2026-11-18T07:20:53.971207Z",
+  "season": "2026",
+  "team": "Tennessee",
+  "startDate": "2026-09-21",
+  "endDate": "2026-09-27",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 25",
+      "dateIso": "2026-09-25",
+      "time": "7 p.m. ET",
+      "opponent": "#7 Texas",
+      "location": "Neutral",
+      "result": "L",
+      "score": "2-3",
+      "boxScoreUrl": "https://utsports.com/sports/womens-volleyball/stats/2026/texas/boxscore/30050",
+      "recapUrl": "https://utsports.com/news/2026/9/25/volleyball-13-tennessee-falls-in-five-sets-against-7-texas"
+    }
+  ]
+}

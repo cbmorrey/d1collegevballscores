@@ -1,0 +1,43 @@
+{
+  "cachedAt": "2026-10-29T05:56:55.049730Z",
+  "season": "2026",
+  "team": "Texas A&M",
+  "startDate": "2026-08-24",
+  "endDate": "2026-08-30",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Aug 28",
+      "dateIso": "2026-08-28",
+      "time": "11:00 AM",
+      "opponent": "GCU",
+      "location": "Home",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://12thman.com/boxscore/14976",
+      "recapUrl": "https://12thman.com/news/2026/08/28/vb-vs-gcu#highlights"
+    },
+    {
+      "date": "Aug 28",
+      "dateIso": "2026-08-28",
+      "time": "7:45 PM",
+      "opponent": "Arkansas State",
+      "location": "Home",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://12thman.com/boxscore/14991",
+      "recapUrl": "https://12thman.com/news/2026/08/28/no-8-volleyball-sweeps-arkansas-state-on-banner-drop-night-3-0#highlights"
+    },
+    {
+      "date": "Aug 29",
+      "dateIso": "2026-08-29",
+      "time": "7:00 PM",
+      "opponent": "Cal Poly",
+      "location": "Home",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://12thman.com/boxscore/14978",
+      "recapUrl": "https://12thman.com/news/2026/08/29/no-8-volleyball-sweep-cal-poly-to-close-texas-aandm-invitational-3-0#highlights"
+    }
+  ]
+}

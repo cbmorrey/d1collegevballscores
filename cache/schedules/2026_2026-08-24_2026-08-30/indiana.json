@@ -1,0 +1,21 @@
+{
+  "cachedAt": "2026-10-29T05:56:59.548459Z",
+  "season": "2026",
+  "team": "Indiana",
+  "startDate": "2026-08-24",
+  "endDate": "2026-08-30",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Aug 28",
+      "dateIso": "2026-08-28",
+      "time": "7 p.m.",
+      "opponent": "#7 Louisville",
+      "location": "Away",
+      "result": "L",
+      "score": "0-3",
+      "boxScoreUrl": "https://iuhoosiers.com/sports/womens-volleyball/stats/2026/-7-louisville/boxscore/28594",
+      "recapUrl": "https://iuhoosiers.com/news/2026/8/28/womens-volleyball-louisville-recap-1"
+    }
+  ]
+}

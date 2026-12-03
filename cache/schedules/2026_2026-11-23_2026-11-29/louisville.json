@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-12-01T16:38:24.147248Z",
+  "season": "2026",
+  "team": "Louisville",
+  "startDate": "2026-11-23",
+  "endDate": "2026-11-29",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 25",
+      "dateIso": "2026-11-25",
+      "time": "4:00 p.m.",
+      "opponent": "#19 North Carolina",
+      "location": "Away",
+      "result": "W",
+      "score": "3-2",
+      "boxScoreUrl": "https://gocards.com/sports/womens-volleyball/stats/2026/-19-north-carolina/boxscore/26435",
+      "recapUrl": "https://gocards.com/news/2026/11/25/womens-volleyball-cards-come-back-to-defeat-no-19-north-carolina-in-five"
+    },
+    {
+      "date": "Nov 28",
+      "dateIso": "2026-11-28",
+      "time": "1:00 p.m.",
+      "opponent": "#3 SMU",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://gocards.com/sports/womens-volleyball/stats/2026/-3-smu/boxscore/26436",
+      "recapUrl": "https://gocards.com/news/2026/11/28/womens-volleyball-no-4-cards-earn-four-set-win-against-no-3-smu-to-close-regular-season"
+    }
+  ]
+}

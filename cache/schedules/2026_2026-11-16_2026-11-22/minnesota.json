@@ -1,0 +1,21 @@
+{
+  "cachedAt": "2026-11-21T07:32:34.059398Z",
+  "season": "2026",
+  "team": "Minnesota",
+  "startDate": "2026-11-16",
+  "endDate": "2026-11-22",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 17",
+      "dateIso": "2026-11-17",
+      "time": "7:30 PM",
+      "opponent": "#1 Nebraska",
+      "location": "Away",
+      "result": "L",
+      "score": "1-3",
+      "boxScoreUrl": "https://gophersports.com/sports/womens-volleyball/stats/2026/nebraska/boxscore/22940",
+      "recapUrl": "https://gophersports.com/news/2026/11/17/volleyball-no-18-minnesota-falls-in-four-to-no-1-nebraska"
+    }
+  ]
+}

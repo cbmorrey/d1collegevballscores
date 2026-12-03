@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-11-09T05:32:46.806723Z",
+  "season": "2026",
+  "team": "North Carolina",
+  "startDate": "2026-11-02",
+  "endDate": "2026-11-08",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 6",
+      "dateIso": "2026-11-06",
+      "time": "12 PM CT/1 PM ET",
+      "opponent": "#5 SMU",
+      "location": "Away",
+      "result": "L",
+      "score": "0-3",
+      "boxScoreUrl": "https://goheels.com/sports/womens-volleyball/stats/2026/-5-smu/boxscore/26983",
+      "recapUrl": "https://goheels.com/news/2026/11/6/no-20-volleyball-falls-to-no-5-smu"
+    },
+    {
+      "date": "Nov 8",
+      "dateIso": "2026-11-08",
+      "time": "1:00 PM",
+      "opponent": "#2 Pitt",
+      "location": "Away",
+      "result": "L",
+      "score": "0-3",
+      "boxScoreUrl": "https://goheels.com/sports/womens-volleyball/stats/2026/-2-pitt/boxscore/26984",
+      "recapUrl": "https://goheels.com/news/2026/11/8/no-20-volleyball-drops-match-to-no-2-pitt-3-0"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-10-29T05:57:16.647702Z",
+  "season": "2026",
+  "team": "SMU",
+  "startDate": "2026-10-19",
+  "endDate": "2026-10-25",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Oct 23",
+      "dateIso": "2026-10-23",
+      "time": "5pm CT",
+      "opponent": "Clemson",
+      "location": "Away",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://smumustangs.com/sports/womens-volleyball/stats/2026/clemson/boxscore/14566",
+      "recapUrl": "https://smumustangs.com/news/2026/10/23/volleyball-no-7-mustangs-crush-tigers-in-clemson"
+    },
+    {
+      "date": "Oct 25",
+      "dateIso": "2026-10-25",
+      "time": "12:30pm CT",
+      "opponent": "Georgia Tech",
+      "location": "Away",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://smumustangs.com/sports/womens-volleyball/stats/2026/georgia-tech/boxscore/14567",
+      "recapUrl": "https://smumustangs.com/news/2026/10/25/volleyball-no-7-smu-collects-road-sweep-at-georgia-tech"
+    }
+  ]
+}

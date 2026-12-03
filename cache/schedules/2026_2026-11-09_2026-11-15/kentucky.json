@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-11-16T06:35:51.560519Z",
+  "season": "2026",
+  "team": "Kentucky",
+  "startDate": "2026-11-09",
+  "endDate": "2026-11-15",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 13",
+      "dateIso": "2026-11-13",
+      "time": "",
+      "opponent": "South Carolina",
+      "location": "Away",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://ukathletics.com/boxscore/south-carolina-56/",
+      "recapUrl": "https://ukathletics.com/news/2026/11/13/482-hitting-efficiency-powers-no-6-kentucky-past-south-carolina/"
+    },
+    {
+      "date": "Nov 15",
+      "dateIso": "2026-11-15",
+      "time": "",
+      "opponent": "Georgia",
+      "location": "Away",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://ukathletics.com/boxscore/georgia-66/",
+      "recapUrl": "https://ukathletics.com/news/2026/11/15/kentucky-sweeps-georgia-earns-no-2-seed-for-sec-tournament/"
+    }
+  ]
+}

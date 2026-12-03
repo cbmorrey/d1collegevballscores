@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-11-18T07:20:49.711869Z",
+  "season": "2026",
+  "team": "Wisconsin",
+  "startDate": "2026-09-14",
+  "endDate": "2026-09-20",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 17",
+      "dateIso": "2026-09-17",
+      "time": "7 PM",
+      "opponent": "Marquette",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://uwbadgers.com/sports/womens-volleyball/stats/2026/marquette/boxscore/17246",
+      "recapUrl": "https://uwbadgers.com/news/2026/9/17/volleyball-no-6-badgers-defeat-marquette-in-four-sets"
+    },
+    {
+      "date": "Sep 18",
+      "dateIso": "2026-09-18",
+      "time": "7 PM",
+      "opponent": "Milwaukee",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://uwbadgers.com/sports/womens-volleyball/stats/2026/milwaukee/boxscore/17247",
+      "recapUrl": "https://uwbadgers.com/news/2026/9/18/volleyball-no-6-badgers-rally-past-milwaukee"
+    }
+  ]
+}

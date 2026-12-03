@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-11-09T05:32:31.112958Z",
+  "season": "2026",
+  "team": "Wisconsin",
+  "startDate": "2026-11-02",
+  "endDate": "2026-11-08",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 5",
+      "dateIso": "2026-11-05",
+      "time": "7 PM",
+      "opponent": "Michigan State",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://uwbadgers.com/sports/womens-volleyball/stats/2026/michigan-state/boxscore/17260",
+      "recapUrl": "https://uwbadgers.com/news/2026/11/5/volleyball-no-7-badgers-outlast-michigan-state-in-four-sets"
+    },
+    {
+      "date": "Nov 8",
+      "dateIso": "2026-11-08",
+      "time": "3 PM",
+      "opponent": "#11 Penn State",
+      "location": "Neutral",
+      "result": "L",
+      "score": "2-3",
+      "boxScoreUrl": "https://uwbadgers.com/sports/womens-volleyball/stats/2026/penn-state/boxscore/17261",
+      "recapUrl": "https://uwbadgers.com/news/2026/11/8/volleyball-no-7-badgers-drop-five-set-battle-to-no-11-penn-state"
+    }
+  ]
+}

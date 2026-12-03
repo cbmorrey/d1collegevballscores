@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-10-29T05:57:57.912274Z",
+  "season": "2026",
+  "team": "Penn State",
+  "startDate": "2026-10-12",
+  "endDate": "2026-10-18",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Oct 16",
+      "dateIso": "2026-10-16",
+      "time": "",
+      "opponent": "UCLA",
+      "location": "Away",
+      "result": "L",
+      "score": "2-3",
+      "boxScoreUrl": "https://gopsusports.com/boxscore/19430",
+      "recapUrl": ""
+    },
+    {
+      "date": "Oct 17",
+      "dateIso": "2026-10-17",
+      "time": "",
+      "opponent": "Southern California",
+      "location": "Away",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://gopsusports.com/boxscore/19431",
+      "recapUrl": "https://gopsusports.com/news/2026/10/18/no-15-womens-volleyball-bounces-back-with-sweep-of-usc"
+    }
+  ]
+}

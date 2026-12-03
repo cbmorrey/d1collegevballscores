@@ -1,0 +1,21 @@
+{
+  "cachedAt": "2026-10-29T05:57:22.045152Z",
+  "season": "2026",
+  "team": "Kentucky",
+  "startDate": "2026-10-26",
+  "endDate": "2026-11-01",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Oct 30",
+      "dateIso": "2026-10-30",
+      "time": "7:00 pm",
+      "opponent": "Missouri",
+      "location": "Neutral",
+      "result": "",
+      "score": "",
+      "boxScoreUrl": "",
+      "recapUrl": ""
+    }
+  ]
+}

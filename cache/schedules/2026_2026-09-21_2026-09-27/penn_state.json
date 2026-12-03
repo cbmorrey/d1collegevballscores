@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-11-18T07:20:54.218217Z",
+  "season": "2026",
+  "team": "Penn State",
+  "startDate": "2026-09-21",
+  "endDate": "2026-09-27",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 25",
+      "dateIso": "2026-09-25",
+      "time": "",
+      "opponent": "Michigan",
+      "location": "Away",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://gopsusports.com/boxscore/19424",
+      "recapUrl": ""
+    },
+    {
+      "date": "Sep 27",
+      "dateIso": "2026-09-27",
+      "time": "",
+      "opponent": "Michigan State",
+      "location": "Away",
+      "result": "L",
+      "score": "1-3",
+      "boxScoreUrl": "https://gopsusports.com/boxscore/19425",
+      "recapUrl": ""
+    }
+  ]
+}

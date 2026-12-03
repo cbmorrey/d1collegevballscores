@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-11-18T07:20:51.373594Z",
+  "season": "2026",
+  "team": "Arizona State",
+  "startDate": "2026-09-21",
+  "endDate": "2026-09-27",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 25",
+      "dateIso": "2026-09-25",
+      "time": "",
+      "opponent": "West Virginia",
+      "location": "Away",
+      "result": "L",
+      "score": "2-3",
+      "boxScoreUrl": "https://thesundevils.com/boxscore/19071",
+      "recapUrl": "https://thesundevils.com/news/2026/09/25/five-set-match-at-west-virginia-sees-9-volleyball-come-up-short"
+    },
+    {
+      "date": "Sep 27",
+      "dateIso": "2026-09-27",
+      "time": "",
+      "opponent": "Cincinnati",
+      "location": "Away",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://thesundevils.com/boxscore/19072",
+      "recapUrl": "https://thesundevils.com/news/2026/09/27/glovers-strong-afternoon-leads-9-volleyball-to-win-at-cincinnati"
+    }
+  ]
+}

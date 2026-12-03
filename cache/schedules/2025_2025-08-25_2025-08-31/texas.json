@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-10-29T05:54:11.423572Z",
+  "season": "2025",
+  "team": "Texas",
+  "startDate": "2025-08-25",
+  "endDate": "2025-08-31",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Aug 29",
+      "dateIso": "2025-08-29",
+      "time": "8:30 pm CT",
+      "opponent": "#12 Creighton",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://texassports.com/sports/womens-volleyball/stats/2025/creighton/boxscore/16999",
+      "recapUrl": "https://texassports.com/news/2025/8/30/no-5-volleyball-sweeps-no-12-creighton-at-opening-spike-classic"
+    },
+    {
+      "date": "Aug 31",
+      "dateIso": "2025-08-31",
+      "time": "1:00 pm CT",
+      "opponent": "#8 Wisconsin",
+      "location": "Away",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://texassports.com/sports/womens-volleyball/stats/2025/wisconsin/boxscore/17000",
+      "recapUrl": "https://texassports.com/news/2025/8/31/no-5-volleyball-rolls-past-no-8-wisconsin-at-opening-spike-classic"
+    }
+  ]
+}

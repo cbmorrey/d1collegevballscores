@@ -1,0 +1,21 @@
+{
+  "cachedAt": "2026-11-21T07:32:23.555984Z",
+  "season": "2026",
+  "team": "Wisconsin",
+  "startDate": "2026-11-16",
+  "endDate": "2026-11-22",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 17",
+      "dateIso": "2026-11-17",
+      "time": "7 PM",
+      "opponent": "Northwestern",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://uwbadgers.com/sports/womens-volleyball/stats/2026/northwestern/boxscore/17264",
+      "recapUrl": "https://uwbadgers.com/news/2026/11/17/volleyball-no-9-badgers-sweep-northwestern-in-regular-finale"
+    }
+  ]
+}

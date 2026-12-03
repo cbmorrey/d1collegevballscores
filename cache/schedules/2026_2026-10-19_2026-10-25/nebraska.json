@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-10-29T05:57:16.545327Z",
+  "season": "2026",
+  "team": "Nebraska",
+  "startDate": "2026-10-19",
+  "endDate": "2026-10-25",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Oct 22",
+      "dateIso": "2026-10-22",
+      "time": "",
+      "opponent": "UCLA",
+      "location": "Home",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://huskers.com/boxscore/25130",
+      "recapUrl": "https://huskers.com/news/2026/10/23/no-1-huskers-breeze-by-bruins"
+    },
+    {
+      "date": "Oct 24",
+      "dateIso": "2026-10-24",
+      "time": "",
+      "opponent": "USC",
+      "location": "Home",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://huskers.com/boxscore/25129",
+      "recapUrl": "https://huskers.com/news/2026/10/25/no-1-huskers-match-program-record-in-saturday-sweep"
+    }
+  ]
+}

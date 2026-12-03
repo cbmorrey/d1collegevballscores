@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-12-01T16:38:21.705360Z",
+  "season": "2026",
+  "team": "Pittsburgh",
+  "startDate": "2026-11-23",
+  "endDate": "2026-11-29",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 24",
+      "dateIso": "2026-11-24",
+      "time": "7 PM",
+      "opponent": "#24 Stanford",
+      "location": "Away",
+      "result": "W",
+      "score": "3-2",
+      "boxScoreUrl": "https://pittsburghpanthers.com/sports/womens-volleyball/stats/2026/-24-stanford/boxscore/15278",
+      "recapUrl": "https://pittsburghpanthers.com/news/2026/11/24/volleyball-no-2-pitt-reverse-sweeps-no-24-stanford-to-clinch-share-of-acc-crown"
+    },
+    {
+      "date": "Nov 28",
+      "dateIso": "2026-11-28",
+      "time": "1 PM",
+      "opponent": "NC State",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://pittsburghpanthers.com/sports/womens-volleyball/stats/2026/nc-state/boxscore/15279",
+      "recapUrl": "https://pittsburghpanthers.com/news/2026/11/28/volleyball-no-2-pitt-sweeps-nc-state-claims-acc-championship-outright"
+    }
+  ]
+}

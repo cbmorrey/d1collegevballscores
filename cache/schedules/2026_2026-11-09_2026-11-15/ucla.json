@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-11-18T08:01:49.867254Z",
+  "season": "2026",
+  "team": "UCLA",
+  "startDate": "2026-11-09",
+  "endDate": "2026-11-15",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 12",
+      "dateIso": "2026-11-12",
+      "time": "11:00 AM PST",
+      "opponent": "#18 Washington",
+      "location": "Home",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://uclabruins.com/boxscore/19078",
+      "recapUrl": "https://uclabruins.com/news/2026/11/12/singletary-powers-ucla-to-four-set-victory-over-no-18-washington-3-1"
+    },
+    {
+      "date": "Nov 14",
+      "dateIso": "2026-11-14",
+      "time": "2:00 PM PST",
+      "opponent": "#12 Oregon",
+      "location": "Home",
+      "result": "L",
+      "score": "1-3",
+      "boxScoreUrl": "https://uclabruins.com/boxscore/19079",
+      "recapUrl": "https://uclabruins.com/news/2026/11/14/womens-volleyball-falls-to-no-12-oregon-in-four-sets-3-1"
+    }
+  ]
+}

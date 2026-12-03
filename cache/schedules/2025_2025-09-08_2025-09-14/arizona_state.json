@@ -1,0 +1,43 @@
+{
+  "cachedAt": "2026-10-29T05:54:47.940284Z",
+  "season": "2025",
+  "team": "Arizona State",
+  "startDate": "2025-09-08",
+  "endDate": "2025-09-14",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 11",
+      "dateIso": "2025-09-11",
+      "time": "",
+      "opponent": "Texas State",
+      "location": "Away",
+      "result": "W",
+      "score": "3-2",
+      "boxScoreUrl": "https://thesundevils.com/boxscore/18064",
+      "recapUrl": "https://thesundevils.com/news/2025/09/12/millers-career-night-drives-9-volleyball-to-five-set-win-at-texas-state"
+    },
+    {
+      "date": "Sep 12",
+      "dateIso": "2025-09-12",
+      "time": "",
+      "opponent": "Incarnate Word",
+      "location": "Home",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://thesundevils.com/boxscore/18065",
+      "recapUrl": "https://thesundevils.com/news/2025/09/12/outsides-earn-double-doubles-in-9-volleyballs-sweep-of-incarnate-word"
+    },
+    {
+      "date": "Sep 14",
+      "dateIso": "2025-09-14",
+      "time": "",
+      "opponent": "#2 Texas",
+      "location": "Away",
+      "result": "L",
+      "score": "0-3",
+      "boxScoreUrl": "https://thesundevils.com/boxscore/18066",
+      "recapUrl": "https://thesundevils.com/news/2025/09/14/9-volleyball-drops-match-at-2-texas"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "cachedAt": "2026-12-01T16:38:31.820798Z",
+  "season": "2026",
+  "team": "Tennessee",
+  "startDate": "2026-11-23",
+  "endDate": "2026-11-29",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 23",
+      "dateIso": "2026-11-23",
+      "time": "6 p.m. ET",
+      "opponent": "Georgia",
+      "location": "Neutral",
+      "result": "L",
+      "score": "2-3",
+      "boxScoreUrl": "https://utsports.com/sports/womens-volleyball/stats/2026/georgia/boxscore/30483",
+      "recapUrl": "https://utsports.com/news/2026/11/23/volleyball-11-tennessee-falls-in-five-sets-to-georgia-in-sec-tournament-semifinal"
+    }
+  ]
+}

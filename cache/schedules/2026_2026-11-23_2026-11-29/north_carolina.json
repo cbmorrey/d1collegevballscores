@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-12-01T16:38:40.627040Z",
+  "season": "2026",
+  "team": "North Carolina",
+  "startDate": "2026-11-23",
+  "endDate": "2026-11-29",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 25",
+      "dateIso": "2026-11-25",
+      "time": "4:00 PM",
+      "opponent": "#4 Louisville",
+      "location": "Neutral",
+      "result": "L",
+      "score": "2-3",
+      "boxScoreUrl": "https://goheels.com/sports/womens-volleyball/stats/2026/-4-louisville/boxscore/26989",
+      "recapUrl": "https://goheels.com/news/2026/11/25/no-19-volleyball-drops-heartbreaker-to-no-4-louisville-3-2"
+    },
+    {
+      "date": "Nov 27",
+      "dateIso": "2026-11-27",
+      "time": "1:00 PM",
+      "opponent": "Miami",
+      "location": "Away",
+      "result": "L",
+      "score": "1-3",
+      "boxScoreUrl": "https://goheels.com/sports/womens-volleyball/stats/2026/miami/boxscore/26990",
+      "recapUrl": "https://goheels.com/news/2026/11/27/no-19-volleyball-falls-to-miami-3-1"
+    }
+  ]
+}

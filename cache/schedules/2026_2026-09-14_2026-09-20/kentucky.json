@@ -1,0 +1,21 @@
+{
+  "cachedAt": "2026-11-18T07:20:46.186934Z",
+  "season": "2026",
+  "team": "Kentucky",
+  "startDate": "2026-09-14",
+  "endDate": "2026-09-20",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 20",
+      "dateIso": "2026-09-20",
+      "time": "",
+      "opponent": "Louisville",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://ukathletics.com/boxscore/louisville-50/",
+      "recapUrl": "https://ukathletics.com/news/2026/09/20/no-4-kentucky-powered-by-deleye-beats-no-3-louisville-in-four/"
+    }
+  ]
+}

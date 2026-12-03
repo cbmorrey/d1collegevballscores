@@ -1,0 +1,54 @@
+{
+  "cachedAt": "2026-10-29T05:54:56.064922Z",
+  "season": "2025",
+  "team": "TCU",
+  "startDate": "2025-09-08",
+  "endDate": "2025-09-14",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 10",
+      "dateIso": "2025-09-10",
+      "time": "6:30 PM",
+      "opponent": "#8 Texas A&M",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-2",
+      "boxScoreUrl": "https://gofrogs.com/sports/womens-volleyball/stats/2025/texas-am/boxscore/19622",
+      "recapUrl": "https://gofrogs.com/news/2025/9/11/womens-volleyball-volleyball-storms-back-to-knock-off-no-8-texas-am-3-2"
+    },
+    {
+      "date": "Sep 11",
+      "dateIso": "2025-09-11",
+      "time": "6:30 PM",
+      "opponent": "Wyoming",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://gofrogs.com/sports/womens-volleyball/stats/2025/wyoming/boxscore/19623",
+      "recapUrl": "https://gofrogs.com/news/2025/9/11/womens-volleyball-volleyball-sweeps-wyoming-to-open-fight-in-the-fort"
+    },
+    {
+      "date": "Sep 12",
+      "dateIso": "2025-09-12",
+      "time": "11 AM",
+      "opponent": "Rhode Island",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://gofrogs.com/sports/womens-volleyball/stats/2025/rhode-island/boxscore/19624",
+      "recapUrl": "https://gofrogs.com/news/2025/9/13/womens-volleyball-volleyball-completes-perfect-week-at-the-fight-in-the-fort"
+    },
+    {
+      "date": "Sep 12",
+      "dateIso": "2025-09-12",
+      "time": "6:30 PM",
+      "opponent": "#23 Missouri",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://gofrogs.com/sports/womens-volleyball/stats/2025/missouri/boxscore/19625",
+      "recapUrl": "https://gofrogs.com/news/2025/9/13/womens-volleyball-volleyball-completes-perfect-week-at-the-fight-in-the-fort"
+    }
+  ]
+}

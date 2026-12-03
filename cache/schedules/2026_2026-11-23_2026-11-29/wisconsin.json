@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-12-01T16:38:28.128887Z",
+  "season": "2026",
+  "team": "Wisconsin",
+  "startDate": "2026-11-23",
+  "endDate": "2026-11-29",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 24",
+      "dateIso": "2026-11-24",
+      "time": "7 PM",
+      "opponent": "#7 No. 2 Penn State",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://uwbadgers.com/sports/womens-volleyball/stats/2026/no-2-penn-state/boxscore/17815",
+      "recapUrl": "https://uwbadgers.com/news/2026/11/24/volleyball-no-8-badgers-secure-spot-in-b1g-championships-with-3-1-win-over-penn-state"
+    },
+    {
+      "date": "Nov 25",
+      "dateIso": "2026-11-25",
+      "time": "7 PM",
+      "opponent": "#1 No.1 Nebraska",
+      "location": "Neutral",
+      "result": "L",
+      "score": "0-3",
+      "boxScoreUrl": "https://uwbadgers.com/sports/womens-volleyball/stats/2026/no-1-nebraska/boxscore/17816",
+      "recapUrl": "https://uwbadgers.com/news/2026/11/25/volleyball-no-8-badgers-fall-to-nebraska-in-b1g-tournament-championship"
+    }
+  ]
+}

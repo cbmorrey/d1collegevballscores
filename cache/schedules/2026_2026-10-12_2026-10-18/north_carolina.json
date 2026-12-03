@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-10-29T05:57:58.594025Z",
+  "season": "2026",
+  "team": "North Carolina",
+  "startDate": "2026-10-12",
+  "endDate": "2026-10-18",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Oct 16",
+      "dateIso": "2026-10-16",
+      "time": "6:30 PM",
+      "opponent": "Notre Dame",
+      "location": "Away",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://goheels.com/sports/womens-volleyball/stats/2026/notre-dame/boxscore/26977",
+      "recapUrl": "https://goheels.com/news/2026/10/16/no-23-volleyball-wins-eighth-straight-with-3-0-sweep-at-notre-dame"
+    },
+    {
+      "date": "Oct 18",
+      "dateIso": "2026-10-18",
+      "time": "1:00 PM",
+      "opponent": "#3 Louisville",
+      "location": "Away",
+      "result": "L",
+      "score": "0-3",
+      "boxScoreUrl": "https://goheels.com/sports/womens-volleyball/stats/2026/-3-louisville/boxscore/26978",
+      "recapUrl": "https://goheels.com/news/2026/10/18/no-23-volleyball-falls-to-no-3-louisville-in-three"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-11-18T07:20:48.012360Z",
+  "season": "2026",
+  "team": "Kentucky",
+  "startDate": "2026-09-21",
+  "endDate": "2026-09-27",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 23",
+      "dateIso": "2026-09-23",
+      "time": "",
+      "opponent": "Vanderbilt",
+      "location": "Away",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://ukathletics.com/boxscore/vanderbilt-45/",
+      "recapUrl": "https://ukathletics.com/news/2026/09/23/deleye-and-gaerte-both-go-for-21-kills-in-sec-opening-win/"
+    },
+    {
+      "date": "Sep 27",
+      "dateIso": "2026-09-27",
+      "time": "",
+      "opponent": "Texas",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://ukathletics.com/boxscore/texas-24/",
+      "recapUrl": "https://ukathletics.com/news/2026/09/27/thigpens-thunder-thwarts-no-7-texas-in-3-0-sweep-of-horns/"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-12-01T16:38:29.639286Z",
+  "season": "2026",
+  "team": "Arizona State",
+  "startDate": "2026-11-23",
+  "endDate": "2026-11-29",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 25",
+      "dateIso": "2026-11-25",
+      "time": "",
+      "opponent": "Kansas State",
+      "location": "Home",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://thesundevils.com/boxscore/19080",
+      "recapUrl": "https://thesundevils.com/news/2026/11/25/big-night-for-burgess-leads-9-volleyball-to-win-over-k-state"
+    },
+    {
+      "date": "Nov 27",
+      "dateIso": "2026-11-27",
+      "time": "",
+      "opponent": "#16 Kansas",
+      "location": "Home",
+      "result": "W",
+      "score": "3-2",
+      "boxScoreUrl": "https://thesundevils.com/boxscore/19081",
+      "recapUrl": "https://thesundevils.com/news/2026/11/27/thriller-in-tempe-sees-9-volleyball-beat-16-kansas"
+    }
+  ]
+}

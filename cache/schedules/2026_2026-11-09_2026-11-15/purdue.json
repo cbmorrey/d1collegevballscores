@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-11-15T18:07:02.634711Z",
+  "season": "2026",
+  "team": "Purdue",
+  "startDate": "2026-11-09",
+  "endDate": "2026-11-15",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 12",
+      "dateIso": "2026-11-12",
+      "time": "",
+      "opponent": "Michigan State",
+      "location": "Away",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://purduesports.com/boxscore/16831",
+      "recapUrl": "https://purduesports.com/news/2026/11/12/anderson-ignites-13-purdue-to-3-1-victory"
+    },
+    {
+      "date": "Nov 14",
+      "dateIso": "2026-11-14",
+      "time": "",
+      "opponent": "Michigan",
+      "location": "Away",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://purduesports.com/boxscore/16832",
+      "recapUrl": ""
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "cachedAt": "2026-10-29T05:55:02.990690Z",
+  "season": "2025",
+  "team": "Baylor",
+  "startDate": "2025-09-08",
+  "endDate": "2025-09-14",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 14",
+      "dateIso": "2025-09-14",
+      "time": "12PM",
+      "opponent": "#11 Florida",
+      "location": "Away",
+      "result": "L",
+      "score": "2-3",
+      "boxScoreUrl": "https://baylorbears.com/sports/womens-volleyball/stats/2025/florida/boxscore/29320",
+      "recapUrl": "https://baylorbears.com/news/2025/9/14/volleyball-no-20-vb-falls-in-five-at-no-11-florida"
+    }
+  ]
+}

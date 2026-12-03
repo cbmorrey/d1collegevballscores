@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-10-29T05:57:21.734569Z",
+  "season": "2026",
+  "team": "Texas A&M",
+  "startDate": "2026-10-19",
+  "endDate": "2026-10-25",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Oct 23",
+      "dateIso": "2026-10-23",
+      "time": "6:00 PM",
+      "opponent": "Georgia",
+      "location": "Away",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://12thman.com/boxscore/14996",
+      "recapUrl": "https://12thman.com/news/2026/10/23/no-19-aggies-down-bulldogs-for-second-straight-win-3-1#highlights"
+    },
+    {
+      "date": "Oct 25",
+      "dateIso": "2026-10-25",
+      "time": "12:00 PM",
+      "opponent": "#4 Kentucky",
+      "location": "Away",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://12thman.com/boxscore/14995",
+      "recapUrl": "https://12thman.com/news/2026/10/25/no-19-aggies-sweep-no-4-kentucky-in-ncaa-title-rematch#highlights"
+    }
+  ]
+}

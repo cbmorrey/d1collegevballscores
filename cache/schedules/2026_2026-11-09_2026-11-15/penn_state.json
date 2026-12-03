@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-11-15T18:07:01.082785Z",
+  "season": "2026",
+  "team": "Penn State",
+  "startDate": "2026-11-09",
+  "endDate": "2026-11-15",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 11",
+      "dateIso": "2026-11-11",
+      "time": "",
+      "opponent": "Maryland",
+      "location": "Away",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://gopsusports.com/boxscore/19438",
+      "recapUrl": "https://gopsusports.com/news/2026/11/11/no-10-womens-volleyball-sweeps-maryland-for-eighth-straight-win"
+    },
+    {
+      "date": "Nov 14",
+      "dateIso": "2026-11-14",
+      "time": "",
+      "opponent": "#25 Illinois",
+      "location": "Away",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://gopsusports.com/boxscore/19439",
+      "recapUrl": "https://gopsusports.com/news/2026/11/14/stucky-records-4000th-assist-in-no-10-womens-volleyballs-sweep-at-no-25-illinois"
+    }
+  ]
+}

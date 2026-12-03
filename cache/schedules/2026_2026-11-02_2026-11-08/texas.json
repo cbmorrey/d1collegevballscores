@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-11-09T05:32:38.609933Z",
+  "season": "2026",
+  "team": "Texas",
+  "startDate": "2026-11-02",
+  "endDate": "2026-11-08",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 6",
+      "dateIso": "2026-11-06",
+      "time": "7 p.m. CT",
+      "opponent": "Missouri",
+      "location": "Away",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://texassports.com/sports/womens-volleyball/stats/2026/missouri/boxscore/22707",
+      "recapUrl": "https://texassports.com/news/2026/11/6/no-13-volleyball-extends-win-streak-with-sweep-at-missouri"
+    },
+    {
+      "date": "Nov 8",
+      "dateIso": "2026-11-08",
+      "time": "1 p.m. CT",
+      "opponent": "Vanderbilt",
+      "location": "Away",
+      "result": "L",
+      "score": "2-3",
+      "boxScoreUrl": "https://texassports.com/sports/womens-volleyball/stats/2026/vanderbilt/boxscore/22708",
+      "recapUrl": "https://texassports.com/news/2026/11/8/no-13-volleyball-falls-in-five-sets-at-no-21-vanderbilt"
+    }
+  ]
+}

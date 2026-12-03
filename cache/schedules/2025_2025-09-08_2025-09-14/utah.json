@@ -1,0 +1,43 @@
+{
+  "cachedAt": "2026-10-29T05:55:06.078285Z",
+  "season": "2025",
+  "team": "Utah",
+  "startDate": "2025-09-08",
+  "endDate": "2025-09-14",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 9",
+      "dateIso": "2025-09-09",
+      "time": "7:00 PM",
+      "opponent": "UVU",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://utahutes.com/sports/womens-volleyball/stats/2025/uvu/boxscore/23949",
+      "recapUrl": "https://utahutes.com/news/2025/9/9/no-22-utah-volleyball-wins-four-set-battle-against-utah-valley"
+    },
+    {
+      "date": "Sep 12",
+      "dateIso": "2025-09-12",
+      "time": "5:00 PM",
+      "opponent": "#1 Nebraska",
+      "location": "Away",
+      "result": "L",
+      "score": "1-3",
+      "boxScoreUrl": "https://utahutes.com/sports/womens-volleyball/stats/2025/nebraska/boxscore/23950",
+      "recapUrl": "https://utahutes.com/news/2025/9/12/no-22-utah-volleyball-falls-to-no-1-nebraska"
+    },
+    {
+      "date": "Sep 13",
+      "dateIso": "2025-09-13",
+      "time": "12:00 P.M.",
+      "opponent": "Drake",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://utahutes.com/sports/womens-volleyball/stats/2025/drake/boxscore/23951",
+      "recapUrl": "https://utahutes.com/news/2025/9/13/utah-volleyball-bounces-back-against-drake"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "cachedAt": "2026-11-18T07:20:58.682537Z",
+  "season": "2026",
+  "team": "BYU",
+  "startDate": "2026-09-21",
+  "endDate": "2026-09-27",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep. 25",
+      "dateIso": "2026-09-25",
+      "time": "8:00 PM MDT",
+      "opponent": "#17 Baylor",
+      "location": "Home",
+      "result": "W",
+      "score": "3-2",
+      "boxScoreUrl": "https://byucougars.com/boxscore/25234",
+      "recapUrl": "https://byucougars.com/news/2026/09/23/no-22-byu-hosts-no-17-baylor-on-fs1"
+    }
+  ]
+}

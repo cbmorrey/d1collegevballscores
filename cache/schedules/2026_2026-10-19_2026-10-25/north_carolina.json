@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-10-29T05:57:24.940604Z",
+  "season": "2026",
+  "team": "North Carolina",
+  "startDate": "2026-10-19",
+  "endDate": "2026-10-25",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Oct 23",
+      "dateIso": "2026-10-23",
+      "time": "7:00 PM",
+      "opponent": "California",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://goheels.com/sports/womens-volleyball/stats/2026/california/boxscore/26979",
+      "recapUrl": ""
+    },
+    {
+      "date": "Oct 25",
+      "dateIso": "2026-10-25",
+      "time": "8:30 PM",
+      "opponent": "#15 Stanford",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-2",
+      "boxScoreUrl": "https://goheels.com/sports/womens-volleyball/stats/2026/-15-stanford/boxscore/26980",
+      "recapUrl": "https://goheels.com/news/2026/10/26/no-23-volleyball-downs-no-15-stanford-in-five-set-thriller"
+    }
+  ]
+}

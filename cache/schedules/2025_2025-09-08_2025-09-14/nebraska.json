@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-10-29T05:54:36.606810Z",
+  "season": "2025",
+  "team": "Nebraska",
+  "startDate": "2025-09-08",
+  "endDate": "2025-09-14",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 12",
+      "dateIso": "2025-09-12",
+      "time": "",
+      "opponent": "Utah",
+      "location": "Home",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://huskers.com/boxscore/23672",
+      "recapUrl": "https://huskers.com/news/2025/09/13/huskers-top-utes-3-1"
+    },
+    {
+      "date": "Sep 13",
+      "dateIso": "2025-09-13",
+      "time": "",
+      "opponent": "Grand Canyon",
+      "location": "Home",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://huskers.com/boxscore/23673",
+      "recapUrl": "https://huskers.com/news/2025/09/14/vb-recap-gcu-9-13-25"
+    }
+  ]
+}

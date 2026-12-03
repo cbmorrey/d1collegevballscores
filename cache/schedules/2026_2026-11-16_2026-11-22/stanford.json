@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-11-21T07:32:41.485304Z",
+  "season": "2026",
+  "team": "Stanford",
+  "startDate": "2026-11-16",
+  "endDate": "2026-11-22",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 20",
+      "dateIso": "2026-11-20",
+      "time": "7:00 PM",
+      "opponent": "Syracuse",
+      "location": "Home",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://gostanford.com/boxscore/27612",
+      "recapUrl": ""
+    },
+    {
+      "date": "Nov 22",
+      "dateIso": "2026-11-22",
+      "time": "12:00 PM",
+      "opponent": "Boston College",
+      "location": "Home",
+      "result": "",
+      "score": "",
+      "boxScoreUrl": "",
+      "recapUrl": "https://gostanford.com/news/2026/11/18/stanford-hosts-syracuse-boston-college"
+    }
+  ]
+}

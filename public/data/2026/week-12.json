@@ -1,0 +1,1295 @@
+{
+  "generatedAt": "2026-12-03T07:42:42.165671Z",
+  "season": "2026",
+  "week": "week-12",
+  "isFinal": true,
+  "poll": {
+    "season": "2026",
+    "week": "week-12",
+    "pollDate": "Nov. 16 AVCA-Taraflex Division I WVB Poll",
+    "weekStartDate": "2026-11-09",
+    "weekEndDate": "2026-11-15",
+    "weekDateRange": "Nov 9 - Nov 15, 2026",
+    "nextWeek": "week-13",
+    "nextWeekLabel": "Week 13",
+    "nextWeekStartDate": "2026-11-16",
+    "nextWeekEndDate": "2026-11-22",
+    "nextWeekDateRange": "Nov 16 - Nov 22, 2026",
+    "rankings": [
+      {
+        "rank": 1,
+        "team": "Nebraska",
+        "record": "27-0",
+        "points": 1573,
+        "prev": 1
+      },
+      {
+        "rank": 2,
+        "team": "Pittsburgh",
+        "record": "25-1",
+        "points": 1514,
+        "prev": 2
+      },
+      {
+        "rank": 3,
+        "team": "Florida",
+        "record": "23-2",
+        "points": 1419,
+        "prev": 4
+      },
+      {
+        "rank": 4,
+        "team": "SMU",
+        "record": "22-4",
+        "points": 1388,
+        "prev": 5
+      },
+      {
+        "rank": 5,
+        "team": "Louisville",
+        "record": "24-4",
+        "points": 1295,
+        "prev": 3
+      },
+      {
+        "rank": 6,
+        "team": "Kentucky",
+        "record": "20-5",
+        "points": 1271,
+        "prev": 6
+      },
+      {
+        "rank": 7,
+        "team": "Penn State",
+        "record": "21-5",
+        "points": 1115,
+        "prev": 10
+      },
+      {
+        "rank": 8,
+        "team": "Arizona State",
+        "record": "21-4",
+        "points": 1100,
+        "prev": 8
+      },
+      {
+        "rank": 9,
+        "team": "Wisconsin",
+        "record": "19-7",
+        "points": 1089,
+        "prev": 9
+      },
+      {
+        "rank": 10,
+        "team": "BYU",
+        "record": "21-2",
+        "points": 1043,
+        "prev": 7
+      },
+      {
+        "rank": 11,
+        "team": "Tennessee",
+        "record": "20-5",
+        "points": 936,
+        "prev": 11
+      },
+      {
+        "rank": 12,
+        "team": "Oregon",
+        "record": "22-4",
+        "points": 880,
+        "prev": 12
+      },
+      {
+        "rank": 13,
+        "team": "Purdue",
+        "record": "18-7",
+        "points": 796,
+        "prev": 13
+      },
+      {
+        "rank": 14,
+        "team": "Vanderbilt",
+        "record": "21-3",
+        "points": 743,
+        "prev": 15
+      },
+      {
+        "rank": 15,
+        "team": "Texas",
+        "record": "15-8",
+        "points": 699,
+        "prev": 16
+      },
+      {
+        "rank": 16,
+        "team": "Kansas",
+        "record": "19-6",
+        "points": 641,
+        "prev": 14
+      },
+      {
+        "rank": 17,
+        "team": "TCU",
+        "record": "19-6",
+        "points": 556,
+        "prev": 17
+      },
+      {
+        "rank": 18,
+        "team": "Minnesota",
+        "record": "17-7",
+        "points": 507,
+        "prev": 19
+      },
+      {
+        "rank": 19,
+        "team": "Texas A&M",
+        "record": "16-11",
+        "points": 363,
+        "prev": 21
+      },
+      {
+        "rank": 20,
+        "team": "Baylor",
+        "record": "16-8",
+        "points": 347,
+        "prev": 23
+      },
+      {
+        "rank": 21,
+        "team": "North Carolina",
+        "record": "18-6",
+        "points": 323,
+        "prev": 20
+      },
+      {
+        "rank": 22,
+        "team": "Washington",
+        "record": "18-7",
+        "points": 238,
+        "prev": 18
+      },
+      {
+        "rank": 23,
+        "team": "Indiana",
+        "record": "15-10",
+        "points": 197,
+        "prev": 22
+      },
+      {
+        "rank": 24,
+        "team": "Stanford",
+        "record": "17-9",
+        "points": 122,
+        "prev": 24
+      },
+      {
+        "rank": 25,
+        "team": "UCLA",
+        "record": "17-10",
+        "points": 91,
+        "prev": null
+      }
+    ]
+  },
+  "scoresByTeam": {
+    "Nebraska": {
+      "team": "Nebraska",
+      "season": "2026",
+      "scheduleUrl": "https://huskers.com/sports/volleyball/schedule/season/2026",
+      "knownSchool": true,
+      "games": [
+        {
+          "date": "Nov 12",
+          "dateIso": "2026-11-12",
+          "time": "",
+          "opponent": "Illinois",
+          "location": "Home",
+          "result": "W",
+          "score": "3-0",
+          "boxScoreUrl": "https://huskers.com/boxscore/25128",
+          "recapUrl": "https://huskers.com/news/2026/11/12/huskers-win-outright-big-ten-title-in-sweep-vs-no-25-illinois"
+        },
+        {
+          "date": "Nov 14",
+          "dateIso": "2026-11-14",
+          "time": "",
+          "opponent": "Iowa",
+          "location": "Home",
+          "result": "W",
+          "score": "3-0",
+          "boxScoreUrl": "https://huskers.com/boxscore/25127",
+          "recapUrl": "https://huskers.com/news/2026/11/14/no-1-huskers-sweep-iowa-on-senior-day"
+        }
+      ]
+    },
+    "Pittsburgh": {
+      "team": "Pittsburgh",
+      "season": "2026",
+      "scheduleUrl": "https://pittsburghpanthers.com/sports/womens-volleyball/schedule/2026",
+      "knownSchool": true,
+      "games": [
+        {
+          "date": "Nov 11",
+          "dateIso": "2026-11-11",
+          "time": "7 PM",
+          "opponent": "Notre Dame",
+          "location": "Neutral",
+          "result": "W",
+          "score": "3-0",
+          "boxScoreUrl": "https://pittsburghpanthers.com/sports/womens-volleyball/stats/2026/notre-dame/boxscore/15274",
+          "recapUrl": "https://pittsburghpanthers.com/news/2026/11/11/volleyball-no-2-pitt-defends-victory-heights-in-sweep-of-notre-dame"
+        }
+      ]
+    },
+    "Florida": {
+      "team": "Florida",
+      "season": "2026",
+      "scheduleUrl": "https://floridagators.com/sports/womens-volleyball/schedule/2026",
+      "knownSchool": true,
+      "games": [
+        {
+          "date": "Nov 13",
+          "dateIso": "2026-11-13",
+          "time": "8 PM",
+          "opponent": "Mississippi State",
+          "location": "Away",
+          "result": "W",
+          "score": "3-1",
+          "boxScoreUrl": "https://floridagators.com/sports/womens-volleyball/stats/2026/mississippi-state/boxscore/27993",
+          "recapUrl": "https://floridagators.com/news/2026/11/13/florida-volleyball-wins-outright-2026-sec-title"
+        }
+      ]
+    },
+    "SMU": {
+      "team": "SMU",
+      "season": "2026",
+      "scheduleUrl": "https://smumustangs.com/sports/womens-volleyball/schedule/2026",
+      "knownSchool": true,
+      "games": [
+        {
+          "date": "Nov 12",
+          "dateIso": "2026-11-12",
+          "time": "7pm CT",
+          "opponent": "#3 Louisville",
+          "location": "Neutral",
+          "result": "W",
+          "score": "3-1",
+          "boxScoreUrl": "https://smumustangs.com/sports/womens-volleyball/stats/2026/louisville/boxscore/14823",
+          "recapUrl": "https://smumustangs.com/news/2026/11/12/volleyball-no-5-smu-downs-no-3-louisville-ends-cardinals-14-match-winning-streak"
+        }
+      ]
+    },
+    "Louisville": {
+      "team": "Louisville",
+      "season": "2026",
+      "scheduleUrl": "https://gocards.com/sports/womens-volleyball/schedule/2026",
+      "knownSchool": true,
+      "games": [
+        {
+          "date": "Nov 12",
+          "dateIso": "2026-11-12",
+          "time": "8:00 p.m.",
+          "opponent": "#5 SMU",
+          "location": "Away",
+          "result": "L",
+          "score": "1-3",
+          "boxScoreUrl": "https://gocards.com/sports/womens-volleyball/stats/2026/-5-smu/boxscore/26431",
+          "recapUrl": "https://gocards.com/news/2026/11/12/womens-volleyball-louisville-falls-in-four-sets-to-no-5-smu"
+        }
+      ]
+    },
+    "Kentucky": {
+      "team": "Kentucky",
+      "season": "2026",
+      "scheduleUrl": "https://ukathletics.com/sports/wvball/schedule/season/2026",
+      "knownSchool": true,
+      "games": [
+        {
+          "date": "Nov 13",
+          "dateIso": "2026-11-13",
+          "time": "",
+          "opponent": "South Carolina",
+          "location": "Away",
+          "result": "W",
+          "score": "3-0",
+          "boxScoreUrl": "https://ukathletics.com/boxscore/south-carolina-56/",
+          "recapUrl": "https://ukathletics.com/news/2026/11/13/482-hitting-efficiency-powers-no-6-kentucky-past-south-carolina/"
+        },
+        {
+          "date": "Nov 15",
+          "dateIso": "2026-11-15",
+          "time": "",
+          "opponent": "Georgia",
+          "location": "Away",
+          "result": "W",
+          "score": "3-0",
+          "boxScoreUrl": "https://ukathletics.com/boxscore/georgia-66/",
+          "recapUrl": "https://ukathletics.com/news/2026/11/15/kentucky-sweeps-georgia-earns-no-2-seed-for-sec-tournament/"
+        }
+      ]
+    },
+    "Penn State": {
+      "team": "Penn State",
+      "season": "2026",
+      "scheduleUrl": "https://gopsusports.com/sports/womens-volleyball/schedule/season/2026",
+      "knownSchool": true,
+      "games": [
+        {
+          "date": "Nov 11",
+          "dateIso": "2026-11-11",
+          "time": "",
+          "opponent": "Maryland",
+          "location": "Away",
+          "result": "W",
+          "score": "3-0",
+          "boxScoreUrl": "https://gopsusports.com/boxscore/19438",
+          "recapUrl": "https://gopsusports.com/news/2026/11/11/no-10-womens-volleyball-sweeps-maryland-for-eighth-straight-win"
+        },
+        {
+          "date": "Nov 14",
+          "dateIso": "2026-11-14",
+          "time": "",
+          "opponent": "#25 Illinois",
+          "location": "Away",
+          "result": "W",
+          "score": "3-0",
+          "boxScoreUrl": "https://gopsusports.com/boxscore/19439",
+          "recapUrl": "https://gopsusports.com/news/2026/11/14/stucky-records-4000th-assist-in-no-10-womens-volleyballs-sweep-at-no-25-illinois"
+        }
+      ]
+    },
+    "Arizona State": {
+      "team": "Arizona State",
+      "season": "2026",
+      "scheduleUrl": "https://thesundevils.com/sports/volleyball/schedule/season/2026",
+      "knownSchool": true,
+      "games": [
+        {
+          "date": "Nov 15",
+          "dateIso": "2026-11-15",
+          "time": "",
+          "opponent": "Arizona",
+          "location": "Away",
+          "result": "W",
+          "score": "3-0",
+          "boxScoreUrl": "https://thesundevils.com/boxscore/19086",
+          "recapUrl": "https://thesundevils.com/news/2026/11/15/two-earn-double-doubles-in-8-volleyballs-rivalry-win"
+        }
+      ]
+    },
+    "Wisconsin": {
+      "team": "Wisconsin",
+      "season": "2026",
+      "scheduleUrl": "https://uwbadgers.com/sports/womens-volleyball/schedule/2026",
+      "knownSchool": true,
+      "games": [
+        {
+          "date": "Nov 12",
+          "dateIso": "2026-11-12",
+          "time": "5 PM",
+          "opponent": "Rutgers",
+          "location": "Away",
+          "result": "W",
+          "score": "3-0",
+          "boxScoreUrl": "https://uwbadgers.com/sports/womens-volleyball/stats/2026/rutgers/boxscore/17262",
+          "recapUrl": "https://uwbadgers.com/news/2026/11/12/volleyball-no-9-badgers-cruise-past-rutgers"
+        },
+        {
+          "date": "Nov 13",
+          "dateIso": "2026-11-13",
+          "time": "6 PM",
+          "opponent": "Ohio State",
+          "location": "Away",
+          "result": "W",
+          "score": "3-1",
+          "boxScoreUrl": "https://uwbadgers.com/sports/womens-volleyball/stats/2026/ohio-state/boxscore/17263",
+          "recapUrl": "https://uwbadgers.com/news/2026/11/13/volleyball-no-9-badgers-defeat-ohio-state-in-four-sets"
+        }
+      ]
+    },
+    "BYU": {
+      "team": "BYU",
+      "season": "2026",
+      "scheduleUrl": "https://byucougars.com/sports/womens-volleyball/schedule/season/2026",
+      "knownSchool": true,
+      "games": [
+        {
+          "date": "Nov. 12",
+          "dateIso": "2026-11-12",
+          "time": "6:00 PM MST",
+          "opponent": "#23 Baylor",
+          "location": "Away",
+          "result": "L",
+          "score": "1-3",
+          "boxScoreUrl": "https://byucougars.com/boxscore/25246",
+          "recapUrl": "https://byucougars.com/news/2026/11/10/no-7-byu-visits-no-23-baylor-hosts-texas-tech"
+        },
+        {
+          "date": "Nov. 14",
+          "dateIso": "2026-11-14",
+          "time": "2:00 PM MST",
+          "opponent": "Texas Tech",
+          "location": "Home",
+          "result": "W",
+          "score": "3-0",
+          "boxScoreUrl": "https://byucougars.com/boxscore/25247",
+          "recapUrl": "https://byucougars.com/news/2026/11/10/no-7-byu-visits-no-23-baylor-hosts-texas-tech"
+        }
+      ]
+    },
+    "Tennessee": {
+      "team": "Tennessee",
+      "season": "2026",
+      "scheduleUrl": "https://utsports.com/sports/womens-volleyball/schedule/2026",
+      "knownSchool": true,
+      "games": [
+        {
+          "date": "Nov 13",
+          "dateIso": "2026-11-13",
+          "time": "7 p.m. ET",
+          "opponent": "Georgia",
+          "location": "Away",
+          "result": "W",
+          "score": "3-0",
+          "boxScoreUrl": "https://utsports.com/sports/womens-volleyball/stats/2026/georgia/boxscore/30063",
+          "recapUrl": "https://utsports.com/news/2026/11/13/volleyball-offense-shines-in-11-lady-vols-road-sweep-over-georgia"
+        }
+      ]
+    },
+    "Oregon": {
+      "team": "Oregon",
+      "season": "2026",
+      "scheduleUrl": "https://goducks.com/sports/womens-volleyball/schedule/2026",
+      "knownSchool": true,
+      "games": [
+        {
+          "date": "Nov 12",
+          "dateIso": "2026-11-12",
+          "time": "6:00 PM",
+          "opponent": "USC",
+          "location": "Home",
+          "result": "W",
+          "score": "3-0",
+          "boxScoreUrl": "https://goducks.com/sports/womens-volleyball/stats/2026/usc/boxscore/24473",
+          "recapUrl": "https://goducks.com/news/2026/11/12/womens-volleyball-efficient-road-sweep-at-usc"
+        }
+      ]
+    },
+    "Purdue": {
+      "team": "Purdue",
+      "season": "2026",
+      "scheduleUrl": "https://purduesports.com/sports/volleyball/schedule/season/2026",
+      "knownSchool": true,
+      "games": [
+        {
+          "date": "Nov 12",
+          "dateIso": "2026-11-12",
+          "time": "",
+          "opponent": "Michigan State",
+          "location": "Away",
+          "result": "W",
+          "score": "3-1",
+          "boxScoreUrl": "https://purduesports.com/boxscore/16831",
+          "recapUrl": "https://purduesports.com/news/2026/11/12/anderson-ignites-13-purdue-to-3-1-victory"
+        },
+        {
+          "date": "Nov 14",
+          "dateIso": "2026-11-14",
+          "time": "",
+          "opponent": "Michigan",
+          "location": "Away",
+          "result": "W",
+          "score": "3-1",
+          "boxScoreUrl": "https://purduesports.com/boxscore/16832",
+          "recapUrl": ""
+        }
+      ]
+    },
+    "Vanderbilt": {
+      "team": "Vanderbilt",
+      "knownSchool": false,
+      "scheduleUrl": null,
+      "games": []
+    },
+    "Texas": {
+      "team": "Texas",
+      "season": "2026",
+      "scheduleUrl": "https://texassports.com/sports/womens-volleyball/schedule/2026",
+      "knownSchool": true,
+      "games": [
+        {
+          "date": "Nov 13",
+          "dateIso": "2026-11-13",
+          "time": "6:30 p.m. CT",
+          "opponent": "Ole Miss",
+          "location": "Neutral",
+          "result": "W",
+          "score": "3-0",
+          "boxScoreUrl": "https://texassports.com/sports/womens-volleyball/stats/2026/ole-miss/boxscore/22709",
+          "recapUrl": "https://texassports.com/news/2026/11/13/no-16-volleyball-sweeps-ole-miss-on-senior-night"
+        }
+      ]
+    },
+    "Kansas": {
+      "team": "Kansas",
+      "season": "2026",
+      "scheduleUrl": "https://kuathletics.com/sports/womens-volleyball/schedule/2026",
+      "knownSchool": true,
+      "games": [
+        {
+          "date": "Nov 12",
+          "dateIso": "2026-11-12",
+          "time": "8 p.m. CT",
+          "opponent": "Colorado",
+          "location": "Away",
+          "result": "L",
+          "score": "0-3",
+          "boxScoreUrl": "https://kuathletics.com/sports/womens-volleyball/stats/2026/colorado/boxscore/20604",
+          "recapUrl": "https://kuathletics.com/news/2026/11/12/womens-volleyball-jayhawks-come-up-short-in-loss-to-colorado"
+        }
+      ]
+    },
+    "TCU": {
+      "team": "TCU",
+      "season": "2026",
+      "scheduleUrl": "https://gofrogs.com/sports/womens-volleyball/schedule/2026",
+      "knownSchool": true,
+      "games": [
+        {
+          "date": "Nov 13",
+          "dateIso": "2026-11-13",
+          "time": "6:30 PM",
+          "opponent": "Kansas State",
+          "location": "Away",
+          "result": "W",
+          "score": "3-1",
+          "boxScoreUrl": "https://gofrogs.com/sports/womens-volleyball/stats/2026/kansas-state/boxscore/20184",
+          "recapUrl": "https://gofrogs.com/news/2026/11/14/womens-volleyball-no-17-volleyball-rallies-past-kansas-state-in-four"
+        }
+      ]
+    },
+    "Minnesota": {
+      "team": "Minnesota",
+      "season": "2026",
+      "scheduleUrl": "https://gophersports.com/sports/womens-volleyball/schedule/2026",
+      "knownSchool": true,
+      "games": [
+        {
+          "date": "Nov 11",
+          "dateIso": "2026-11-11",
+          "time": "7:00 PM",
+          "opponent": "#22 Indiana",
+          "location": "Neutral",
+          "result": "W",
+          "score": "3-1",
+          "boxScoreUrl": "https://gophersports.com/sports/womens-volleyball/stats/2026/indiana/boxscore/22930",
+          "recapUrl": "https://gophersports.com/news/2026/11/11/volleyball-no-19-minnesota-defeats-no-22-indiana"
+        }
+      ]
+    },
+    "Texas A&M": {
+      "team": "Texas A&M",
+      "season": "2026",
+      "scheduleUrl": "https://12thman.com/sports/volleyball/schedule/season/2026",
+      "knownSchool": true,
+      "games": [
+        {
+          "date": "Nov 13",
+          "dateIso": "2026-11-13",
+          "time": "6:30 PM",
+          "opponent": "LSU",
+          "location": "Home",
+          "result": "W",
+          "score": "3-0",
+          "boxScoreUrl": "https://12thman.com/boxscore/15001",
+          "recapUrl": "https://12thman.com/news/2026/11/13/sharps-error-free-evening-ensures-sweep-of-lsu-3-0#highlights"
+        },
+        {
+          "date": "Nov 15",
+          "dateIso": "2026-11-15",
+          "time": "12:00 PM",
+          "opponent": "Ole Miss",
+          "location": "Home",
+          "result": "W",
+          "score": "3-0",
+          "boxScoreUrl": "https://12thman.com/boxscore/15000",
+          "recapUrl": "https://12thman.com/news/2026/11/15/no-21-aggies-sweep-ole-miss-to-close-regular-season-3-0#highlights"
+        }
+      ]
+    },
+    "Baylor": {
+      "team": "Baylor",
+      "season": "2026",
+      "scheduleUrl": "https://baylorbears.com/sports/womens-volleyball/schedule/2026",
+      "knownSchool": true,
+      "games": [
+        {
+          "date": "Nov 12",
+          "dateIso": "2026-11-12",
+          "time": "7 p.m.",
+          "opponent": "BYU",
+          "location": "Neutral",
+          "result": "W",
+          "score": "3-1",
+          "boxScoreUrl": "https://baylorbears.com/sports/womens-volleyball/stats/2026/byu/boxscore/29813",
+          "recapUrl": "https://baylorbears.com/news/2026/11/12/volleyball-23-vb-takes-down-7-byu-in-four-set-thriller"
+        }
+      ]
+    },
+    "North Carolina": {
+      "team": "North Carolina",
+      "season": "2026",
+      "scheduleUrl": "https://goheels.com/sports/womens-volleyball/schedule/2026",
+      "knownSchool": true,
+      "games": [
+        {
+          "date": "Nov 12",
+          "dateIso": "2026-11-12",
+          "time": "6:30 PM",
+          "opponent": "Duke",
+          "location": "Away",
+          "result": "W",
+          "score": "3-1",
+          "boxScoreUrl": "https://goheels.com/sports/womens-volleyball/stats/2026/duke/boxscore/26985",
+          "recapUrl": "https://goheels.com/news/2026/11/12/no-20-volleyball-wins-sixth-consecutive-match-over-duke-3-1"
+        }
+      ]
+    },
+    "Washington": {
+      "team": "Washington",
+      "season": "2026",
+      "scheduleUrl": "https://gohuskies.com/sports/womens-volleyball/schedule/2026",
+      "knownSchool": true,
+      "games": [
+        {
+          "date": "Nov 12",
+          "dateIso": "2026-11-12",
+          "time": "11:00 AM",
+          "opponent": "UCLA",
+          "location": "Away",
+          "result": "L",
+          "score": "1-3",
+          "boxScoreUrl": "https://gohuskies.com/sports/womens-volleyball/stats/2026/ucla/boxscore/25301",
+          "recapUrl": "https://gohuskies.com/news/2026/11/12/volleyball-dawgs-fall-to-hot-hitting-bruins"
+        }
+      ]
+    },
+    "Indiana": {
+      "team": "Indiana",
+      "season": "2026",
+      "scheduleUrl": "https://iuhoosiers.com/sports/womens-volleyball/schedule/2026",
+      "knownSchool": true,
+      "games": [
+        {
+          "date": "Nov 11",
+          "dateIso": "2026-11-11",
+          "time": "8 p.m.",
+          "opponent": "#19 Minnesota",
+          "location": "Away",
+          "result": "L",
+          "score": "1-3",
+          "boxScoreUrl": "https://iuhoosiers.com/sports/womens-volleyball/stats/2026/-19-minnesota/boxscore/28612",
+          "recapUrl": "https://iuhoosiers.com/news/2026/11/11/womens-volleyball-minnesota-recap-1"
+        }
+      ]
+    },
+    "Stanford": {
+      "team": "Stanford",
+      "season": "2026",
+      "scheduleUrl": "https://gostanford.com/sports/womens-volleyball/schedule/season/2026",
+      "knownSchool": true,
+      "games": [
+        {
+          "date": "Nov 13",
+          "dateIso": "2026-11-13",
+          "time": "7:00 PM",
+          "opponent": "Clemson",
+          "location": "Home",
+          "result": "W",
+          "score": "3-1",
+          "boxScoreUrl": "https://gostanford.com/boxscore/27610",
+          "recapUrl": "https://gostanford.com/news/2026/11/13/trio-powers-card-past-clemson"
+        },
+        {
+          "date": "Nov 14",
+          "dateIso": "2026-11-14",
+          "time": "7:00 PM",
+          "opponent": "Georgia Tech",
+          "location": "Home",
+          "result": "W",
+          "score": "3-0",
+          "boxScoreUrl": "https://gostanford.com/boxscore/27611",
+          "recapUrl": "https://gostanford.com/news/2026/11/14/stanford-sweeps-georgia-tech-wvb-2026"
+        }
+      ]
+    },
+    "UCLA": {
+      "team": "UCLA",
+      "season": "2026",
+      "scheduleUrl": "https://uclabruins.com/sports/womens-volleyball/schedule/season/2026",
+      "knownSchool": true,
+      "games": [
+        {
+          "date": "Nov 12",
+          "dateIso": "2026-11-12",
+          "time": "11:00 AM PST",
+          "opponent": "#18 Washington",
+          "location": "Home",
+          "result": "W",
+          "score": "3-1",
+          "boxScoreUrl": "https://uclabruins.com/boxscore/19078",
+          "recapUrl": "https://uclabruins.com/news/2026/11/12/singletary-powers-ucla-to-four-set-victory-over-no-18-washington-3-1"
+        },
+        {
+          "date": "Nov 14",
+          "dateIso": "2026-11-14",
+          "time": "2:00 PM PST",
+          "opponent": "#12 Oregon",
+          "location": "Home",
+          "result": "L",
+          "score": "1-3",
+          "boxScoreUrl": "https://uclabruins.com/boxscore/19079",
+          "recapUrl": "https://uclabruins.com/news/2026/11/14/womens-volleyball-falls-to-no-12-oregon-in-four-sets-3-1"
+        }
+      ]
+    }
+  },
+  "slate": {
+    "season": "2026",
+    "week": "week-12",
+    "nextWeek": "week-13",
+    "nextWeekLabel": "Week 13",
+    "slateStartDate": "2026-11-16",
+    "slateEndDate": "2026-11-22",
+    "slateDateRange": "Nov 16 - Nov 22, 2026",
+    "matches": [
+      {
+        "primaryTeam": "Nebraska",
+        "primaryRank": 1,
+        "homeTeam": "Nebraska",
+        "homeRank": 1,
+        "awayTeam": "Minnesota",
+        "awayRank": 18,
+        "isNeutral": false,
+        "location": "Home",
+        "date": "Nov 17",
+        "dateIso": "2026-11-17",
+        "time": "",
+        "result": "W",
+        "score": "3-1",
+        "isCompleted": true,
+        "homeScore": 3,
+        "awayScore": 1,
+        "winner": "home",
+        "boxScoreUrl": "https://huskers.com/boxscore/25126",
+        "recapUrl": "https://huskers.com/news/2026/11/17/no-1-huskers-close-regular-season-undefeated"
+      },
+      {
+        "primaryTeam": "Nebraska",
+        "primaryRank": 1,
+        "homeTeam": "Nebraska",
+        "homeRank": 1,
+        "awayTeam": "Indiana/#25 UCLA",
+        "awayRank": 23,
+        "isNeutral": true,
+        "location": "Neutral",
+        "date": "Nov 22",
+        "dateIso": "2026-11-22",
+        "time": "",
+        "result": "",
+        "score": "",
+        "isCompleted": false,
+        "homeScore": null,
+        "awayScore": null,
+        "winner": null,
+        "boxScoreUrl": "",
+        "recapUrl": ""
+      },
+      {
+        "primaryTeam": "Pittsburgh",
+        "primaryRank": 2,
+        "homeTeam": "Virginia",
+        "homeRank": null,
+        "awayTeam": "Pittsburgh",
+        "awayRank": 2,
+        "isNeutral": false,
+        "location": "Away",
+        "date": "Nov 20",
+        "dateIso": "2026-11-20",
+        "time": "7 PM",
+        "result": "W",
+        "score": "3-0",
+        "isCompleted": true,
+        "homeScore": 0,
+        "awayScore": 3,
+        "winner": "away",
+        "boxScoreUrl": "https://pittsburghpanthers.com/sports/womens-volleyball/stats/2026/virginia/boxscore/15276",
+        "recapUrl": "https://pittsburghpanthers.com/news/2026/11/20/volleyball-no-2-pitt-sweeps-virginia-to-maintain-first-place-in-the-acc"
+      },
+      {
+        "primaryTeam": "SMU",
+        "primaryRank": 4,
+        "homeTeam": "Virginia Tech",
+        "homeRank": null,
+        "awayTeam": "SMU",
+        "awayRank": 4,
+        "isNeutral": false,
+        "location": "Away",
+        "date": "Nov 20",
+        "dateIso": "2026-11-20",
+        "time": "5pm CT",
+        "result": "W",
+        "score": "3-0",
+        "isCompleted": true,
+        "homeScore": 0,
+        "awayScore": 3,
+        "winner": "away",
+        "boxScoreUrl": "https://smumustangs.com/sports/womens-volleyball/stats/2026/virginia-tech/boxscore/14574",
+        "recapUrl": "https://smumustangs.com/news/2026/11/20/volleyball-davis-erupts-for-17-kills-as-no-4-smu-sweeps-virginia-tech"
+      },
+      {
+        "primaryTeam": "Louisville",
+        "primaryRank": 5,
+        "homeTeam": "Louisville",
+        "homeRank": 5,
+        "awayTeam": "Wake Forest",
+        "awayRank": null,
+        "isNeutral": true,
+        "location": "Neutral",
+        "date": "Nov 20",
+        "dateIso": "2026-11-20",
+        "time": "7:00 p.m.",
+        "result": "W",
+        "score": "3-0",
+        "isCompleted": true,
+        "homeScore": 3,
+        "awayScore": 0,
+        "winner": "home",
+        "boxScoreUrl": "https://gocards.com/sports/womens-volleyball/stats/2026/wake-forest/boxscore/26433",
+        "recapUrl": "https://gocards.com/news/2026/11/20/womens-volleyball-no-5-louisville-earns-sweep-against-wake-forest"
+      },
+      {
+        "primaryTeam": "Kentucky",
+        "primaryRank": 6,
+        "homeTeam": "Kentucky",
+        "homeRank": 6,
+        "awayTeam": "Texas A&M / LSU / South Carolina",
+        "awayRank": null,
+        "isNeutral": true,
+        "location": "Neutral",
+        "date": "Nov 22",
+        "dateIso": "2026-11-22",
+        "time": "5:00 pm",
+        "result": "",
+        "score": "",
+        "isCompleted": false,
+        "homeScore": null,
+        "awayScore": null,
+        "winner": null,
+        "boxScoreUrl": "",
+        "recapUrl": ""
+      },
+      {
+        "primaryTeam": "Penn State",
+        "primaryRank": 7,
+        "homeTeam": "Penn State",
+        "homeRank": 7,
+        "awayTeam": "Rutgers",
+        "awayRank": null,
+        "isNeutral": false,
+        "location": "Home",
+        "date": "Nov 17",
+        "dateIso": "2026-11-17",
+        "time": "",
+        "result": "W",
+        "score": "3-0",
+        "isCompleted": true,
+        "homeScore": 3,
+        "awayScore": 0,
+        "winner": "home",
+        "boxScoreUrl": "https://gopsusports.com/boxscore/19440",
+        "recapUrl": "https://gopsusports.com/news/2026/11/17/no-7-womens-volleyball-sweeps-rutgers-in-regular-season-finale"
+      },
+      {
+        "primaryTeam": "Penn State",
+        "primaryRank": 7,
+        "homeTeam": "Penn State",
+        "homeRank": 7,
+        "awayTeam": "B1G Quarterfinal",
+        "awayRank": null,
+        "isNeutral": false,
+        "location": "Home",
+        "date": "Nov 22",
+        "dateIso": "2026-11-22",
+        "time": "",
+        "result": "",
+        "score": "",
+        "isCompleted": false,
+        "homeScore": null,
+        "awayScore": null,
+        "winner": null,
+        "boxScoreUrl": "",
+        "recapUrl": ""
+      },
+      {
+        "primaryTeam": "Arizona State",
+        "primaryRank": 8,
+        "homeTeam": "TCU",
+        "homeRank": 17,
+        "awayTeam": "Arizona State",
+        "awayRank": 8,
+        "isNeutral": false,
+        "location": "Away",
+        "date": "Nov 20",
+        "dateIso": "2026-11-20",
+        "time": "",
+        "result": "W",
+        "score": "3-0",
+        "isCompleted": true,
+        "homeScore": 0,
+        "awayScore": 3,
+        "winner": "away",
+        "boxScoreUrl": "https://thesundevils.com/boxscore/19087",
+        "recapUrl": "https://thesundevils.com/news/2026/11/20/8-volleyball-sweeps-17-tcu-on-the-road"
+      },
+      {
+        "primaryTeam": "Arizona State",
+        "primaryRank": 8,
+        "homeTeam": "Baylor",
+        "homeRank": 20,
+        "awayTeam": "Arizona State",
+        "awayRank": 8,
+        "isNeutral": false,
+        "location": "Away",
+        "date": "Nov 22",
+        "dateIso": "2026-11-22",
+        "time": "",
+        "result": "",
+        "score": "",
+        "isCompleted": false,
+        "homeScore": null,
+        "awayScore": null,
+        "winner": null,
+        "boxScoreUrl": "",
+        "recapUrl": "https://thesundevils.com/news/2026/11/17/8-volleyball-back-in-the-lone-star-state-last-big-12-road-matches"
+      },
+      {
+        "primaryTeam": "Wisconsin",
+        "primaryRank": 9,
+        "homeTeam": "Wisconsin",
+        "homeRank": 9,
+        "awayTeam": "Northwestern",
+        "awayRank": null,
+        "isNeutral": true,
+        "location": "Neutral",
+        "date": "Nov 17",
+        "dateIso": "2026-11-17",
+        "time": "7 PM",
+        "result": "W",
+        "score": "3-0",
+        "isCompleted": true,
+        "homeScore": 3,
+        "awayScore": 0,
+        "winner": "home",
+        "boxScoreUrl": "https://uwbadgers.com/sports/womens-volleyball/stats/2026/northwestern/boxscore/17264",
+        "recapUrl": "https://uwbadgers.com/news/2026/11/17/volleyball-no-9-badgers-sweep-northwestern-in-regular-finale"
+      },
+      {
+        "primaryTeam": "BYU",
+        "primaryRank": 10,
+        "homeTeam": "BYU",
+        "homeRank": 10,
+        "awayTeam": "Arizona",
+        "awayRank": null,
+        "isNeutral": false,
+        "location": "Home",
+        "date": "Nov. 19",
+        "dateIso": "2026-11-19",
+        "time": "6:30 PM MST",
+        "result": "W",
+        "score": "3-0",
+        "isCompleted": true,
+        "homeScore": 3,
+        "awayScore": 0,
+        "winner": "home",
+        "boxScoreUrl": "https://byucougars.com/boxscore/25248",
+        "recapUrl": "https://byucougars.com/news/2026/11/17/no-10-byu-welomes-arizona-cincinnati-to-provo"
+      },
+      {
+        "primaryTeam": "BYU",
+        "primaryRank": 10,
+        "homeTeam": "BYU",
+        "homeRank": 10,
+        "awayTeam": "Cincinnati",
+        "awayRank": null,
+        "isNeutral": false,
+        "location": "Home",
+        "date": "Nov. 21",
+        "dateIso": "2026-11-21",
+        "time": "1:00 PM MST",
+        "result": "",
+        "score": "",
+        "isCompleted": false,
+        "homeScore": null,
+        "awayScore": null,
+        "winner": null,
+        "boxScoreUrl": "",
+        "recapUrl": "https://byucougars.com/news/2026/11/17/no-10-byu-welomes-arizona-cincinnati-to-provo"
+      },
+      {
+        "primaryTeam": "Oregon",
+        "primaryRank": 12,
+        "homeTeam": "Oregon",
+        "homeRank": 12,
+        "awayTeam": "Washington",
+        "awayRank": 22,
+        "isNeutral": false,
+        "location": "Home",
+        "date": "Nov 17",
+        "dateIso": "2026-11-17",
+        "time": "6:00 PM",
+        "result": "W",
+        "score": "3-0",
+        "isCompleted": true,
+        "homeScore": 3,
+        "awayScore": 0,
+        "winner": "home",
+        "boxScoreUrl": "https://goducks.com/sports/womens-volleyball/stats/2026/washington/boxscore/24475",
+        "recapUrl": "https://goducks.com/news/2026/11/17/womens-volleyball-ducks-close-regular-season-by-sweeping-uw"
+      },
+      {
+        "primaryTeam": "Purdue",
+        "primaryRank": 13,
+        "homeTeam": "Indiana",
+        "homeRank": 23,
+        "awayTeam": "Purdue",
+        "awayRank": 13,
+        "isNeutral": false,
+        "location": "Away",
+        "date": "Nov 17",
+        "dateIso": "2026-11-17",
+        "time": "",
+        "result": "L",
+        "score": "0-3",
+        "isCompleted": true,
+        "homeScore": 3,
+        "awayScore": 0,
+        "winner": "home",
+        "boxScoreUrl": "https://purduesports.com/boxscore/16833",
+        "recapUrl": "https://purduesports.com/news/2026/11/17/13-purdue-upended-at-23-indiana"
+      },
+      {
+        "primaryTeam": "Purdue",
+        "primaryRank": 13,
+        "homeTeam": "Purdue",
+        "homeRank": 13,
+        "awayTeam": "Michigan",
+        "awayRank": null,
+        "isNeutral": false,
+        "location": "Home",
+        "date": "Nov 21",
+        "dateIso": "2026-11-21",
+        "time": "",
+        "result": "",
+        "score": "",
+        "isCompleted": false,
+        "homeScore": null,
+        "awayScore": null,
+        "winner": null,
+        "boxScoreUrl": "",
+        "recapUrl": "https://bigten.org/news/2026/4/13/2026-4-16-blog-volleyball-tournament-faqs-59826.aspx"
+      },
+      {
+        "primaryTeam": "Kansas",
+        "primaryRank": 16,
+        "homeTeam": "Kansas",
+        "homeRank": 16,
+        "awayTeam": "West Virginia",
+        "awayRank": null,
+        "isNeutral": true,
+        "location": "Neutral",
+        "date": "Nov 20",
+        "dateIso": "2026-11-20",
+        "time": "7:30 p.m. CT",
+        "result": "W",
+        "score": "3-0",
+        "isCompleted": true,
+        "homeScore": 3,
+        "awayScore": 0,
+        "winner": "home",
+        "boxScoreUrl": "https://kuathletics.com/sports/womens-volleyball/stats/2026/west-virginia/boxscore/20606",
+        "recapUrl": "https://kuathletics.com/news/2026/11/20/womens-volleyball-no-16-jayhawks-sweep-west-virginia-on-senior-night"
+      },
+      {
+        "primaryTeam": "Texas A&M",
+        "primaryRank": 19,
+        "homeTeam": "Texas A&M",
+        "homeRank": 19,
+        "awayTeam": "LSU",
+        "awayRank": null,
+        "isNeutral": false,
+        "location": "Home",
+        "date": "Nov 21",
+        "dateIso": "2026-11-21",
+        "time": "4:00 PM",
+        "result": "",
+        "score": "",
+        "isCompleted": false,
+        "homeScore": null,
+        "awayScore": null,
+        "winner": null,
+        "boxScoreUrl": "",
+        "recapUrl": ""
+      },
+      {
+        "primaryTeam": "Baylor",
+        "primaryRank": 20,
+        "homeTeam": "Baylor",
+        "homeRank": 20,
+        "awayTeam": "Iowa State",
+        "awayRank": null,
+        "isNeutral": true,
+        "location": "Neutral",
+        "date": "Nov 20",
+        "dateIso": "2026-11-20",
+        "time": "7 pm",
+        "result": "W",
+        "score": "3-2",
+        "isCompleted": true,
+        "homeScore": 3,
+        "awayScore": 2,
+        "winner": "home",
+        "boxScoreUrl": "https://baylorbears.com/sports/womens-volleyball/stats/2026/iowa-state/boxscore/29815",
+        "recapUrl": "https://baylorbears.com/news/2026/11/20/volleyball-no-20-vb-weathers-the-five-set-storm-to-down-the-cyclones"
+      },
+      {
+        "primaryTeam": "North Carolina",
+        "primaryRank": 21,
+        "homeTeam": "North Carolina",
+        "homeRank": 21,
+        "awayTeam": "Miami",
+        "awayRank": null,
+        "isNeutral": true,
+        "location": "Neutral",
+        "date": "Nov 20",
+        "dateIso": "2026-11-20",
+        "time": "7:00 PM",
+        "result": "W",
+        "score": "3-1",
+        "isCompleted": true,
+        "homeScore": 3,
+        "awayScore": 1,
+        "winner": "home",
+        "boxScoreUrl": "https://goheels.com/sports/womens-volleyball/stats/2026/miami/boxscore/26987",
+        "recapUrl": "https://goheels.com/news/2026/11/20/no-21-volleyball-earns-hard-fought-win-over-miami-3-1"
+      },
+      {
+        "primaryTeam": "Washington",
+        "primaryRank": 22,
+        "homeTeam": "Washington",
+        "homeRank": 22,
+        "awayTeam": "Maryland",
+        "awayRank": null,
+        "isNeutral": true,
+        "location": "Neutral",
+        "date": "Nov 20",
+        "dateIso": "2026-11-20",
+        "time": "10:00 AM (Approximate)",
+        "result": "W",
+        "score": "3-2",
+        "isCompleted": true,
+        "homeScore": 3,
+        "awayScore": 2,
+        "winner": "home",
+        "boxScoreUrl": "https://gohuskies.com/sports/womens-volleyball/stats/2026/maryland/boxscore/25304",
+        "recapUrl": "https://gohuskies.com/news/2026/11/20/volleyball-huskies-survive-terps-in-five-in-b1g-tourney"
+      },
+      {
+        "primaryTeam": "Stanford",
+        "primaryRank": 24,
+        "homeTeam": "Stanford",
+        "homeRank": 24,
+        "awayTeam": "Syracuse",
+        "awayRank": null,
+        "isNeutral": false,
+        "location": "Home",
+        "date": "Nov 20",
+        "dateIso": "2026-11-20",
+        "time": "7:00 PM",
+        "result": "W",
+        "score": "3-0",
+        "isCompleted": true,
+        "homeScore": 3,
+        "awayScore": 0,
+        "winner": "home",
+        "boxScoreUrl": "https://gostanford.com/boxscore/27612",
+        "recapUrl": ""
+      },
+      {
+        "primaryTeam": "Stanford",
+        "primaryRank": 24,
+        "homeTeam": "Stanford",
+        "homeRank": 24,
+        "awayTeam": "Boston College",
+        "awayRank": null,
+        "isNeutral": false,
+        "location": "Home",
+        "date": "Nov 22",
+        "dateIso": "2026-11-22",
+        "time": "12:00 PM",
+        "result": "",
+        "score": "",
+        "isCompleted": false,
+        "homeScore": null,
+        "awayScore": null,
+        "winner": null,
+        "boxScoreUrl": "",
+        "recapUrl": "https://gostanford.com/news/2026/11/18/stanford-hosts-syracuse-boston-college"
+      },
+      {
+        "primaryTeam": "UCLA",
+        "primaryRank": 25,
+        "homeTeam": "UCLA",
+        "homeRank": 25,
+        "awayTeam": "USC",
+        "awayRank": null,
+        "isNeutral": false,
+        "location": "Home",
+        "date": "Nov 17",
+        "dateIso": "2026-11-17",
+        "time": "7:30 PM PST",
+        "result": "W",
+        "score": "3-0",
+        "isCompleted": true,
+        "homeScore": 3,
+        "awayScore": 0,
+        "winner": "home",
+        "boxScoreUrl": "https://uclabruins.com/boxscore/19080",
+        "recapUrl": "https://uclabruins.com/news/2026/11/17/no-25-ucla-takes-down-usc-in-straight-sets-3-0"
+      },
+      {
+        "primaryTeam": "UCLA",
+        "primaryRank": 25,
+        "homeTeam": "UCLA",
+        "homeRank": 25,
+        "awayTeam": "#No. 8-Seed Indiana",
+        "awayRank": null,
+        "isNeutral": true,
+        "location": "Neutral",
+        "date": "Nov 21",
+        "dateIso": "2026-11-21",
+        "time": "9:00 AM PST",
+        "result": "",
+        "score": "",
+        "isCompleted": false,
+        "homeScore": null,
+        "awayScore": null,
+        "winner": null,
+        "boxScoreUrl": "",
+        "recapUrl": "https://uclabruins.com/news/2026/11/19/womens-volleyball-begins-big-ten-tournament-action-against-indiana"
+      }
+    ]
+  }
+}

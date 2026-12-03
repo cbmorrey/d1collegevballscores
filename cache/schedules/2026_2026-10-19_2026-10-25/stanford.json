@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-10-29T05:57:21.813744Z",
+  "season": "2026",
+  "team": "Stanford",
+  "startDate": "2026-10-19",
+  "endDate": "2026-10-25",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Oct 23",
+      "dateIso": "2026-10-23",
+      "time": "3:30 PM",
+      "opponent": "Duke",
+      "location": "Away",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://gostanford.com/boxscore/27604",
+      "recapUrl": "https://gostanford.com/news/2026/10/24/blyashov-propels-card-past-duke"
+    },
+    {
+      "date": "Oct 25",
+      "dateIso": "2026-10-25",
+      "time": "5:30 PM",
+      "opponent": "#23 North Carolina",
+      "location": "Away",
+      "result": "L",
+      "score": "2-3",
+      "boxScoreUrl": "https://gostanford.com/boxscore/27605",
+      "recapUrl": "https://gostanford.com/news/2026/10/26/stanford-falls-in-five-at-unc"
+    }
+  ]
+}

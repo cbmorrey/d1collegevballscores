@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-11-09T05:32:50.120249Z",
+  "season": "2026",
+  "team": "Baylor",
+  "startDate": "2026-11-02",
+  "endDate": "2026-11-08",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Nov 5",
+      "dateIso": "2026-11-05",
+      "time": "6 p.m.",
+      "opponent": "#15 Kansas",
+      "location": "Away",
+      "result": "L",
+      "score": "0-3",
+      "boxScoreUrl": "https://baylorbears.com/sports/womens-volleyball/stats/2026/kansas/boxscore/29811",
+      "recapUrl": "https://baylorbears.com/news/2026/11/5/volleyball-no-24-vb-fall-in-three-sets-to-no-15-kansas"
+    },
+    {
+      "date": "Nov 8",
+      "dateIso": "2026-11-08",
+      "time": "2 p.m.",
+      "opponent": "Kansas State",
+      "location": "Away",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://baylorbears.com/sports/womens-volleyball/stats/2026/kansas-state/boxscore/29812",
+      "recapUrl": "https://baylorbears.com/news/2026/11/8/volleyball-no-24-baylor-conquers-the-little-apple"
+    }
+  ]
+}
