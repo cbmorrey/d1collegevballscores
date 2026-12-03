@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-12-03T08:53:02.636750Z",
+  "season": "2026",
+  "team": "Baylor",
+  "startDate": "2026-08-31",
+  "endDate": "2026-09-06",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 3",
+      "dateIso": "2026-09-03",
+      "time": "7 p.m.",
+      "opponent": "North Texas",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://baylorbears.com/sports/womens-volleyball/stats/2026/north-texas/boxscore/29828",
+      "recapUrl": "https://baylorbears.com/news/2026/9/3/volleyball-no-20-vb-sweeps-away-north-texas-in-home-opener"
+    },
+    {
+      "date": "Sep 5",
+      "dateIso": "2026-09-05",
+      "time": "1 p.m.",
+      "opponent": "#17 Florida",
+      "location": "Neutral",
+      "result": "L",
+      "score": "0-3",
+      "boxScoreUrl": "https://baylorbears.com/sports/womens-volleyball/stats/2026/florida/boxscore/29829",
+      "recapUrl": "https://baylorbears.com/news/2026/9/5/volleyball-no-20-baylor-vb-drops-3-0-decision-to-no-17-florida"
+    }
+  ]
+}

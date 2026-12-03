@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-12-03T08:52:45.396418Z",
+  "season": "2026",
+  "team": "Pittsburgh",
+  "startDate": "2026-08-31",
+  "endDate": "2026-09-06",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 4",
+      "dateIso": "2026-09-04",
+      "time": "8:30 PM",
+      "opponent": "#24 BYU",
+      "location": "Away",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://pittsburghpanthers.com/sports/womens-volleyball/stats/2026/byu/boxscore/15254",
+      "recapUrl": "https://pittsburghpanthers.com/news/2026/9/4/volleyball-no-2-pitt-beats-no-24-byu-in-provo"
+    },
+    {
+      "date": "Sep 6",
+      "dateIso": "2026-09-06",
+      "time": "6 PM",
+      "opponent": "Utah",
+      "location": "Away",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://pittsburghpanthers.com/sports/womens-volleyball/stats/2026/utah/boxscore/15255",
+      "recapUrl": "https://pittsburghpanthers.com/news/2026/9/6/volleyball-no-2-pitt-overcomes-early-deficit-to-beat-utah-in-four-sets"
+    }
+  ]
+}

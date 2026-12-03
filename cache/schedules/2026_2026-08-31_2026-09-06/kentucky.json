@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-12-03T08:52:47.593856Z",
+  "season": "2026",
+  "team": "Kentucky",
+  "startDate": "2026-08-31",
+  "endDate": "2026-09-06",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 2",
+      "dateIso": "2026-09-02",
+      "time": "",
+      "opponent": "UCLA",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://ukathletics.com/boxscore/ucla-15/",
+      "recapUrl": "https://ukathletics.com/news/2026/09/02/seven-aces-propel-no-3-kentucky-past-ucla-in-third-straight-sweep/"
+    },
+    {
+      "date": "Sep 6",
+      "dateIso": "2026-09-06",
+      "time": "",
+      "opponent": "Penn State",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://ukathletics.com/boxscore/penn-state-6/",
+      "recapUrl": "https://ukathletics.com/news/2026/09/06/no-3-kentucky-walks-off-no-13-penn-state-at-wrigley-field-in-four-sets/"
+    }
+  ]
+}

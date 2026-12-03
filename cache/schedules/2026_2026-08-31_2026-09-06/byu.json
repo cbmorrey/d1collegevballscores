@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-12-03T08:53:07.400060Z",
+  "season": "2026",
+  "team": "BYU",
+  "startDate": "2026-08-31",
+  "endDate": "2026-09-06",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep. 3",
+      "dateIso": "2026-09-03",
+      "time": "6:30 PM MDT",
+      "opponent": "Eastern Illinois",
+      "location": "Home",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://byucougars.com/boxscore/25275",
+      "recapUrl": "https://byucougars.com/news/2026/09/1/no-24-byu-opens-home-slate-with-eastern-illinois-no-2-pitt"
+    },
+    {
+      "date": "Sep. 4",
+      "dateIso": "2026-09-04",
+      "time": "6:30 PM MDT",
+      "opponent": "#2 Pittsburgh",
+      "location": "Home",
+      "result": "L",
+      "score": "1-3",
+      "boxScoreUrl": "https://byucougars.com/boxscore/25276",
+      "recapUrl": "https://byucougars.com/news/2026/09/1/no-24-byu-opens-home-slate-with-eastern-illinois-no-2-pitt"
+    }
+  ]
+}

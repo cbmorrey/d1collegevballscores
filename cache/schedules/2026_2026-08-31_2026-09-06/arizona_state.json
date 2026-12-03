@@ -1,0 +1,43 @@
+{
+  "cachedAt": "2026-12-03T08:52:50.693159Z",
+  "season": "2026",
+  "team": "Arizona State",
+  "startDate": "2026-08-31",
+  "endDate": "2026-09-06",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 3",
+      "dateIso": "2026-09-03",
+      "time": "",
+      "opponent": "Colgate",
+      "location": "Away",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://thesundevils.com/boxscore/19063",
+      "recapUrl": "https://thesundevils.com/news/2026/09/03/well-rounded-effort-leads-to-sweep-over-colgate-for-7-volleyball"
+    },
+    {
+      "date": "Sep 4",
+      "dateIso": "2026-09-04",
+      "time": "",
+      "opponent": "Princeton",
+      "location": "Home",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://thesundevils.com/boxscore/19065",
+      "recapUrl": "https://thesundevils.com/news/2026/09/04/tough-serving-powers-7-volleyball-to-victory-against-princeton"
+    },
+    {
+      "date": "Sep 5",
+      "dateIso": "2026-09-05",
+      "time": "",
+      "opponent": "Villanova",
+      "location": "Home",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://thesundevils.com/boxscore/19064",
+      "recapUrl": "https://thesundevils.com/news/2026/09/05/7-volleyball-earns-14-blocks-in-sweep-over-villanova"
+    }
+  ]
+}

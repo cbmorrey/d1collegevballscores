@@ -1,0 +1,21 @@
+{
+  "cachedAt": "2026-12-03T08:52:56.508988Z",
+  "season": "2026",
+  "team": "Penn State",
+  "startDate": "2026-08-31",
+  "endDate": "2026-09-06",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 6",
+      "dateIso": "2026-09-06",
+      "time": "",
+      "opponent": "#3 Kentucky",
+      "location": "Home",
+      "result": "L",
+      "score": "1-3",
+      "boxScoreUrl": "https://gopsusports.com/boxscore/19413",
+      "recapUrl": "https://gopsusports.com/news/2026/09/06/no-13-penn-state-falls-3-1-to-kentucky-at-wrigley-field"
+    }
+  ]
+}

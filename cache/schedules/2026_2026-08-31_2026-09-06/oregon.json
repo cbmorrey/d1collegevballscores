@@ -1,0 +1,43 @@
+{
+  "cachedAt": "2026-12-03T08:53:08.128694Z",
+  "season": "2026",
+  "team": "Oregon",
+  "startDate": "2026-08-31",
+  "endDate": "2026-09-06",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 1",
+      "dateIso": "2026-09-01",
+      "time": "6:00 PM",
+      "opponent": "Missouri",
+      "location": "Home",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://goducks.com/sports/womens-volleyball/stats/2026/missouri/boxscore/24414",
+      "recapUrl": "https://goducks.com/news/2026/9/1/womens-volleyball-balanced-attack-in-four-set-win-at-mizzou"
+    },
+    {
+      "date": "Sep 4",
+      "dateIso": "2026-09-04",
+      "time": "6:00 PM",
+      "opponent": "LIU",
+      "location": "Home",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://goducks.com/sports/womens-volleyball/stats/2026/liu/boxscore/24481",
+      "recapUrl": "https://goducks.com/news/2026/9/4/womens-volleyball-ducks-sweep-liu-in-home-opener"
+    },
+    {
+      "date": "Sep 6",
+      "dateIso": "2026-09-06",
+      "time": "12:00 PM",
+      "opponent": "Washington State",
+      "location": "Home",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://goducks.com/sports/womens-volleyball/stats/2026/washington-state/boxscore/24482",
+      "recapUrl": "https://goducks.com/news/2026/9/6/womens-volleyball-ducks-beat-wsu-improve-to-5-0"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-12-03T08:52:59.411784Z",
+  "season": "2026",
+  "team": "Kansas",
+  "startDate": "2026-08-31",
+  "endDate": "2026-09-06",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 3",
+      "dateIso": "2026-09-03",
+      "time": "6 p.m. CT",
+      "opponent": "Lipscomb",
+      "location": "Away",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://kuathletics.com/sports/womens-volleyball/stats/2026/lipscomb/boxscore/20583",
+      "recapUrl": "https://kuathletics.com/news/2026/9/3/womens-volleyball-kansas-earns-four-set-win-over-lipscomb"
+    },
+    {
+      "date": "Sep 4",
+      "dateIso": "2026-09-04",
+      "time": "3 p.m. CT",
+      "opponent": "Florida State",
+      "location": "Neutral",
+      "result": "L",
+      "score": "2-3",
+      "boxScoreUrl": "https://kuathletics.com/sports/womens-volleyball/stats/2026/florida-state/boxscore/20584",
+      "recapUrl": "https://kuathletics.com/news/2026/9/4/womens-volleyball-kansas-falls-to-florida-state"
+    }
+  ]
+}

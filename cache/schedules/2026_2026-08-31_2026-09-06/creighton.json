@@ -1,0 +1,76 @@
+{
+  "cachedAt": "2026-12-03T08:52:52.273975Z",
+  "season": "2026",
+  "team": "Creighton",
+  "startDate": "2026-08-31",
+  "endDate": "2026-09-06",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 4",
+      "dateIso": "2026-09-04",
+      "time": "3:00 PM",
+      "opponent": "Pepperdine vs. Tulsa",
+      "location": "Home",
+      "result": "",
+      "score": "",
+      "boxScoreUrl": "",
+      "recapUrl": ""
+    },
+    {
+      "date": "Sep 4",
+      "dateIso": "2026-09-04",
+      "time": "6:00 PM",
+      "opponent": "Arizona",
+      "location": "Home",
+      "result": "W",
+      "score": "3-2",
+      "boxScoreUrl": "https://gocreighton.com/sports/womens-volleyball/stats/2026/arizona/boxscore/16840",
+      "recapUrl": "https://gocreighton.com/news/2026/9/4/-10-volleyball-bears-down-takes-home-opener-over-arizona"
+    },
+    {
+      "date": "Sep 5",
+      "dateIso": "2026-09-05",
+      "time": "3:00 PM",
+      "opponent": "Pepperdine",
+      "location": "Home",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://gocreighton.com/sports/womens-volleyball/stats/2026/pepperdine/boxscore/16841",
+      "recapUrl": "https://gocreighton.com/news/2026/9/5/-10-volleyball-outlasts-pepperdine-in-four-sets-in-bluejay-invitational"
+    },
+    {
+      "date": "Sep 5",
+      "dateIso": "2026-09-05",
+      "time": "5:30 PM",
+      "opponent": "Tulsa vs. Arizona",
+      "location": "Home",
+      "result": "",
+      "score": "",
+      "boxScoreUrl": "",
+      "recapUrl": ""
+    },
+    {
+      "date": "Sep 6",
+      "dateIso": "2026-09-06",
+      "time": "12:00 PM",
+      "opponent": "Arizona vs. Pepperdine",
+      "location": "Home",
+      "result": "",
+      "score": "",
+      "boxScoreUrl": "",
+      "recapUrl": ""
+    },
+    {
+      "date": "Sep 6",
+      "dateIso": "2026-09-06",
+      "time": "3:00 PM",
+      "opponent": "Tulsa",
+      "location": "Home",
+      "result": "L",
+      "score": "2-3",
+      "boxScoreUrl": "https://gocreighton.com/sports/womens-volleyball/stats/2026/tulsa/boxscore/16844",
+      "recapUrl": "https://gocreighton.com/news/2026/9/6/-10-volleyball-places-second-at-bluejay-invitational"
+    }
+  ]
+}

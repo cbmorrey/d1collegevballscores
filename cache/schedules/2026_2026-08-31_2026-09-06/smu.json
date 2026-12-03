@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-12-03T08:52:51.440756Z",
+  "season": "2026",
+  "team": "SMU",
+  "startDate": "2026-08-31",
+  "endDate": "2026-09-06",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 2",
+      "dateIso": "2026-09-02",
+      "time": "6:30pm CT",
+      "opponent": "#18 TCU",
+      "location": "Away",
+      "result": "L",
+      "score": "2-3",
+      "boxScoreUrl": "https://smumustangs.com/sports/womens-volleyball/stats/2026/tcu/boxscore/14554",
+      "recapUrl": "https://smumustangs.com/news/2026/9/2/volleyball-no-8-mustangs-fall-in-five-to-no-18-tcu"
+    },
+    {
+      "date": "Sep 4",
+      "dateIso": "2026-09-04",
+      "time": "9pm CT",
+      "opponent": "San Diego",
+      "location": "Away",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://smumustangs.com/sports/womens-volleyball/stats/2026/san-diego/boxscore/14555",
+      "recapUrl": "https://smumustangs.com/news/2026/9/5/volleyball-no-8-smu-earns-road-win-at-rv-san-diego"
+    }
+  ]
+}

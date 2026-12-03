@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-12-03T08:52:54.989604Z",
+  "season": "2026",
+  "team": "Texas A&M",
+  "startDate": "2026-08-31",
+  "endDate": "2026-09-06",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 1",
+      "dateIso": "2026-09-01",
+      "time": "8:00 PM",
+      "opponent": "#14 Purdue",
+      "location": "Away",
+      "result": "L",
+      "score": "0-3",
+      "boxScoreUrl": "https://12thman.com/boxscore/14977",
+      "recapUrl": "https://12thman.com/news/2026/09/2/no-12-aggies-vs-no-14-purdue#highlights"
+    },
+    {
+      "date": "Sep 2",
+      "dateIso": "2026-09-02",
+      "time": "4:00 PM",
+      "opponent": "#21 Indiana",
+      "location": "Home",
+      "result": "L",
+      "score": "2-3",
+      "boxScoreUrl": "https://12thman.com/boxscore/14979",
+      "recapUrl": "https://12thman.com/news/2026/09/2/no-12-aggies-fall-short-in-five-set-clash-with-no-21-indiana#highlights"
+    }
+  ]
+}

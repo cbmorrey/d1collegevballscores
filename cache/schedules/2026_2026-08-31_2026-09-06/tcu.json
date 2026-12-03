@@ -1,0 +1,43 @@
+{
+  "cachedAt": "2026-12-03T08:53:01.053070Z",
+  "season": "2026",
+  "team": "TCU",
+  "startDate": "2026-08-31",
+  "endDate": "2026-09-06",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 2",
+      "dateIso": "2026-09-02",
+      "time": "6:30 PM",
+      "opponent": "#8 SMU",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-2",
+      "boxScoreUrl": "https://gofrogs.com/sports/womens-volleyball/stats/2026/smu/boxscore/20209",
+      "recapUrl": "https://gofrogs.com/news/2026/9/3/womens-volleyball-volleyball-wins-crosstown-rivalry-with-no-8-smu-in-five-set-thriller"
+    },
+    {
+      "date": "Sep 4",
+      "dateIso": "2026-09-04",
+      "time": "3 PM",
+      "opponent": "#6 Louisville",
+      "location": "Away",
+      "result": "L",
+      "score": "0-3",
+      "boxScoreUrl": "https://gofrogs.com/sports/womens-volleyball/stats/2026/louisville/boxscore/20210",
+      "recapUrl": "https://gofrogs.com/news/2026/9/4/womens-volleyball-no-18-tcu-falls-to-no-6-louisville"
+    },
+    {
+      "date": "Sep 6",
+      "dateIso": "2026-09-06",
+      "time": "12 PM",
+      "opponent": "#14 Purdue",
+      "location": "Away",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://gofrogs.com/sports/womens-volleyball/stats/2026/purdue/boxscore/20211",
+      "recapUrl": "https://gofrogs.com/news/2026/9/6/womens-volleyball-volleyball-sweeps-no-14-purdue-on-the-road"
+    }
+  ]
+}

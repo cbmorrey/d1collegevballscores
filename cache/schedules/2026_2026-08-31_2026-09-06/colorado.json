@@ -1,0 +1,43 @@
+{
+  "cachedAt": "2026-12-03T08:53:05.122228Z",
+  "season": "2026",
+  "team": "Colorado",
+  "startDate": "2026-08-31",
+  "endDate": "2026-09-06",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 4",
+      "dateIso": "2026-09-04",
+      "time": "6 p.m.",
+      "opponent": "Wichita State",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://cubuffs.com/sports/womens-volleyball/stats/2026/wichita-state/boxscore/18046",
+      "recapUrl": "https://cubuffs.com/news/2026/9/4/volleyball-buffs-extend-undefeated-streak-to-4-0"
+    },
+    {
+      "date": "Sep 5",
+      "dateIso": "2026-09-05",
+      "time": "6 p.m.",
+      "opponent": "New Mexico",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-2",
+      "boxScoreUrl": "https://cubuffs.com/sports/womens-volleyball/stats/2026/new-mexico/boxscore/18048",
+      "recapUrl": "https://cubuffs.com/news/2026/9/5/volleyball-buffs-battle-in-five-take-down-new-mexico"
+    },
+    {
+      "date": "Sep 6",
+      "dateIso": "2026-09-06",
+      "time": "3 p.m.",
+      "opponent": "Northern Colorado",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-2",
+      "boxScoreUrl": "https://cubuffs.com/sports/womens-volleyball/stats/2026/northern-colorado/boxscore/18049",
+      "recapUrl": "https://cubuffs.com/news/2026/9/6/volleyball-losada-aces-the-buffs-past-northern-colorado-in-five"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-12-03T08:52:58.684981Z",
+  "season": "2026",
+  "team": "Southern California",
+  "startDate": "2026-08-31",
+  "endDate": "2026-09-06",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 2",
+      "dateIso": "2026-09-02",
+      "time": "8:00 p.m. CT / 6:00 p.m. PT",
+      "opponent": "#9 Texas",
+      "location": "Away",
+      "result": "L",
+      "score": "0-3",
+      "boxScoreUrl": "https://usctrojans.com/sports/womens-volleyball/stats/2026/texas/boxscore/35292",
+      "recapUrl": "https://usctrojans.com/news/2026/9/2/no-15-usc-womens-volleyball-falls-in-sweep-to-no-9-texas"
+    },
+    {
+      "date": "Sep 6",
+      "dateIso": "2026-09-06",
+      "time": "2:00 p.m. PT",
+      "opponent": "San Diego",
+      "location": "Away",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://usctrojans.com/sports/womens-volleyball/stats/2026/san-diego/boxscore/35363",
+      "recapUrl": "https://usctrojans.com/news/2026/9/6/no-15-usc-womens-volleyball-sweeps-san-diego"
+    }
+  ]
+}

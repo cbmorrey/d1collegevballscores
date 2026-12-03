@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-12-03T08:53:03.989686Z",
+  "season": "2026",
+  "team": "Tennessee",
+  "startDate": "2026-08-31",
+  "endDate": "2026-09-06",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 1",
+      "dateIso": "2026-09-01",
+      "time": "7 p.m. ET",
+      "opponent": "Illinois",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://utsports.com/sports/womens-volleyball/stats/2026/illinois/boxscore/30066",
+      "recapUrl": "https://utsports.com/news/2026/9/1/volleyball-22-lady-vols-continue-hot-start-with-sweep-over-illinois"
+    },
+    {
+      "date": "Sep 6",
+      "dateIso": "2026-09-06",
+      "time": "3 p.m. ET",
+      "opponent": "#21 Indiana",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://utsports.com/sports/womens-volleyball/stats/2026/indiana/boxscore/30065",
+      "recapUrl": "https://utsports.com/news/2026/9/6/volleyball-22-lady-vols-extend-unbeaten-streak-with-sweep-over-21-indiana"
+    }
+  ]
+}

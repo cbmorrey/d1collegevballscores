@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-12-03T08:52:44.758414Z",
+  "season": "2026",
+  "team": "Nebraska",
+  "startDate": "2026-08-31",
+  "endDate": "2026-09-06",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 2",
+      "dateIso": "2026-09-02",
+      "time": "",
+      "opponent": "South Dakota State",
+      "location": "Away",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://huskers.com/boxscore/24986",
+      "recapUrl": "https://huskers.com/news/2026/09/02/no-1-huskers-pick-up-road-sweep-at-sdsu"
+    },
+    {
+      "date": "Sep 4",
+      "dateIso": "2026-09-04",
+      "time": "",
+      "opponent": "DePaul",
+      "location": "Away",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://huskers.com/boxscore/24897",
+      "recapUrl": "https://huskers.com/news/2026/09/04/no-1-huskers-cruise-to-sweep-of-depaul"
+    }
+  ]
+}

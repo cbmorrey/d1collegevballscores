@@ -1,0 +1,43 @@
+{
+  "cachedAt": "2026-12-03T08:53:03.273167Z",
+  "season": "2026",
+  "team": "Indiana",
+  "startDate": "2026-08-31",
+  "endDate": "2026-09-06",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 1",
+      "dateIso": "2026-09-01",
+      "time": "6 p.m.",
+      "opponent": "Georgia",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://iuhoosiers.com/sports/womens-volleyball/stats/2026/georgia/boxscore/28575",
+      "recapUrl": "https://iuhoosiers.com/news/2026/9/1/womens-volleyball-georgia-recap-1"
+    },
+    {
+      "date": "Sep 2",
+      "dateIso": "2026-09-02",
+      "time": "5 p.m.",
+      "opponent": "#12 Texas A&M",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-2",
+      "boxScoreUrl": "https://iuhoosiers.com/sports/womens-volleyball/stats/2026/-12-texas-am/boxscore/28576",
+      "recapUrl": "https://iuhoosiers.com/news/2026/9/2/womens-volleyball-texas-am-recap-1"
+    },
+    {
+      "date": "Sep 6",
+      "dateIso": "2026-09-06",
+      "time": "3 p.m.",
+      "opponent": "#22 Tennessee",
+      "location": "Neutral",
+      "result": "L",
+      "score": "0-3",
+      "boxScoreUrl": "https://iuhoosiers.com/sports/womens-volleyball/stats/2026/-22-tennessee/boxscore/28577",
+      "recapUrl": "https://iuhoosiers.com/news/2026/9/6/womens-volleyball-tennessee-recap-1"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "cachedAt": "2026-12-03T08:52:49.221161Z",
+  "season": "2026",
+  "team": "Louisville",
+  "startDate": "2026-08-31",
+  "endDate": "2026-09-06",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Aug 31",
+      "dateIso": "2026-08-31",
+      "time": "6:00 p.m.",
+      "opponent": "RV Dayton",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://gocards.com/sports/womens-volleyball/stats/2026/rv-dayton/boxscore/26411",
+      "recapUrl": "https://gocards.com/news/2026/8/31/womens-volleyball-no-6-cards-fly-past-dayton-to-continue-three-game-homestand"
+    },
+    {
+      "date": "Sep 4",
+      "dateIso": "2026-09-04",
+      "time": "4:00 p.m.",
+      "opponent": "#18 TCU",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://gocards.com/sports/womens-volleyball/stats/2026/-18-tcu/boxscore/26412",
+      "recapUrl": "https://gocards.com/news/2026/9/4/womens-volleyball-no-6-louisville-earns-third-ranked-win-of-season-after-sweeping-no-18-tcu"
+    },
+    {
+      "date": "Sep 6",
+      "dateIso": "2026-09-06",
+      "time": "12:00 p.m.",
+      "opponent": "#9 Texas",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://gocards.com/sports/womens-volleyball/stats/2026/-9-texas/boxscore/26314",
+      "recapUrl": "https://gocards.com/news/2026/9/6/womens-volleyball-no-6-cardinals-sweep-no-9-texas-in-nashville"
+    }
+  ]
+}

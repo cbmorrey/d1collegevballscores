@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-12-03T08:53:01.733696Z",
+  "season": "2026",
+  "team": "North Carolina",
+  "startDate": "2026-08-31",
+  "endDate": "2026-09-06",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 3",
+      "dateIso": "2026-09-03",
+      "time": "7:00 PM",
+      "opponent": "James Madison",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://goheels.com/sports/womens-volleyball/stats/2026/james-madison/boxscore/26944",
+      "recapUrl": "https://goheels.com/news/2026/9/3/no-19-volleyball-triumphs-over-james-madison-3-1"
+    },
+    {
+      "date": "Sep 4",
+      "dateIso": "2026-09-04",
+      "time": "6:00 PM",
+      "opponent": "Colorado State",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-2",
+      "boxScoreUrl": "https://goheels.com/sports/womens-volleyball/stats/2026/colorado-state/boxscore/26945",
+      "recapUrl": "https://goheels.com/news/2026/9/4/malone-has-career-night-as-no-19-volleyball-wins-five-set-thriller-over-colorado-state"
+    }
+  ]
+}

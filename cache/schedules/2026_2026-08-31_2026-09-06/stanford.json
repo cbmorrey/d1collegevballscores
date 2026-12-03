@@ -1,0 +1,32 @@
+{
+  "cachedAt": "2026-12-03T08:52:47.205421Z",
+  "season": "2026",
+  "team": "Stanford",
+  "startDate": "2026-08-31",
+  "endDate": "2026-09-06",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 3",
+      "dateIso": "2026-09-03",
+      "time": "7:00 PM",
+      "opponent": "South Florida",
+      "location": "Home",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://gostanford.com/boxscore/27588",
+      "recapUrl": "https://gostanford.com/news/2026/09/03/andrew-powers-card-past-south-florida"
+    },
+    {
+      "date": "Sep 6",
+      "dateIso": "2026-09-06",
+      "time": "1:00 PM",
+      "opponent": "Marquette",
+      "location": "Home",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://gostanford.com/boxscore/27589",
+      "recapUrl": "https://gostanford.com/news/2026/09/06/stanford-downs-marquette"
+    }
+  ]
+}

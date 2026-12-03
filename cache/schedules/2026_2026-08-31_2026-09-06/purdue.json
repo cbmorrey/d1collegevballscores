@@ -1,0 +1,43 @@
+{
+  "cachedAt": "2026-12-03T08:52:57.865539Z",
+  "season": "2026",
+  "team": "Purdue",
+  "startDate": "2026-08-31",
+  "endDate": "2026-09-06",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 1",
+      "dateIso": "2026-09-01",
+      "time": "",
+      "opponent": "Texas A&M",
+      "location": "Home",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://purduesports.com/boxscore/16782",
+      "recapUrl": "https://purduesports.com/news/2026/09/01/shondell-dubbed-winningest-head-coach-of-all-time"
+    },
+    {
+      "date": "Sep 2",
+      "dateIso": "2026-09-02",
+      "time": "",
+      "opponent": "Georgia",
+      "location": "Home",
+      "result": "W",
+      "score": "3-2",
+      "boxScoreUrl": "https://purduesports.com/boxscore/16784",
+      "recapUrl": "https://purduesports.com/news/2026/09/03/mackey-match-win-vs-georgia-photo-gallery"
+    },
+    {
+      "date": "Sep 6",
+      "dateIso": "2026-09-06",
+      "time": "",
+      "opponent": "TCU",
+      "location": "Home",
+      "result": "L",
+      "score": "0-3",
+      "boxScoreUrl": "https://purduesports.com/boxscore/16884",
+      "recapUrl": ""
+    }
+  ]
+}

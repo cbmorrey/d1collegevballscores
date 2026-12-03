@@ -1,0 +1,54 @@
+{
+  "cachedAt": "2026-12-03T08:53:00.046990Z",
+  "season": "2026",
+  "team": "Florida",
+  "startDate": "2026-08-31",
+  "endDate": "2026-09-06",
+  "isFinal": true,
+  "data": [
+    {
+      "date": "Sep 1",
+      "dateIso": "2026-09-01",
+      "time": "9 PM",
+      "opponent": "#11 Minnesota",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://floridagators.com/sports/womens-volleyball/stats/2026/-11-minnesota/boxscore/27973",
+      "recapUrl": "https://floridagators.com/news/2026/9/2/volleyball-gators-earn-gritty-victory-over-no-11-minnesota-to-start-big-ten-sec-challenge"
+    },
+    {
+      "date": "Sep 2",
+      "dateIso": "2026-09-02",
+      "time": "8 PM",
+      "opponent": "#5 Wisconsin",
+      "location": "Away",
+      "result": "L",
+      "score": "2-3",
+      "boxScoreUrl": "https://floridagators.com/sports/womens-volleyball/stats/2026/-5-wisconsin/boxscore/27974",
+      "recapUrl": "https://floridagators.com/news/2026/9/3/volleyball-no-17-gators-fall-in-five-set-heartbreaker-at-no-5-wisconsin"
+    },
+    {
+      "date": "Sep 5",
+      "dateIso": "2026-09-05",
+      "time": "2 PM",
+      "opponent": "#20 Baylor",
+      "location": "Away",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://floridagators.com/sports/womens-volleyball/stats/2026/-20-baylor/boxscore/28044",
+      "recapUrl": "https://floridagators.com/news/2026/9/5/volleyball-gators-dominant-in-3-0-rout-of-no-20-baylor"
+    },
+    {
+      "date": "Sep 6",
+      "dateIso": "2026-09-06",
+      "time": "2 PM",
+      "opponent": "North Texas",
+      "location": "Away",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://floridagators.com/sports/womens-volleyball/stats/2026/north-texas/boxscore/28045",
+      "recapUrl": "https://floridagators.com/news/2026/9/6/volleyball-defense-shines-as-no-17-gators-sweep-north-texas-to-conclude-texas-trip"
+    }
+  ]
+}
