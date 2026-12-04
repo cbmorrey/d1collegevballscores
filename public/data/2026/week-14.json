@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T08:52:43.609130Z",
+  "generatedAt": "2026-12-04T00:03:57.757473Z",
   "season": "2026",
   "week": "week-14",
   "isFinal": false,
@@ -786,7 +786,7 @@
         "awayScore": null,
         "winner": null,
         "boxScoreUrl": "",
-        "recapUrl": ""
+        "recapUrl": "https://thesundevils.com/news/2026/12/02/postseason-up-next-for-3-seed-volleyball"
       },
       {
         "primaryTeam": "Penn State",
@@ -957,27 +957,6 @@
         "recapUrl": "https://www.ncaa.com/news/volleyball-women/article/2026-11-28/2026-di-womens-volleyball-championship-selection-show-info-bracket-schedule"
       },
       {
-        "primaryTeam": "North Carolina",
-        "primaryRank": 20,
-        "homeTeam": "North Carolina",
-        "homeRank": 20,
-        "awayTeam": "Wright State",
-        "awayRank": null,
-        "isNeutral": true,
-        "location": "Neutral",
-        "date": "Dec 3",
-        "dateIso": "2026-12-03",
-        "time": "4:30 PM",
-        "result": "",
-        "score": "",
-        "isCompleted": false,
-        "homeScore": null,
-        "awayScore": null,
-        "winner": null,
-        "boxScoreUrl": "",
-        "recapUrl": ""
-      },
-      {
         "primaryTeam": "Texas A&M",
         "primaryRank": 22,
         "homeTeam": "Texas A&M",
@@ -996,6 +975,27 @@
         "awayScore": null,
         "winner": null,
         "boxScoreUrl": "",
+        "recapUrl": "https://12thman.com/news/2026/12/02/no-6-texas-aandm-opens-ncaa-tournament-versus-lmu"
+      },
+      {
+        "primaryTeam": "Washington",
+        "primaryRank": 23,
+        "homeTeam": "Washington",
+        "homeRank": 23,
+        "awayTeam": "Toledo",
+        "awayRank": null,
+        "isNeutral": true,
+        "location": "Neutral",
+        "date": "Dec 3",
+        "dateIso": "2026-12-03",
+        "time": "1:00 PM",
+        "result": "W",
+        "score": "3-0",
+        "isCompleted": true,
+        "homeScore": 3,
+        "awayScore": 0,
+        "winner": "home",
+        "boxScoreUrl": "https://gohuskies.com/sports/womens-volleyball/stats/2026/toledo/boxscore/25740",
         "recapUrl": ""
       },
       {
@@ -1017,7 +1017,7 @@
         "awayScore": null,
         "winner": null,
         "boxScoreUrl": "",
-        "recapUrl": ""
+        "recapUrl": "https://gostanford.com/news/2026/12/02/card-opens-ncaa-tournament-friday-wvb-2026"
       },
       {
         "primaryTeam": "UCLA",
@@ -1038,7 +1038,7 @@
         "awayScore": null,
         "winner": null,
         "boxScoreUrl": "",
-        "recapUrl": ""
+        "recapUrl": "https://uclabruins.com/news/2026/12/01/ucla-takes-on-colorado-state-in-ncaa-tournament-first-round"
       }
     ]
   }
