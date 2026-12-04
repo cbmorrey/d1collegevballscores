@@ -1,5 +1,5 @@
 {
-  "cachedAt": "2026-12-04T10:46:16.140533Z",
+  "cachedAt": "2026-12-04T18:17:19.330044Z",
   "season": "2026",
   "team": "Kentucky",
   "startDate": "2026-11-30",
@@ -9,8 +9,19 @@
     {
       "date": "Dec 3",
       "dateIso": "2026-12-03",
-      "time": "7:00 pm",
+      "time": "",
       "opponent": "Furman",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://ukathletics.com/boxscore/furman-2/",
+      "recapUrl": "https://ukathletics.com/news/2026/12/03/11-aces-propel-1-kentucky-past-furman-in-ncaa-opener/"
+    },
+    {
+      "date": "Dec 4",
+      "dateIso": "2026-12-04",
+      "time": "7:00 pm",
+      "opponent": "Washington",
       "location": "Neutral",
       "result": "",
       "score": "",
