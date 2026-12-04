@@ -1,5 +1,5 @@
 {
-  "cachedAt": "2026-12-04T00:03:41.185176Z",
+  "cachedAt": "2026-12-04T10:46:20.890658Z",
   "season": "2026",
   "team": "Arizona State",
   "startDate": "2026-11-30",
@@ -11,6 +11,17 @@
       "dateIso": "2026-12-03",
       "time": "",
       "opponent": "San Diego",
+      "location": "Home",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://thesundevils.com/boxscore/19743",
+      "recapUrl": "https://thesundevils.com/news/2026/12/03/win-over-san-diego-starts-ncaa-tournament-run-for-3-seed-volleyball"
+    },
+    {
+      "date": "Dec 4",
+      "dateIso": "2026-12-04",
+      "time": "",
+      "opponent": "#6 seed UCLA",
       "location": "Home",
       "result": "",
       "score": "",

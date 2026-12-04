@@ -1,5 +1,5 @@
 {
-  "cachedAt": "2026-12-04T00:03:57.757059Z",
+  "cachedAt": "2026-12-04T10:46:38.249175Z",
   "season": "2026",
   "team": "UCLA",
   "startDate": "2026-11-30",
@@ -12,10 +12,21 @@
       "time": "3:00 PM PST",
       "opponent": "Colorado State",
       "location": "Neutral",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://uclabruins.com/boxscore/19656",
+      "recapUrl": "https://uclabruins.com/news/2026/12/03/womens-volleyball-takes-down-colorado-state-in-ncaa-first-round-3-1"
+    },
+    {
+      "date": "Dec 4",
+      "dateIso": "2026-12-04",
+      "time": "5:00 PM PST",
+      "opponent": "Arizona State",
+      "location": "Neutral",
       "result": "",
       "score": "",
       "boxScoreUrl": "",
-      "recapUrl": "https://uclabruins.com/news/2026/12/01/ucla-takes-on-colorado-state-in-ncaa-tournament-first-round"
+      "recapUrl": ""
     }
   ]
 }

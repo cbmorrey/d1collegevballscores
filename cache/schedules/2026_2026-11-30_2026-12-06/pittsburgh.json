@@ -1,9 +1,32 @@
 {
-  "cachedAt": "2026-12-04T00:03:34.141667Z",
+  "cachedAt": "2026-12-04T10:46:15.015168Z",
   "season": "2026",
   "team": "Pittsburgh",
   "startDate": "2026-11-30",
   "endDate": "2026-12-06",
   "isFinal": false,
-  "data": []
+  "data": [
+    {
+      "date": "Dec 3",
+      "dateIso": "2026-12-03",
+      "time": "4:00 PM",
+      "opponent": "Dayton vs. Michigan State",
+      "location": "Home",
+      "result": "",
+      "score": "",
+      "boxScoreUrl": "",
+      "recapUrl": ""
+    },
+    {
+      "date": "Dec 3",
+      "dateIso": "2026-12-03",
+      "time": "7:00 pm",
+      "opponent": "Coppin State",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://pittsburghpanthers.com/sports/womens-volleyball/stats/2026/coppin-state/boxscore/15549",
+      "recapUrl": "https://pittsburghpanthers.com/news/2026/12/3/pitt-volleyball-sweep-their-way-into-sweep"
+    }
+  ]
 }

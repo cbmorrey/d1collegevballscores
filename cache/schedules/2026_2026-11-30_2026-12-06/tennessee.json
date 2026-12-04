@@ -1,9 +1,21 @@
 {
-  "cachedAt": "2026-12-04T00:03:44.317348Z",
+  "cachedAt": "2026-12-04T10:46:24.351479Z",
   "season": "2026",
   "team": "Tennessee",
   "startDate": "2026-11-30",
   "endDate": "2026-12-06",
   "isFinal": false,
-  "data": []
+  "data": [
+    {
+      "date": "Dec 3",
+      "dateIso": "2026-12-03",
+      "time": "7 p.m. ET",
+      "opponent": "Winthrop",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://utsports.com/sports/womens-volleyball/stats/2026/winthrop/boxscore/30508",
+      "recapUrl": "https://utsports.com/news/2026/12/3/volleyball-4-seed-lady-vols-sweep-winthrop-in-ncaa-tournament-opener"
+    }
+  ]
 }

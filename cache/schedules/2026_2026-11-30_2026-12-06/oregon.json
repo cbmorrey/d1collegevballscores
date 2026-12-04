@@ -1,9 +1,32 @@
 {
-  "cachedAt": "2026-12-04T00:03:45.831199Z",
+  "cachedAt": "2026-12-04T10:46:26.633848Z",
   "season": "2026",
   "team": "Oregon",
   "startDate": "2026-11-30",
   "endDate": "2026-12-06",
   "isFinal": false,
-  "data": []
+  "data": [
+    {
+      "date": "Dec 3",
+      "dateIso": "2026-12-03",
+      "time": "4:00 PM",
+      "opponent": "(6) Missouri vs. Hawai'i",
+      "location": "Home",
+      "result": "",
+      "score": "",
+      "boxScoreUrl": "",
+      "recapUrl": ""
+    },
+    {
+      "date": "Dec 3",
+      "dateIso": "2026-12-03",
+      "time": "7:00 PM",
+      "opponent": "Cal Poly",
+      "location": "Home",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://goducks.com/sports/womens-volleyball/stats/2026/cal-poly/boxscore/24838",
+      "recapUrl": "https://goducks.com/news/2026/12/3/womens-volleyball-four-set-win-advances-uo-to-face-missouri-friday"
+    }
+  ]
 }

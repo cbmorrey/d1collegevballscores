@@ -1,9 +1,21 @@
 {
-  "cachedAt": "2026-12-04T00:03:35.384037Z",
+  "cachedAt": "2026-12-04T10:46:15.847032Z",
   "season": "2026",
   "team": "Louisville",
   "startDate": "2026-11-30",
   "endDate": "2026-12-06",
   "isFinal": false,
-  "data": []
+  "data": [
+    {
+      "date": "Dec 3",
+      "dateIso": "2026-12-03",
+      "time": "7:00 pm",
+      "opponent": "Southeast Missouri State",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://gocards.com/sports/womens-volleyball/stats/2026/southeast-missouri-state/boxscore/26686",
+      "recapUrl": "https://gocards.com/news/2026/12/3/womens-volleyball-no-1-seeded-louisville-advances-with-win-against-southeast-missouri-state"
+    }
+  ]
 }

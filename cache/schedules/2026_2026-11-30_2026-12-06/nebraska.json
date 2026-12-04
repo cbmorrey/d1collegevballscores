@@ -1,5 +1,5 @@
 {
-  "cachedAt": "2026-12-04T00:03:33.506042Z",
+  "cachedAt": "2026-12-04T10:46:14.432339Z",
   "season": "2026",
   "team": "Nebraska",
   "startDate": "2026-11-30",
@@ -11,6 +11,17 @@
       "dateIso": "2026-12-03",
       "time": "",
       "opponent": "FDU",
+      "location": "Home",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://huskers.com/boxscore/25902",
+      "recapUrl": "https://huskers.com/news/2026/12/03/no-1-huskers-sweep-knights-in-ncaa-first-round"
+    },
+    {
+      "date": "Dec 4",
+      "dateIso": "2026-12-04",
+      "time": "",
+      "opponent": "Miami (Fla.)",
       "location": "Home",
       "result": "",
       "score": "",
