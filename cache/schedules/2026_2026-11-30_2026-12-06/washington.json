@@ -1,5 +1,5 @@
 {
-  "cachedAt": "2026-12-04T18:17:38.946552Z",
+  "cachedAt": "2026-12-05T02:59:45.435233Z",
   "season": "2026",
   "team": "Washington",
   "startDate": "2026-11-30",
@@ -16,6 +16,17 @@
       "score": "3-0",
       "boxScoreUrl": "https://gohuskies.com/sports/womens-volleyball/stats/2026/toledo/boxscore/25740",
       "recapUrl": "https://gohuskies.com/news/2026/12/3/volleyball-dawgs-start-ncaa-tourney-with-sweep-of-toledo"
+    },
+    {
+      "date": "Dec 4",
+      "dateIso": "2026-12-04",
+      "time": "4:00 PM",
+      "opponent": "Kentucky",
+      "location": "Away",
+      "result": "L",
+      "score": "0-3",
+      "boxScoreUrl": "https://gohuskies.com/sports/womens-volleyball/stats/2026/kentucky/boxscore/25807",
+      "recapUrl": "https://gohuskies.com/news/2026/12/4/volleyball-season-ends-for-dawgs-in-second-round-at-uk"
     }
   ]
 }

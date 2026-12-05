@@ -1,5 +1,5 @@
 {
-  "cachedAt": "2026-12-04T18:17:34.935613Z",
+  "cachedAt": "2026-12-05T02:59:41.886754Z",
   "season": "2026",
   "team": "North Carolina",
   "startDate": "2026-11-30",
@@ -16,6 +16,17 @@
       "score": "3-2",
       "boxScoreUrl": "https://goheels.com/sports/womens-volleyball/stats/2026/wright-state/boxscore/27703",
       "recapUrl": "https://goheels.com/news/2026/12/3/volleyball-wins-five-set-thriller-in-first-round-of-ncaa-tournament"
+    },
+    {
+      "date": "Dec 4",
+      "dateIso": "2026-12-04",
+      "time": "6:30 PM",
+      "opponent": "4-Seed Tennessee",
+      "location": "Neutral",
+      "result": "L",
+      "score": "1-3",
+      "boxScoreUrl": "",
+      "recapUrl": "https://goheels.com/news/2026/12/4/volleyballs-season-comes-to-a-close-in-second-round-of-ncaa-tournament"
     }
   ]
 }

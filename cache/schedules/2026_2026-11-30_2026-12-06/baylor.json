@@ -1,9 +1,21 @@
 {
-  "cachedAt": "2026-12-04T18:17:35.657501Z",
+  "cachedAt": "2026-12-05T02:59:42.815976Z",
   "season": "2026",
   "team": "Baylor",
   "startDate": "2026-11-30",
   "endDate": "2026-12-06",
   "isFinal": false,
-  "data": []
+  "data": [
+    {
+      "date": "Dec 4",
+      "dateIso": "2026-12-04",
+      "time": "3:30 p.m. CT",
+      "opponent": "Eastern Kentucky",
+      "location": "Neutral",
+      "result": "L",
+      "score": "2-3",
+      "boxScoreUrl": "https://baylorbears.com/sports/womens-volleyball/stats/2026/eastern-kentucky/boxscore/30209",
+      "recapUrl": "https://baylorbears.com/news/2026/12/4/volleyball-no-5-seed-baylor-vb-falls-to-eku-in-first-round-of-ncaa-tournament"
+    }
+  ]
 }

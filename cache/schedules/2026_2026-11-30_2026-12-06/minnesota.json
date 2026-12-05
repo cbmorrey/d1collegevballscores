@@ -1,9 +1,21 @@
 {
-  "cachedAt": "2026-12-04T18:17:33.036237Z",
+  "cachedAt": "2026-12-05T02:59:40.070569Z",
   "season": "2026",
   "team": "Minnesota",
   "startDate": "2026-11-30",
   "endDate": "2026-12-06",
   "isFinal": false,
-  "data": []
+  "data": [
+    {
+      "date": "Dec 4",
+      "dateIso": "2026-12-04",
+      "time": "4:00 PM",
+      "opponent": "Georgia",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://gophersports.com/sports/womens-volleyball/stats/2026/georgia/boxscore/22950",
+      "recapUrl": "https://gophersports.com/news/2026/12/4/volleyball-minnesota-defeats-georgia-to-advance-to-second-round"
+    }
+  ]
 }
