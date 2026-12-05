@@ -1,5 +1,5 @@
 {
-  "cachedAt": "2026-12-05T02:59:33.738097Z",
+  "cachedAt": "2026-12-05T14:37:57.211675Z",
   "season": "2026",
   "team": "BYU",
   "startDate": "2026-11-30",
@@ -23,9 +23,9 @@
       "time": "7:00 PM MST",
       "opponent": "6-seed Texas A&M",
       "location": "Home",
-      "result": "",
-      "score": "",
-      "boxScoreUrl": "",
+      "result": "W",
+      "score": "3-2",
+      "boxScoreUrl": "https://byucougars.com/boxscore/25860",
       "recapUrl": "https://byucougars.com/news/2026/12/01/no-3-seed-byu-opens-2026-ncaa-tournament-with-utah-tech"
     }
   ]

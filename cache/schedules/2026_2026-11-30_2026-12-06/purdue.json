@@ -1,5 +1,5 @@
 {
-  "cachedAt": "2026-12-05T02:59:35.995964Z",
+  "cachedAt": "2026-12-05T14:37:58.503616Z",
   "season": "2026",
   "team": "Purdue",
   "startDate": "2026-11-30",
@@ -14,14 +14,14 @@
       "location": "Home",
       "result": "W",
       "score": "3-1",
-      "boxScoreUrl": "",
+      "boxScoreUrl": "https://purduesports.com/boxscore/17360",
       "recapUrl": "https://www.ncaa.com/news/volleyball-women/article/2026-11-28/2026-di-womens-volleyball-championship-selection-show-info-bracket-schedule"
     },
     {
       "date": "Dec 5",
       "dateIso": "2026-12-05",
       "time": "",
-      "opponent": "#4 Purdue or American",
+      "opponent": "Eastern Kentucky",
       "location": "Home",
       "result": "",
       "score": "",

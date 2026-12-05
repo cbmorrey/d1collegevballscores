@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T02:59:48.029989Z",
+  "generatedAt": "2026-12-05T14:38:09.574400Z",
   "season": "2026",
   "week": "week-14",
   "isFinal": false,
@@ -758,14 +758,14 @@
         "date": "Dec 4",
         "dateIso": "2026-12-04",
         "time": "",
-        "result": "",
-        "score": "",
-        "isCompleted": false,
-        "homeScore": null,
-        "awayScore": null,
-        "winner": null,
-        "boxScoreUrl": "",
-        "recapUrl": ""
+        "result": "W",
+        "score": "3-0",
+        "isCompleted": true,
+        "homeScore": 3,
+        "awayScore": 0,
+        "winner": "home",
+        "boxScoreUrl": "https://huskers.com/boxscore/25906",
+        "recapUrl": "https://huskers.com/news/2026/12/04/no-1-huskers-sweep-miami-to-advance-to-ncaa-regional"
       },
       {
         "primaryTeam": "Pittsburgh",
@@ -827,8 +827,8 @@
         "homeScore": 3,
         "awayScore": 0,
         "winner": "home",
-        "boxScoreUrl": "",
-        "recapUrl": ""
+        "boxScoreUrl": "https://pittsburghpanthers.com/sports/womens-volleyball/stats/2026/michigan-state/boxscore/15550",
+        "recapUrl": "https://pittsburghpanthers.com/news/2026/12/4/volleyball-panthers-punch-their-ticket-to-the-sweet-16"
       },
       {
         "primaryTeam": "Louisville",
@@ -870,7 +870,7 @@
         "awayScore": 0,
         "winner": "home",
         "boxScoreUrl": "https://gocards.com/sports/womens-volleyball/stats/2026/-8-marquette/boxscore/26798",
-        "recapUrl": ""
+        "recapUrl": "https://gocards.com/news/2026/12/4/womens-volleyball-cards-advance-to-regional-semifinals-for-eighth-straight-season-with-sweep-over-marquette"
       },
       {
         "primaryTeam": "Kentucky",
@@ -932,8 +932,8 @@
         "homeScore": 3,
         "awayScore": 0,
         "winner": "home",
-        "boxScoreUrl": "",
-        "recapUrl": ""
+        "boxScoreUrl": "https://smumustangs.com/sports/womens-volleyball/stats/2026/incarnate-word/boxscore/14836",
+        "recapUrl": "https://smumustangs.com/news/2026/12/4/no-2-seed-volleyball-sweeps-incarnate-word-advances-to-ncaa-second-round"
       },
       {
         "primaryTeam": "Florida",
@@ -954,7 +954,7 @@
         "awayScore": 0,
         "winner": "home",
         "boxScoreUrl": "https://floridagators.com/sports/womens-volleyball/stats/2026/florida-am/boxscore/28492",
-        "recapUrl": ""
+        "recapUrl": "https://floridagators.com/news/2026/12/4/volleyball-gators-control-rattlers-in-opening-round-of-ncaa-tournament-7-stanford-awaits-in-second-round"
       },
       {
         "primaryTeam": "Wisconsin",
@@ -976,6 +976,27 @@
         "winner": "home",
         "boxScoreUrl": "https://uwbadgers.com/sports/womens-volleyball/stats/2026/university-of-new-hampshire/boxscore/17291",
         "recapUrl": "https://uwbadgers.com/news/2026/12/3/volleyball-no-7-badgers-down-new-hampshire-in-first-round-of-ncaa-tournament"
+      },
+      {
+        "primaryTeam": "Wisconsin",
+        "primaryRank": 7,
+        "homeTeam": "Wisconsin",
+        "homeRank": 7,
+        "awayTeam": "Creighton",
+        "awayRank": 7,
+        "isNeutral": true,
+        "location": "Neutral",
+        "date": "Dec 4",
+        "dateIso": "2026-12-04",
+        "time": "7 PM",
+        "result": "W",
+        "score": "3-2",
+        "isCompleted": true,
+        "homeScore": 3,
+        "awayScore": 2,
+        "winner": "home",
+        "boxScoreUrl": "https://uwbadgers.com/sports/womens-volleyball/stats/2026/no-7-creighton/boxscore/17817",
+        "recapUrl": "https://uwbadgers.com/news/2026/12/4/volleyball-no-7-badgers-fight-past-creighton-in-second-round-of-ncaa-tournament"
       },
       {
         "primaryTeam": "Arizona State",
@@ -1016,29 +1037,8 @@
         "homeScore": 3,
         "awayScore": 0,
         "winner": "home",
-        "boxScoreUrl": "",
-        "recapUrl": ""
-      },
-      {
-        "primaryTeam": "Penn State",
-        "primaryRank": 9,
-        "homeTeam": "Penn State",
-        "homeRank": 9,
-        "awayTeam": "Western Kentucky vs. Yale",
-        "awayRank": null,
-        "isNeutral": false,
-        "location": "Home",
-        "date": "Dec 4",
-        "dateIso": "2026-12-04",
-        "time": "",
-        "result": "",
-        "score": "",
-        "isCompleted": false,
-        "homeScore": null,
-        "awayScore": null,
-        "winner": null,
-        "boxScoreUrl": "",
-        "recapUrl": ""
+        "boxScoreUrl": "https://thesundevils.com/boxscore/19763",
+        "recapUrl": "https://thesundevils.com/news/2026/12/04/3-seed-volleyball-advances-to-ncaa-regional-finals"
       },
       {
         "primaryTeam": "Penn State",
@@ -1052,13 +1052,13 @@
         "date": "Dec 4",
         "dateIso": "2026-12-04",
         "time": "",
-        "result": "",
-        "score": "",
-        "isCompleted": false,
-        "homeScore": null,
-        "awayScore": null,
-        "winner": null,
-        "boxScoreUrl": "",
+        "result": "W",
+        "score": "3-1",
+        "isCompleted": true,
+        "homeScore": 3,
+        "awayScore": 1,
+        "winner": "home",
+        "boxScoreUrl": "https://gopsusports.com/boxscore/20594",
         "recapUrl": ""
       },
       {
@@ -1066,7 +1066,7 @@
         "primaryRank": 9,
         "homeTeam": "Penn State",
         "homeRank": 9,
-        "awayTeam": "Western Kentucky/Yale",
+        "awayTeam": "Yale",
         "awayRank": null,
         "isNeutral": false,
         "location": "Home",
@@ -1115,13 +1115,13 @@
         "date": "Dec. 4",
         "dateIso": "2026-12-04",
         "time": "7:00 PM MST",
-        "result": "",
-        "score": "",
-        "isCompleted": false,
-        "homeScore": null,
-        "awayScore": null,
-        "winner": null,
-        "boxScoreUrl": "",
+        "result": "W",
+        "score": "3-2",
+        "isCompleted": true,
+        "homeScore": 3,
+        "awayScore": 2,
+        "winner": "home",
+        "boxScoreUrl": "https://byucougars.com/boxscore/25860",
         "recapUrl": "https://byucougars.com/news/2026/12/01/no-3-seed-byu-opens-2026-ncaa-tournament-with-utah-tech"
       },
       {
@@ -1163,8 +1163,8 @@
         "homeScore": 3,
         "awayScore": 1,
         "winner": "home",
-        "boxScoreUrl": "",
-        "recapUrl": ""
+        "boxScoreUrl": "https://utsports.com/sports/womens-volleyball/stats/2026/north-carolina/boxscore/30510",
+        "recapUrl": "https://utsports.com/news/2026/12/4/volleyball-4-seed-lady-vols-punch-ticket-to-regional-semifinals-with-four-set-win-over-north-carolina"
       },
       {
         "primaryTeam": "Purdue",
@@ -1184,7 +1184,7 @@
         "homeScore": 3,
         "awayScore": 1,
         "winner": "home",
-        "boxScoreUrl": "",
+        "boxScoreUrl": "https://purduesports.com/boxscore/17360",
         "recapUrl": "https://www.ncaa.com/news/volleyball-women/article/2026-11-28/2026-di-womens-volleyball-championship-selection-show-info-bracket-schedule"
       },
       {
@@ -1192,8 +1192,8 @@
         "primaryRank": 12,
         "homeTeam": "Purdue",
         "homeRank": 12,
-        "awayTeam": "Purdue or American",
-        "awayRank": 4,
+        "awayTeam": "Eastern Kentucky",
+        "awayRank": null,
         "isNeutral": false,
         "location": "Home",
         "date": "Dec 5",
@@ -1251,6 +1251,27 @@
         "recapUrl": "https://goducks.com/news/2026/12/3/womens-volleyball-four-set-win-advances-uo-to-face-missouri-friday"
       },
       {
+        "primaryTeam": "Oregon",
+        "primaryRank": 13,
+        "homeTeam": "Oregon",
+        "homeRank": 13,
+        "awayTeam": "Missouri",
+        "awayRank": null,
+        "isNeutral": false,
+        "location": "Home",
+        "date": "Dec 4",
+        "dateIso": "2026-12-04",
+        "time": "6:00 PM",
+        "result": "W",
+        "score": "3-0",
+        "isCompleted": true,
+        "homeScore": 3,
+        "awayScore": 0,
+        "winner": "home",
+        "boxScoreUrl": "https://goducks.com/sports/womens-volleyball/stats/2026/missouri/boxscore/24840",
+        "recapUrl": "https://goducks.com/news/2026/12/4/womens-volleyball-sweet-sixteen-awaits-ducks-after-home-sweep"
+      },
+      {
         "primaryTeam": "Texas",
         "primaryRank": 15,
         "homeTeam": "Texas",
@@ -1270,6 +1291,48 @@
         "winner": "home",
         "boxScoreUrl": "https://texassports.com/sports/womens-volleyball/stats/2026/pepperdine/boxscore/24007",
         "recapUrl": "https://texassports.com/news/2026/12/4/no-15-volleyball-sweeps-pepperdine-in-ncaa-tournament-opener"
+      },
+      {
+        "primaryTeam": "Kansas",
+        "primaryRank": 16,
+        "homeTeam": "Kansas",
+        "homeRank": 16,
+        "awayTeam": "Tulsa",
+        "awayRank": null,
+        "isNeutral": true,
+        "location": "Neutral",
+        "date": "Dec 4",
+        "dateIso": "2026-12-04",
+        "time": "6:30 p.m.",
+        "result": "W",
+        "score": "3-1",
+        "isCompleted": true,
+        "homeScore": 3,
+        "awayScore": 1,
+        "winner": "home",
+        "boxScoreUrl": "https://kuathletics.com/sports/womens-volleyball/stats/2026/tulsa/boxscore/20947",
+        "recapUrl": "https://kuathletics.com/news/2026/12/4/womens-volleyball-jayhawks-advance-with-four-set-win-over-tulsa"
+      },
+      {
+        "primaryTeam": "TCU",
+        "primaryRank": 17,
+        "homeTeam": "TCU",
+        "homeRank": 17,
+        "awayTeam": "Towson",
+        "awayRank": null,
+        "isNeutral": true,
+        "location": "Neutral",
+        "date": "Dec 4",
+        "dateIso": "2026-12-04",
+        "time": "7 PM",
+        "result": "W",
+        "score": "3-0",
+        "isCompleted": true,
+        "homeScore": 3,
+        "awayScore": 0,
+        "winner": "home",
+        "boxScoreUrl": "https://gofrogs.com/sports/womens-volleyball/stats/2026/towson/boxscore/20557",
+        "recapUrl": "https://gofrogs.com/news/2026/12/5/womens-volleyball-no-16-volleyball-sweeps-towson-to-advance-to-ncaa-second-round"
       },
       {
         "primaryTeam": "Minnesota",
@@ -1352,7 +1415,7 @@
         "homeScore": 1,
         "awayScore": 3,
         "winner": "away",
-        "boxScoreUrl": "",
+        "boxScoreUrl": "https://goheels.com/sports/womens-volleyball/stats/2026/4-seed-tennessee/boxscore/27704",
         "recapUrl": "https://goheels.com/news/2026/12/4/volleyballs-season-comes-to-a-close-in-second-round-of-ncaa-tournament"
       },
       {
@@ -1409,14 +1472,14 @@
         "date": "Dec 4",
         "dateIso": "2026-12-04",
         "time": "8:00 PM",
-        "result": "",
-        "score": "",
-        "isCompleted": false,
-        "homeScore": null,
-        "awayScore": null,
-        "winner": null,
-        "boxScoreUrl": "",
-        "recapUrl": ""
+        "result": "L",
+        "score": "2-3",
+        "isCompleted": true,
+        "homeScore": 3,
+        "awayScore": 2,
+        "winner": "home",
+        "boxScoreUrl": "https://12thman.com/boxscore/17354",
+        "recapUrl": "https://12thman.com/news/2026/12/04/volleyball-drops-five-set-thriller-at-no-3-seed-byu-to-conclude-season#highlights"
       },
       {
         "primaryTeam": "Washington",
@@ -1520,7 +1583,7 @@
         "homeScore": 0,
         "awayScore": 3,
         "winner": "away",
-        "boxScoreUrl": "",
+        "boxScoreUrl": "https://uclabruins.com/boxscore/19657",
         "recapUrl": ""
       }
     ]

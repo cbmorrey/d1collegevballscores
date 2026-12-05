@@ -1,9 +1,21 @@
 {
-  "cachedAt": "2026-12-05T02:59:38.274582Z",
+  "cachedAt": "2026-12-05T14:38:00.660306Z",
   "season": "2026",
   "team": "Kansas",
   "startDate": "2026-11-30",
   "endDate": "2026-12-06",
   "isFinal": false,
-  "data": []
+  "data": [
+    {
+      "date": "Dec 4",
+      "dateIso": "2026-12-04",
+      "time": "6:30 p.m.",
+      "opponent": "Tulsa",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-1",
+      "boxScoreUrl": "https://kuathletics.com/sports/womens-volleyball/stats/2026/tulsa/boxscore/20947",
+      "recapUrl": "https://kuathletics.com/news/2026/12/4/womens-volleyball-jayhawks-advance-with-four-set-win-over-tulsa"
+    }
+  ]
 }

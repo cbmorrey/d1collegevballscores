@@ -1,5 +1,5 @@
 {
-  "cachedAt": "2026-12-05T02:59:44.321776Z",
+  "cachedAt": "2026-12-05T14:38:06.631593Z",
   "season": "2026",
   "team": "Texas A&M",
   "startDate": "2026-11-30",
@@ -23,10 +23,10 @@
       "time": "8:00 PM",
       "opponent": "#10 BYU",
       "location": "Away",
-      "result": "",
-      "score": "",
-      "boxScoreUrl": "",
-      "recapUrl": ""
+      "result": "L",
+      "score": "2-3",
+      "boxScoreUrl": "https://12thman.com/boxscore/17354",
+      "recapUrl": "https://12thman.com/news/2026/12/04/volleyball-drops-five-set-thriller-at-no-3-seed-byu-to-conclude-season#highlights"
     }
   ]
 }

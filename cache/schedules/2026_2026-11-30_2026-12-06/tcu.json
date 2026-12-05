@@ -1,9 +1,21 @@
 {
-  "cachedAt": "2026-12-05T02:59:39.028954Z",
+  "cachedAt": "2026-12-05T14:38:01.395686Z",
   "season": "2026",
   "team": "TCU",
   "startDate": "2026-11-30",
   "endDate": "2026-12-06",
   "isFinal": false,
-  "data": []
+  "data": [
+    {
+      "date": "Dec 4",
+      "dateIso": "2026-12-04",
+      "time": "7 PM",
+      "opponent": "Towson",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://gofrogs.com/sports/womens-volleyball/stats/2026/towson/boxscore/20557",
+      "recapUrl": "https://gofrogs.com/news/2026/12/5/womens-volleyball-no-16-volleyball-sweeps-towson-to-advance-to-ncaa-second-round"
+    }
+  ]
 }

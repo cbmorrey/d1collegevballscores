@@ -1,5 +1,5 @@
 {
-  "cachedAt": "2026-12-05T02:59:31.002271Z",
+  "cachedAt": "2026-12-05T14:37:52.639015Z",
   "season": "2026",
   "team": "Wisconsin",
   "startDate": "2026-11-30",
@@ -16,6 +16,17 @@
       "score": "3-0",
       "boxScoreUrl": "https://uwbadgers.com/sports/womens-volleyball/stats/2026/university-of-new-hampshire/boxscore/17291",
       "recapUrl": "https://uwbadgers.com/news/2026/12/3/volleyball-no-7-badgers-down-new-hampshire-in-first-round-of-ncaa-tournament"
+    },
+    {
+      "date": "Dec 4",
+      "dateIso": "2026-12-04",
+      "time": "7 PM",
+      "opponent": "No. 7 Creighton",
+      "location": "Neutral",
+      "result": "W",
+      "score": "3-2",
+      "boxScoreUrl": "https://uwbadgers.com/sports/womens-volleyball/stats/2026/no-7-creighton/boxscore/17817",
+      "recapUrl": "https://uwbadgers.com/news/2026/12/4/volleyball-no-7-badgers-fight-past-creighton-in-second-round-of-ncaa-tournament"
     }
   ]
 }
