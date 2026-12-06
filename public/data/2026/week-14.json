@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T02:33:58.151455Z",
+  "generatedAt": "2026-12-06T14:37:31.427704Z",
   "season": "2026",
   "week": "week-14",
   "isFinal": false,
@@ -1535,14 +1535,14 @@
         "date": "Dec 5",
         "dateIso": "2026-12-05",
         "time": "4:00 PM",
-        "result": "",
-        "score": "",
-        "isCompleted": false,
-        "homeScore": null,
-        "awayScore": null,
-        "winner": null,
-        "boxScoreUrl": "",
-        "recapUrl": ""
+        "result": "L",
+        "score": "2-3",
+        "isCompleted": true,
+        "homeScore": 3,
+        "awayScore": 2,
+        "winner": "home",
+        "boxScoreUrl": "https://gostanford.com/boxscore/28631",
+        "recapUrl": "https://gostanford.com/news/2026/12/05/season-ends-in-gainesville"
       },
       {
         "primaryTeam": "UCLA",
