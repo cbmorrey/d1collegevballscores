@@ -1,10 +1,10 @@
 {
-  "cachedAt": "2026-12-05T14:37:50.512340Z",
+  "cachedAt": "2026-12-06T02:33:52.822945Z",
   "season": "2026",
   "team": "Kentucky",
   "startDate": "2026-11-30",
   "endDate": "2026-12-06",
-  "isFinal": false,
+  "isFinal": true,
   "data": [
     {
       "date": "Dec 3",
@@ -20,13 +20,13 @@
     {
       "date": "Dec 4",
       "dateIso": "2026-12-04",
-      "time": "7:00 pm",
+      "time": "",
       "opponent": "Washington",
       "location": "Neutral",
-      "result": "",
-      "score": "",
-      "boxScoreUrl": "",
-      "recapUrl": ""
+      "result": "W",
+      "score": "3-0",
+      "boxScoreUrl": "https://ukathletics.com/boxscore/washington-4/",
+      "recapUrl": "https://ukathletics.com/news/2026/12/04/top-seeded-kentucky-sweeps-washington-to-book-sweet-16-ticket/"
     }
   ]
 }

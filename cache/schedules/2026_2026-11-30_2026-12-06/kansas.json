@@ -4,7 +4,7 @@
   "team": "Kansas",
   "startDate": "2026-11-30",
   "endDate": "2026-12-06",
-  "isFinal": false,
+  "isFinal": true,
   "data": [
     {
       "date": "Dec 4",
