@@ -17,7 +17,11 @@ const VALID_WEEKS = new Set([
   'week-1', 'week-2', 'week-3', 'week-4', 'week-5',
   'week-6', 'week-7', 'week-8', 'week-9', 'week-10',
   'week-11', 'week-12', 'week-13', 'week-14', 'week-15',
-  'final'
+  'final',
+  'tourn:ncaa', 'tourn:all',
+  'tourn:big-ten', 'tourn:sec', 'tourn:big-east', 'tourn:big-west',
+  'tourn:american', 'tourn:sun-belt', 'tourn:mountain-west', 'tourn:mvc', 'tourn:cusa',
+  'tourn:acc', 'tourn:big-12', 'tourn:wcc'
 ]);
 
 function jsonResponse(body, status = 200) {

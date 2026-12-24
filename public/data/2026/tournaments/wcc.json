@@ -1,0 +1,19 @@
+{
+  "season": "2026",
+  "slug": "wcc",
+  "type": "conference",
+  "category": "Multi-Bid",
+  "name": "WCC",
+  "title": "2026 WCC Women's Volleyball",
+  "subtitle": "Automatic Qualifier Determined by Regular-Season Standings",
+  "dateRange": "Regular Season",
+  "shortDateRange": "Reg. Season AQ",
+  "isFinal": true,
+  "noTournament": true,
+  "noTournamentNote": "The West Coast Conference does not hold a postseason women's volleyball tournament; its NCAA automatic qualifier is determined by regular-season conference standings.",
+  "champion": null,
+  "defaultRegionId": "main",
+  "regions": [],
+  "matches": [],
+  "generatedAt": "2026-12-24T19:02:48.918069Z"
+}

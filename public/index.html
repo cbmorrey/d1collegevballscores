@@ -46,6 +46,21 @@
       </div>
 
       <div class="control-group">
+        <label>Season Phase</label>
+        <div class="phase-toggle" id="phase-toggle" role="tablist" aria-label="Select season phase">
+          <button type="button" class="phase-btn active" id="phase-btn-regular" data-phase="regular" role="tab" aria-selected="true">
+            Regular Season
+          </button>
+          <button type="button" class="phase-btn" id="phase-btn-conference" data-phase="conference" role="tab" aria-selected="false">
+            Conf. Tournaments
+          </button>
+          <button type="button" class="phase-btn" id="phase-btn-ncaa" data-phase="ncaa" role="tab" aria-selected="false">
+            NCAA Bracket
+          </button>
+        </div>
+      </div>
+
+      <div class="control-group" id="week-control-group">
         <label for="week-select">Poll Week</label>
         <select id="week-select" class="control-select" aria-label="Select poll week">
           <option value="preseason" selected>Preseason</option>
@@ -68,9 +83,18 @@
         </select>
       </div>
 
+      <div class="control-group" id="conf-control-group" style="display:none;">
+        <label for="conf-select">Conference</label>
+        <select id="conf-select" class="control-select" aria-label="Select conference tournament">
+          <option value="big-ten">Big Ten</option>
+          <option value="sec">SEC</option>
+          <option value="big-east">BIG EAST</option>
+        </select>
+      </div>
+
       <button id="load-btn" class="btn-load" aria-label="Load rankings and scores">
         <div class="spinner" aria-hidden="true"></div>
-        <span class="btn-label">Load Rankings</span>
+        <span class="btn-label" id="load-btn-label">Load Rankings</span>
       </button>
 
       <div id="poll-info-bar" class="poll-info-bar" style="display:none;" role="status" aria-live="polite">
@@ -92,8 +116,8 @@
       <span id="scrape-progress-elapsed" class="scrape-progress-elapsed">0:00</span>
     </div>
 
-    <!-- Content Grid -->
-    <div class="content-grid">
+    <!-- Regular Season Content Grid -->
+    <div class="content-grid" id="regular-season-grid">
 
       <!-- Left: Rankings List -->
       <aside aria-label="AVCA Top 25 Rankings">
@@ -181,6 +205,66 @@
       </section>
 
     </div><!-- .content-grid -->
+
+    <!-- Postseason Tournament Workspace (Conference & NCAA Brackets) -->
+    <section class="tournament-workspace" id="tournament-workspace" style="display:none;" aria-label="Postseason Tournament Bracket and Slate">
+
+      <div class="tournament-hero" id="tournament-hero" style="display:none;">
+        <div class="tournament-hero-left">
+          <div class="tournament-meta-row">
+            <span class="tournament-cat-pill" id="tournament-cat-pill">Postseason</span>
+            <span class="tournament-dates-pill" id="tournament-dates-pill" style="display:none;"></span>
+          </div>
+          <h1 class="tournament-title" id="tournament-title">Tournament Bracket</h1>
+          <p class="tournament-subtitle" id="tournament-subtitle"></p>
+        </div>
+        <div class="tournament-hero-right">
+          <div class="tournament-champ-card" id="tournament-champ-card" style="display:none;">
+            <span class="champ-trophy" aria-hidden="true">🏆</span>
+            <div class="champ-text">
+              <span class="champ-label" id="tournament-champ-label">Tournament Champion</span>
+              <span class="champ-team" id="tournament-champ-team">—</span>
+            </div>
+          </div>
+          <button id="tournament-refresh-btn" class="btn-refresh-scrape" type="button" style="display:none;" title="Re-scrape live tournament bracket via GitHub Actions">
+            ↻ Refresh Bracket
+          </button>
+        </div>
+      </div>
+
+      <div class="tournament-subbar" id="tournament-subbar" style="display:none;">
+        <div class="tournament-region-tabs" id="tournament-region-tabs" role="tablist" aria-label="Bracket regions"></div>
+        <div class="tournament-view-switcher" role="tablist" aria-label="Tournament display mode">
+          <button type="button" class="view-tab active" id="tourn-tab-bracket" role="tab" aria-selected="true">
+            <span class="tab-icon" aria-hidden="true">🌿</span>
+            <span class="tab-label">Bracket View</span>
+          </button>
+          <button type="button" class="view-tab" id="tourn-tab-slate" role="tab" aria-selected="false">
+            <span class="tab-icon" aria-hidden="true">📋</span>
+            <span class="tab-label">Match Slate</span>
+            <span class="tab-badge" id="tourn-slate-badge" style="display:none;">0</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Bracket Tree / Empty / Info View -->
+      <div id="tournament-bracket-section">
+        <div id="tournament-bracket-panel" class="tournament-bracket-panel">
+          <div class="empty-state">
+            <div class="empty-icon">🏆</div>
+            <div class="empty-title">Select a Tournament Bracket</div>
+            <p class="empty-desc">Choose a conference or the NCAA Championship above to view the single-elimination bracket.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Chronological Tournament Match Slate View -->
+      <div id="tournament-slate-section" style="display:none;">
+        <div class="tournament-round-filters" id="tournament-round-filters" role="group" aria-label="Filter matches by round"></div>
+        <div id="tournament-slate-list" class="slate-matches-list"></div>
+      </div>
+
+    </section>
 
   </main>
 

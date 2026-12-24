@@ -1,0 +1,19 @@
+{
+  "season": "2023",
+  "slug": "american",
+  "type": "conference",
+  "category": "Multi-Bid",
+  "name": "American",
+  "title": "2023 American Women's Volleyball",
+  "subtitle": "Automatic Qualifier Determined by Regular-Season Standings",
+  "dateRange": "Regular Season",
+  "shortDateRange": "Reg. Season AQ",
+  "isFinal": true,
+  "noTournament": true,
+  "noTournamentNote": "From 2021–2023, the American Athletic Conference did not hold a postseason volleyball tournament; the tournament returned in 2024.",
+  "champion": null,
+  "defaultRegionId": "main",
+  "regions": [],
+  "matches": [],
+  "generatedAt": "2026-12-24T19:04:40.419986Z"
+}

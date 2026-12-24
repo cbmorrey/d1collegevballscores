@@ -1,0 +1,24 @@
+{
+  "cachedAt": "2026-12-24T19:05:15.383662Z",
+  "season": "2022",
+  "slug": "american",
+  "isFinal": true,
+  "data": {
+    "season": "2022",
+    "slug": "american",
+    "type": "conference",
+    "category": "Multi-Bid",
+    "name": "American",
+    "title": "2022 American Women's Volleyball",
+    "subtitle": "Automatic Qualifier Determined by Regular-Season Standings",
+    "dateRange": "Regular Season",
+    "shortDateRange": "Reg. Season AQ",
+    "isFinal": true,
+    "noTournament": true,
+    "noTournamentNote": "From 2021–2023, the American Athletic Conference did not hold a postseason volleyball tournament; the tournament returned in 2024.",
+    "champion": null,
+    "defaultRegionId": "main",
+    "regions": [],
+    "matches": []
+  }
+}

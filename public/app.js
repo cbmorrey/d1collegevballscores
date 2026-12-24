@@ -15,6 +15,13 @@ const state = {
   scrapeElapsedTimer: null,
   pendingScrapeTarget: null,
   season: '2026',
+  phase: 'regular',         // 'regular' | 'conference' | 'ncaa'
+  conferenceSlug: 'big-ten',
+  tournamentsList: [],
+  currentTournament: null,
+  activeRegionId: null,
+  tournamentView: 'bracket', // 'bracket' | 'slate'
+  tournamentRoundFilter: 'all',
   week: 'preseason',
   rankings: [],
   activeTeam: null,
@@ -36,7 +43,37 @@ const PASSCODE_STORAGE_KEY = 'vb_scrape_passcode';
 // ── DOM References ──────────────────────────────────────────
 const seasonSelect        = document.getElementById('season-select');
 const weekSelect          = document.getElementById('week-select');
+const confSelect          = document.getElementById('conf-select');
+const weekControlGroup    = document.getElementById('week-control-group');
+const confControlGroup    = document.getElementById('conf-control-group');
+const phaseBtnRegular     = document.getElementById('phase-btn-regular');
+const phaseBtnConference  = document.getElementById('phase-btn-conference');
+const phaseBtnNcaa        = document.getElementById('phase-btn-ncaa');
 const loadBtn             = document.getElementById('load-btn');
+const loadBtnLabel        = document.getElementById('load-btn-label');
+const regularSeasonGrid   = document.getElementById('regular-season-grid');
+
+// Postseason Tournament DOM References
+const tournamentWorkspace     = document.getElementById('tournament-workspace');
+const tournamentHero          = document.getElementById('tournament-hero');
+const tournamentCatPill       = document.getElementById('tournament-cat-pill');
+const tournamentDatesPill     = document.getElementById('tournament-dates-pill');
+const tournamentTitleEl       = document.getElementById('tournament-title');
+const tournamentSubtitleEl    = document.getElementById('tournament-subtitle');
+const tournamentChampCard     = document.getElementById('tournament-champ-card');
+const tournamentChampLabel    = document.getElementById('tournament-champ-label');
+const tournamentChampTeam     = document.getElementById('tournament-champ-team');
+const tournamentRefreshBtn    = document.getElementById('tournament-refresh-btn');
+const tournamentSubbar        = document.getElementById('tournament-subbar');
+const tournamentRegionTabs    = document.getElementById('tournament-region-tabs');
+const tournTabBracket         = document.getElementById('tourn-tab-bracket');
+const tournTabSlate           = document.getElementById('tourn-tab-slate');
+const tournSlateBadge         = document.getElementById('tourn-slate-badge');
+const tournamentBracketSection = document.getElementById('tournament-bracket-section');
+const tournamentBracketPanel  = document.getElementById('tournament-bracket-panel');
+const tournamentSlateSection  = document.getElementById('tournament-slate-section');
+const tournamentRoundFilters  = document.getElementById('tournament-round-filters');
+const tournamentSlateList     = document.getElementById('tournament-slate-list');
 const rankingsList        = document.getElementById('rankings-list');
 const rankingsCount       = document.getElementById('rankings-count');
 const rankingsPanelSub    = document.getElementById('rankings-panel-subtitle');
@@ -80,11 +117,41 @@ const slateMatchesList    = document.getElementById('slate-matches-list');
 
 // ── Event Listeners ─────────────────────────────────────────
 loadBtn.addEventListener('click', handleLoadClick);
-seasonSelect.addEventListener('change', () => {
+seasonSelect.addEventListener('change', async () => {
   state.season = seasonSelect.value;
-  refreshWeekOptions(state.season);
+  await Promise.all([
+    refreshWeekOptions(state.season),
+    refreshTournamentOptions(state.season)
+  ]);
+  if (state.phase !== 'regular') {
+    handleLoadClick();
+  }
 });
 weekSelect.addEventListener('change', () => { state.week = weekSelect.value; });
+if (confSelect) {
+  confSelect.addEventListener('change', () => {
+    state.conferenceSlug = confSelect.value;
+    if (state.phase === 'conference') {
+      handleLoadClick();
+    }
+  });
+}
+if (phaseBtnRegular)    phaseBtnRegular.addEventListener('click', () => switchPhase('regular'));
+if (phaseBtnConference) phaseBtnConference.addEventListener('click', () => switchPhase('conference'));
+if (phaseBtnNcaa)       phaseBtnNcaa.addEventListener('click', () => switchPhase('ncaa'));
+if (tournTabBracket)    tournTabBracket.addEventListener('click', () => switchTournamentView('bracket'));
+if (tournTabSlate)      tournTabSlate.addEventListener('click', () => switchTournamentView('slate'));
+if (tournamentRefreshBtn) {
+  tournamentRefreshBtn.addEventListener('click', () => {
+    const slug = state.phase === 'ncaa' ? 'ncaa' : state.conferenceSlug;
+    openScrapeModal({
+      season: state.season,
+      week: `tourn:${slug}`,
+      force: true,
+      isMissing: false
+    });
+  });
+}
 if (toggleAllBtn) {
   toggleAllBtn.addEventListener('click', handleToggleAllClick);
 }
@@ -119,7 +186,23 @@ if (scrapeModalForm) {
 // ── Main Load Handler ────────────────────────────────────────
 async function handleLoadClick() {
   state.season = seasonSelect.value;
-  state.week   = weekSelect.value;
+
+  if (state.phase !== 'regular') {
+    const slug = state.phase === 'ncaa' ? 'ncaa' : (confSelect?.value || state.conferenceSlug || 'big-ten');
+    state.conferenceSlug = state.phase === 'conference' ? slug : state.conferenceSlug;
+    setLoadingState(true);
+    try {
+      await loadTournamentData(state.season, slug);
+    } catch (err) {
+      console.error('Tournament load error:', err);
+      showToast('Failed to load tournament bracket.', 'error');
+    } finally {
+      setLoadingState(false);
+    }
+    return;
+  }
+
+  state.week = weekSelect.value;
 
   setLoadingState(true);
   clearScoresPanel();
@@ -736,6 +819,8 @@ function renderSlateCard(m, idx) {
     statusChip = `<span class="slate-time-chip">⏰ ${escHtml(timeText)}</span>`;
   }
 
+  const awaySeedBadge = (m.awaySeed !== null && m.awaySeed !== undefined) ? `<span class="slate-seed-badge">(${m.awaySeed})</span>` : '';
+  const homeSeedBadge = (m.homeSeed !== null && m.homeSeed !== undefined) ? `<span class="slate-seed-badge">(${m.homeSeed})</span>` : '';
   const awayRankBadge = m.awayRank ? `<span class="slate-rank-badge">#${m.awayRank}</span>` : '';
   const homeRankBadge = m.homeRank ? `<span class="slate-rank-badge">#${m.homeRank}</span>` : '';
 
@@ -782,6 +867,7 @@ function renderSlateCard(m, idx) {
         <div class="slate-team-row ${m.isNeutral ? '' : 'is-away'} ${awayIsWinner ? 'is-winner' : (m.isCompleted ? 'is-loser' : '')}">
           <div class="slate-team-info">
             <span class="court-role-label">${m.isNeutral ? 'Team' : 'Away'}</span>
+            ${awaySeedBadge}
             ${awayRankBadge}
             <span class="slate-team-name">${escHtml(m.awayTeam)}</span>
           </div>
@@ -796,6 +882,7 @@ function renderSlateCard(m, idx) {
         <div class="slate-team-row ${m.isNeutral ? '' : 'is-home'} ${homeIsWinner ? 'is-winner' : (m.isCompleted ? 'is-loser' : '')}">
           <div class="slate-team-info">
             <span class="court-role-label">${m.isNeutral ? 'Team' : 'Home'}</span>
+            ${homeSeedBadge}
             ${homeRankBadge}
             <span class="slate-team-name">${escHtml(m.homeTeam)}</span>
           </div>
@@ -804,7 +891,11 @@ function renderSlateCard(m, idx) {
       </div>
 
       <div class="slate-card-footer">
-        <span class="slate-primary-note">Top 25 Order Anchor: #${m.primaryRank} ${escHtml(m.primaryTeam)}</span>
+        <span class="slate-primary-note">${
+          m.roundName
+            ? `🏆 ${escHtml(m.roundName)}${m.regionName && m.regionId !== 'main' && m.regionId !== 'final-four' ? ' · ' + escHtml(m.regionName) : ''}${m.broadcaster ? ' · 📺 ' + escHtml(m.broadcaster) : ''}`
+            : `Top 25 Order Anchor: #${m.primaryRank} ${escHtml(m.primaryTeam)}`
+        }</span>
         ${linksHtml}
       </div>
     </div>
@@ -844,6 +935,13 @@ function setLoadingState(loading) {
 
 function formatWeekLabel(week) {
   if (!week) return '';
+  if (week.startsWith('tourn:')) {
+    const slug = week.slice(6);
+    if (slug === 'ncaa') return 'NCAA Championship';
+    if (slug === 'all')  return 'All Postseason Brackets';
+    const found = state.tournamentsList.find(t => t.slug === slug);
+    return found ? `${found.name} Tournament` : `${slug.toUpperCase()} Tournament`;
+  }
   if (week === 'preseason') return 'Preseason';
   if (week === 'final')     return 'Final Poll';
   return week.replace('week-', 'Week ');
@@ -900,6 +998,7 @@ async function loadStaticManifest() {
   }
 
   applyWeekOptionsFromList(state.season, manifest.weeksBySeason?.[state.season]);
+  applyTournamentOptionsFromList(state.season, manifest.tournamentsBySeason?.[state.season]);
 }
 
 function applyWeekOptionsFromList(season, weeks) {
@@ -1162,15 +1261,22 @@ function startScrapePolling({ season, week, queuedAt, previousGeneratedAt }) {
 
     // 2. Check if the new static bundle is live on the CDN
     try {
-      const bundle = await fetchJson(
-        `/data/${encodeURIComponent(season)}/${encodeURIComponent(week)}.json?t=${Date.now()}`,
-        { cache: 'no-cache' }
-      );
+      const isTourn = week.startsWith('tourn:');
+      const tournSlug = isTourn ? week.slice(6) : null;
+      const bundleUrl = isTourn
+        ? `/data/${encodeURIComponent(season)}/tournaments/${encodeURIComponent(tournSlug)}.json?t=${Date.now()}`
+        : `/data/${encodeURIComponent(season)}/${encodeURIComponent(week)}.json?t=${Date.now()}`;
+
+      const bundle = await fetchJson(bundleUrl, { cache: 'no-cache' });
       const isFresh = !previousGeneratedAt || (bundle.generatedAt && bundle.generatedAt !== previousGeneratedAt);
       if (isFresh) {
         stopScrapePolling();
         await loadStaticManifest().catch(() => {});
-        if (state.season === season && state.week === week) {
+        if (isTourn) {
+          if (state.season === season && ((state.phase === 'ncaa' && tournSlug === 'ncaa') || (state.phase === 'conference' && state.conferenceSlug === tournSlug))) {
+            renderTournamentData(bundle);
+          }
+        } else if (state.season === season && state.week === week) {
           renderLoadedStaticBundle(bundle);
         }
         showToast(`✅ ${season} · ${weekLabel} is live and loaded!`, 'success');
@@ -1179,6 +1285,532 @@ function startScrapePolling({ season, week, queuedAt, previousGeneratedAt }) {
       // Bundle not deployed yet; keep polling
     }
   }, 7000);
+}
+
+// ── Postseason Phase Toggle, Brackets & Tournament Slate ─────
+
+function switchPhase(phase) {
+  if (state.phase === phase) return;
+  state.phase = phase;
+
+  [
+    [phaseBtnRegular, 'regular'],
+    [phaseBtnConference, 'conference'],
+    [phaseBtnNcaa, 'ncaa']
+  ].forEach(([btn, p]) => {
+    if (!btn) return;
+    const active = p === phase;
+    btn.classList.toggle('active', active);
+    btn.setAttribute('aria-selected', active ? 'true' : 'false');
+  });
+
+  if (weekControlGroup) weekControlGroup.style.display = phase === 'regular' ? '' : 'none';
+  if (confControlGroup) confControlGroup.style.display = phase === 'conference' ? '' : 'none';
+  if (loadBtnLabel) {
+    loadBtnLabel.textContent = phase === 'regular' ? 'Load Rankings' : 'Load Bracket';
+  }
+
+  if (phase === 'regular') {
+    if (regularSeasonGrid) regularSeasonGrid.style.display = '';
+    if (tournamentWorkspace) tournamentWorkspace.style.display = 'none';
+    if (pollInfoBar && state.rankings.length) pollInfoBar.style.display = 'flex';
+  } else {
+    if (regularSeasonGrid) regularSeasonGrid.style.display = 'none';
+    if (pollInfoBar) pollInfoBar.style.display = 'none';
+    if (tournamentWorkspace) tournamentWorkspace.style.display = 'block';
+    handleLoadClick();
+  }
+}
+
+async function refreshTournamentOptions(season) {
+  try {
+    if (state.mode === 'static') {
+      const list = state.manifest?.tournamentsBySeason?.[season];
+      if (list) applyTournamentOptionsFromList(season, list);
+      return;
+    }
+    const data = await fetchJson(`/api/tournaments?season=${encodeURIComponent(season)}`);
+    applyTournamentOptionsFromList(season, data.tournaments);
+  } catch {
+    // Keep existing options on error
+  }
+}
+
+function applyTournamentOptionsFromList(season, tournaments) {
+  if (season !== state.season || !Array.isArray(tournaments) || !confSelect) return;
+  state.tournamentsList = tournaments;
+
+  const confs = tournaments.filter(t => t.type === 'conference');
+  const power4 = confs.filter(c => c.category === 'Power 4');
+  const multiBid = confs.filter(c => c.category !== 'Power 4');
+
+  // Prefer keeping current conference if valid; if current had no tournament on initial switch, keep user choice if present
+  const validSlugs = new Set(confs.map(c => c.slug));
+  let selectedSlug = state.conferenceSlug;
+  if (!validSlugs.has(selectedSlug)) {
+    const firstActive = confs.find(c => c.hasTournament);
+    selectedSlug = firstActive ? firstActive.slug : (confs[0]?.slug || 'big-ten');
+    state.conferenceSlug = selectedSlug;
+  }
+
+  const renderOpts = (arr) => arr
+    .map(c => `<option value="${escAttr(c.slug)}"${c.slug === selectedSlug ? ' selected' : ''}>${escHtml(c.label)}</option>`)
+    .join('');
+
+  confSelect.innerHTML = `
+    <optgroup label="Power 4 Conferences">${renderOpts(power4)}</optgroup>
+    <optgroup label="Multi-Bid Conferences">${renderOpts(multiBid)}</optgroup>
+  `;
+  confSelect.value = selectedSlug;
+}
+
+async function loadTournamentData(season, slug) {
+  if (tournamentBracketPanel) {
+    tournamentBracketPanel.innerHTML = `
+      <div class="empty-state">
+        <div class="empty-icon">🏆</div>
+        <div class="empty-title">Loading bracket…</div>
+        <p class="empty-desc">Fetching single-elimination bracket and match results.</p>
+      </div>
+    `;
+  }
+
+  let data;
+  if (state.mode === 'static') {
+    try {
+      data = await fetchJson(
+        `/data/${encodeURIComponent(season)}/tournaments/${encodeURIComponent(slug)}.json?t=${Date.now()}`,
+        { cache: 'no-cache' }
+      );
+    } catch (err) {
+      if (err.status === 404) {
+        renderUncachedTournamentPrompt(season, slug);
+        openScrapeModal({ season, week: `tourn:${slug}`, force: false, isMissing: true });
+        return;
+      }
+      throw err;
+    }
+  } else {
+    data = await fetchJson(`/api/tournament?season=${encodeURIComponent(season)}&slug=${encodeURIComponent(slug)}`);
+    refreshTournamentOptions(season);
+  }
+
+  renderTournamentData(data);
+}
+
+function renderUncachedTournamentPrompt(season, slug) {
+  const label = formatWeekLabel(`tourn:${slug}`);
+  if (tournamentHero) tournamentHero.style.display = 'none';
+  if (tournamentSubbar) tournamentSubbar.style.display = 'none';
+  if (tournamentSlateSection) tournamentSlateSection.style.display = 'none';
+  if (tournamentBracketSection) tournamentBracketSection.style.display = 'block';
+
+  if (tournamentBracketPanel) {
+    tournamentBracketPanel.innerHTML = `
+      <div class="empty-state">
+        <div class="empty-icon">☁️</div>
+        <div class="empty-title">${escHtml(season)} · ${escHtml(label)} Not Cached Yet</div>
+        <p class="empty-desc">
+          Trigger an on-demand GitHub Actions scrape to build and publish this tournament bracket.
+        </p>
+        <button type="button" class="btn-trigger-inline" id="inline-trigger-tourn-btn">
+          ☁️ Scrape ${escHtml(label)} Now
+        </button>
+      </div>
+    `;
+    document.getElementById('inline-trigger-tourn-btn')?.addEventListener('click', () => {
+      openScrapeModal({ season, week: `tourn:${slug}`, force: false, isMissing: true });
+    });
+  }
+}
+
+function renderTournamentData(tourn) {
+  state.currentTournament = tourn;
+  state.currentBundleGeneratedAt = tourn.generatedAt || null;
+  state.tournamentRoundFilter = 'all';
+
+  // Hero header
+  if (tournamentHero) {
+    tournamentHero.style.display = 'flex';
+    if (tournamentCatPill) {
+      tournamentCatPill.textContent = tourn.type === 'ncaa'
+        ? 'National Championship'
+        : `${tourn.category || 'Conference'} Championship`;
+    }
+    if (tournamentDatesPill) {
+      if (tourn.dateRange && !tourn.noTournament) {
+        tournamentDatesPill.textContent = `📅 ${tourn.dateRange}`;
+        tournamentDatesPill.style.display = 'inline-flex';
+      } else {
+        tournamentDatesPill.style.display = 'none';
+      }
+    }
+    if (tournamentTitleEl) tournamentTitleEl.textContent = tourn.title || 'Tournament Bracket';
+    if (tournamentSubtitleEl) tournamentSubtitleEl.textContent = tourn.subtitle || '';
+
+    if (tournamentChampCard && tournamentChampTeam && tournamentChampLabel) {
+      if (tourn.champion) {
+        tournamentChampLabel.textContent = tourn.type === 'ncaa' ? 'National Champion' : 'Tournament Champion (AQ)';
+        tournamentChampTeam.textContent = tourn.champion;
+        tournamentChampCard.style.display = 'flex';
+      } else {
+        tournamentChampCard.style.display = 'none';
+      }
+    }
+
+    if (tournamentRefreshBtn) {
+      tournamentRefreshBtn.style.display = (state.mode === 'static' && !tourn.noTournament) ? 'inline-flex' : 'none';
+    }
+  }
+
+  // Handle conferences without a postseason tournament in that season
+  if (tourn.noTournament) {
+    if (tournamentSubbar) tournamentSubbar.style.display = 'none';
+    if (tournamentSlateSection) tournamentSlateSection.style.display = 'none';
+    if (tournamentBracketSection) tournamentBracketSection.style.display = 'block';
+    if (tournamentBracketPanel) {
+      tournamentBracketPanel.innerHTML = `
+        <div class="empty-state no-tournament-card">
+          <div class="empty-icon">🏅</div>
+          <div class="empty-title">Regular-Season Automatic Qualifier</div>
+          <p class="empty-desc">${escHtml(tourn.noTournamentNote || 'This conference awards its NCAA automatic bid via regular-season standings without a postseason tournament.')}</p>
+          <button type="button" class="btn-trigger-inline" id="jump-to-ncaa-btn">
+            🏆 View ${escHtml(tourn.season)} NCAA Championship Bracket →
+          </button>
+        </div>
+      `;
+      document.getElementById('jump-to-ncaa-btn')?.addEventListener('click', () => switchPhase('ncaa'));
+    }
+    return;
+  }
+
+  const matches = tourn.matches || [];
+  if (tournSlateBadge) {
+    if (matches.length) {
+      tournSlateBadge.textContent = matches.length;
+      tournSlateBadge.style.display = 'inline-block';
+    } else {
+      tournSlateBadge.style.display = 'none';
+    }
+  }
+
+  const regions = tourn.regions || [];
+  const validRegionIds = new Set(regions.map(r => r.id));
+  if (!state.activeRegionId || !validRegionIds.has(state.activeRegionId)) {
+    state.activeRegionId = tourn.defaultRegionId && validRegionIds.has(tourn.defaultRegionId)
+      ? tourn.defaultRegionId
+      : (regions[0]?.id || 'main');
+  }
+
+  if (tournamentSubbar) {
+    tournamentSubbar.style.display = 'flex';
+  }
+
+  renderTournamentRegionTabs(regions);
+  renderActiveTournamentRegion();
+  renderTournamentSlate();
+  applyTournamentViewVisibility();
+}
+
+function renderTournamentRegionTabs(regions) {
+  if (!tournamentRegionTabs) return;
+  if (!regions || regions.length <= 1) {
+    tournamentRegionTabs.innerHTML = '';
+    tournamentRegionTabs.style.display = 'none';
+    return;
+  }
+
+  tournamentRegionTabs.style.display = 'flex';
+  // Put Final Four tab first for intuitive Championship overview, followed by Regions 1..4
+  const ordered = [
+    ...regions.filter(r => r.id === 'final-four'),
+    ...regions.filter(r => r.id !== 'final-four')
+  ];
+
+  tournamentRegionTabs.innerHTML = ordered.map(reg => {
+    const active = reg.id === state.activeRegionId;
+    const icon = reg.id === 'final-four' ? '🏆 ' : '';
+    return `
+      <button
+        type="button"
+        class="region-tab-btn ${active ? 'active' : ''}"
+        data-region="${escAttr(reg.id)}"
+        role="tab"
+        aria-selected="${active ? 'true' : 'false'}"
+      >
+        ${icon}${escHtml(reg.name)}
+      </button>
+    `;
+  }).join('');
+
+  tournamentRegionTabs.querySelectorAll('.region-tab-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      state.activeRegionId = btn.dataset.region;
+      renderTournamentRegionTabs(regions);
+      renderActiveTournamentRegion();
+      if (state.tournamentView !== 'bracket') {
+        switchTournamentView('bracket');
+      }
+    });
+  });
+}
+
+function switchTournamentView(view) {
+  state.tournamentView = view;
+  applyTournamentViewVisibility();
+}
+
+function applyTournamentViewVisibility() {
+  const isBracket = state.tournamentView === 'bracket';
+  if (tournTabBracket) {
+    tournTabBracket.classList.toggle('active', isBracket);
+    tournTabBracket.setAttribute('aria-selected', isBracket ? 'true' : 'false');
+  }
+  if (tournTabSlate) {
+    tournTabSlate.classList.toggle('active', !isBracket);
+    tournTabSlate.setAttribute('aria-selected', !isBracket ? 'true' : 'false');
+  }
+  if (tournamentBracketSection) tournamentBracketSection.style.display = isBracket ? 'block' : 'none';
+  if (tournamentSlateSection)   tournamentSlateSection.style.display   = isBracket ? 'none'  : 'block';
+}
+
+function renderActiveTournamentRegion() {
+  if (!tournamentBracketPanel || !state.currentTournament) return;
+  const tourn = state.currentTournament;
+  const regions = tourn.regions || [];
+  const region = regions.find(r => r.id === state.activeRegionId) || regions[0];
+
+  if (!region || !region.rounds?.length) {
+    tournamentBracketPanel.innerHTML = `
+      <div class="empty-state">
+        <div class="empty-icon">📋</div>
+        <div class="empty-title">Bracket Pairings TBA</div>
+        <p class="empty-desc">Matches for this tournament have not been posted yet.</p>
+      </div>
+    `;
+    return;
+  }
+
+  // When viewing NCAA Final Four, also display clickable Regional Champion summary cards
+  let regionalSummaryHtml = '';
+  if (tourn.type === 'ncaa' && region.id === 'final-four') {
+    const subRegions = regions.filter(r => r.id !== 'final-four');
+    regionalSummaryHtml = `
+      <div class="ff-regions-overview">
+        ${subRegions.map(sr => `
+          <button type="button" class="ff-region-card" data-jump-region="${escAttr(sr.id)}">
+            <span class="ff-region-title">${escHtml(sr.name)}</span>
+            <span class="ff-region-winner">
+              ${sr.regionalChampion ? `🏆 ${escHtml(sr.regionalChampion)}` : (sr.topSeedTeam ? `#1 Seed: ${escHtml(sr.topSeedTeam)}` : 'In Progress')}
+            </span>
+            <span class="ff-region-cta">View 16-Team Region →</span>
+          </button>
+        `).join('')}
+      </div>
+    `;
+  }
+
+  // Collect match IDs present in this region to draw clean connector stubs
+  const regionMatchIds = new Set();
+  const fedMatchIds = new Set();
+  region.rounds.forEach(rnd => {
+    (rnd.matches || []).forEach(m => regionMatchIds.add(m.id));
+  });
+  region.rounds.forEach(rnd => {
+    (rnd.matches || []).forEach(m => {
+      if (m.nextMatchId && regionMatchIds.has(m.nextMatchId)) {
+        fedMatchIds.add(m.nextMatchId);
+      }
+    });
+  });
+
+  const totalRows = Math.max(2, region.totalGridRows || 2);
+  const colsCount = region.rounds.length;
+
+  const columnsHtml = region.rounds.map((rnd) => {
+    const matches = rnd.matches || [];
+    const cardsHtml = matches.map(m => renderBracketMatchNode(m, regionMatchIds, fedMatchIds)).join('');
+    return `
+      <div class="bracket-round-col">
+        <div class="bracket-round-header">
+          <span class="bracket-round-name">${escHtml(rnd.name)}</span>
+          <span class="bracket-round-count">${matches.length} ${matches.length === 1 ? 'match' : 'matches'}</span>
+        </div>
+        <div class="bracket-round-grid" style="--total-rows:${totalRows};">
+          ${cardsHtml}
+        </div>
+      </div>
+    `;
+  }).join('');
+
+  tournamentBracketPanel.innerHTML = `
+    ${regionalSummaryHtml}
+    <div class="bracket-scroll-wrap">
+      <div class="bracket-columns" style="--round-cols:${colsCount};">
+        ${columnsHtml}
+      </div>
+    </div>
+  `;
+
+  tournamentBracketPanel.querySelectorAll('[data-jump-region]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      state.activeRegionId = btn.dataset.jumpRegion;
+      renderTournamentRegionTabs(regions);
+      renderActiveTournamentRegion();
+    });
+  });
+}
+
+function renderBracketMatchNode(m, regionMatchIds, fedMatchIds) {
+  const feedsInRegion = Boolean(m.nextMatchId && regionMatchIds.has(m.nextMatchId));
+  const hasFeeder = fedMatchIds.has(m.id);
+
+  let cls = 'bracket-match';
+  if (m.isCompleted) cls += ' is-completed';
+  if (feedsInRegion) cls += ` feeds-next feeds-${escAttr(m.nextSlot || 'top')}`;
+  if (hasFeeder)     cls += ' has-feeder';
+
+  const top = m.topTeam || { name: 'TBD' };
+  const bot = m.bottomTeam || { name: 'TBD' };
+
+  // Detect seed upset (higher seed number or unseeded beating a seeded team)
+  let isUpset = false;
+  if (m.isCompleted && (top.seed || bot.seed)) {
+    const winTeam = top.isWinner ? top : (bot.isWinner ? bot : null);
+    const loseTeam = top.isWinner ? bot : (bot.isWinner ? top : null);
+    if (winTeam && loseTeam && loseTeam.seed) {
+      if (!winTeam.seed || winTeam.seed > loseTeam.seed) {
+        isUpset = true;
+      }
+    }
+  }
+
+  const metaLeft = m.date && m.date !== 'TBA'
+    ? `${escHtml(m.date)}${!m.isCompleted && m.time && m.time !== 'TBA' ? ' · ' + escHtml(m.time) : ''}`
+    : escHtml(m.time || 'TBA');
+
+  const tvBadge = m.broadcaster ? `<span class="bracket-tv-pill">${escHtml(m.broadcaster)}</span>` : '';
+  const upsetBadge = isUpset ? `<span class="bracket-upset-pill" title="Seed Upset">⚡ Upset</span>` : '';
+  const statusOrLink = m.gameUrl
+    ? `<a href="${escAttr(m.gameUrl)}" target="_blank" rel="noopener" class="bracket-box-link">${m.isCompleted ? 'Final ↗' : 'Info ↗'}</a>`
+    : `<span class="bracket-status-label">${m.isCompleted ? 'Final' : ''}</span>`;
+
+  const rowStyle = `grid-row: ${m.gridRowStart || 1} / ${m.gridRowEnd || 3};`;
+
+  return `
+    <article class="${cls}" style="${rowStyle}" data-match-id="${escAttr(m.id)}">
+      <div class="bracket-match-meta">
+        <span class="bracket-meta-date">${metaLeft}</span>
+        <div class="bracket-meta-right">
+          ${upsetBadge}
+          ${tvBadge}
+          ${statusOrLink}
+        </div>
+      </div>
+      ${renderBracketTeamRow(top, m.isCompleted)}
+      ${renderBracketTeamRow(bot, m.isCompleted)}
+    </article>
+  `;
+}
+
+function renderBracketTeamRow(team, matchCompleted) {
+  const isTbd = !team.name || team.name === 'TBD';
+  let rowCls = 'bracket-team-row';
+  if (isTbd) rowCls += ' is-tbd';
+  else if (team.isWinner) rowCls += ' is-winner';
+  else if (matchCompleted) rowCls += ' is-loser';
+
+  const seedHtml = (team.seed !== null && team.seed !== undefined)
+    ? `<span class="bracket-seed" title="Tournament Seed ${team.seed}">${team.seed}</span>`
+    : '';
+  const rankHtml = (team.avcaRank !== null && team.avcaRank !== undefined)
+    ? `<span class="bracket-avca-rank" title="AVCA Ranked #${team.avcaRank}">#${team.avcaRank}</span>`
+    : '';
+  const scoreHtml = (team.score !== null && team.score !== undefined)
+    ? `<span class="bracket-score">${team.score}</span>`
+    : '';
+
+  return `
+    <div class="${rowCls}">
+      <div class="bracket-team-main">
+        ${seedHtml}
+        ${rankHtml}
+        <span class="bracket-team-name" title="${escAttr(team.name || 'TBD')}">${escHtml(team.name || 'TBD')}</span>
+      </div>
+      ${scoreHtml}
+    </div>
+  `;
+}
+
+function renderTournamentSlate() {
+  if (!tournamentSlateList || !state.currentTournament) return;
+  const allMatches = state.currentTournament.matches || [];
+
+  // Build ordered round filter pills
+  if (tournamentRoundFilters) {
+    const roundsMap = new Map();
+    allMatches.forEach(m => {
+      const key = String(m.roundNumber || m.roundName || 'all');
+      if (!roundsMap.has(key)) {
+        roundsMap.set(key, { key, name: m.roundName || `Round ${key}`, count: 0, order: m.roundNumber || 99 });
+      }
+      roundsMap.get(key).count += 1;
+    });
+
+    const roundItems = [...roundsMap.values()].sort((a, b) => a.order - b.order);
+    if (roundItems.length > 1) {
+      tournamentRoundFilters.style.display = 'flex';
+      const pills = [
+        { key: 'all', name: 'All Rounds', count: allMatches.length },
+        ...roundItems
+      ];
+      tournamentRoundFilters.innerHTML = pills.map(p => `
+        <button
+          type="button"
+          class="round-filter-pill ${state.tournamentRoundFilter === p.key ? 'active' : ''}"
+          data-round-filter="${escAttr(p.key)}"
+        >
+          ${escHtml(p.name)} <span class="pill-count">${p.count}</span>
+        </button>
+      `).join('');
+
+      tournamentRoundFilters.querySelectorAll('.round-filter-pill').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.tournamentRoundFilter = btn.dataset.roundFilter;
+          renderTournamentSlate();
+        });
+      });
+    } else {
+      tournamentRoundFilters.innerHTML = '';
+      tournamentRoundFilters.style.display = 'none';
+    }
+  }
+
+  const filtered = state.tournamentRoundFilter === 'all'
+    ? allMatches
+    : allMatches.filter(m => String(m.roundNumber || m.roundName) === state.tournamentRoundFilter);
+
+  if (!filtered.length) {
+    tournamentSlateList.innerHTML = `
+      <div class="empty-state" style="grid-column:1/-1;">
+        <div class="empty-icon">📋</div>
+        <div class="empty-title">No matches in this round</div>
+      </div>
+    `;
+    return;
+  }
+
+  const sorted = [...filtered].sort((a, b) => {
+    const da = a.dateIso || '9999-99-99';
+    const db = b.dateIso || '9999-99-99';
+    if (da !== db) return da < db ? -1 : 1;
+    const ta = parseTimeToMinutes(a.time);
+    const tb = parseTimeToMinutes(b.time);
+    if (ta !== tb) return ta - tb;
+    return (a.primaryRank ?? 999) - (b.primaryRank ?? 999);
+  });
+
+  tournamentSlateList.innerHTML = sorted.map((m, idx) => renderSlateCard(m, idx)).join('');
 }
 
 // ── Refresh Week Options with Cached Poll Dates ──────────────
@@ -1213,7 +1845,10 @@ async function refreshWeekOptions(season) {
           .map(s => `<option value="${escAttr(s.value)}"${s.value === '2026' ? ' selected' : ''}>${escHtml(s.label)}</option>`)
           .join('');
         state.season = seasonSelect.value;
-        await refreshWeekOptions(state.season);
+        await Promise.all([
+          refreshWeekOptions(state.season),
+          refreshTournamentOptions(state.season)
+        ]);
         return;
       }
     } catch {

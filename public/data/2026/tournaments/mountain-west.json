@@ -1,0 +1,221 @@
+{
+  "season": "2026",
+  "slug": "mountain-west",
+  "type": "conference",
+  "category": "Multi-Bid",
+  "name": "Mountain West",
+  "title": "2026 Mountain West Volleyball Championship",
+  "subtitle": "4-Team Single-Elimination Bracket · Automatic NCAA Qualifier",
+  "dateRange": "Nov 24 - Nov 25, 2026",
+  "shortDateRange": "Nov 24–25",
+  "isFinal": true,
+  "noTournament": false,
+  "champion": "Hawaii",
+  "defaultRegionId": "main",
+  "regions": [
+    {
+      "id": "main",
+      "name": "Mountain West Bracket",
+      "topSeedTeam": null,
+      "regionalChampion": "Hawaii",
+      "totalGridRows": 4,
+      "rounds": [
+        {
+          "roundNumber": 1,
+          "name": "Semifinals",
+          "matches": [
+            {
+              "id": "G-6679419",
+              "roundNumber": 1,
+              "roundName": "Semifinals",
+              "slot": 0,
+              "nextMatchId": "G-6679417",
+              "nextSlot": "top",
+              "date": "Nov 24",
+              "dateIso": "2026-11-24",
+              "time": "7:00 PM ET",
+              "broadcaster": "",
+              "isCompleted": true,
+              "statusText": "FINAL",
+              "gameUrl": "https://www.ncaa.com/game/6679419",
+              "topTeam": {
+                "name": "UC Davis",
+                "seed": null,
+                "avcaRank": null,
+                "score": 0,
+                "isWinner": false,
+                "isHome": false
+              },
+              "bottomTeam": {
+                "name": "Grand Canyon",
+                "seed": null,
+                "avcaRank": null,
+                "score": 3,
+                "isWinner": true,
+                "isHome": true
+              },
+              "gridRowStart": 1,
+              "gridRowEnd": 3
+            },
+            {
+              "id": "G-6679418",
+              "roundNumber": 1,
+              "roundName": "Semifinals",
+              "slot": 1,
+              "nextMatchId": "G-6679417",
+              "nextSlot": "bottom",
+              "date": "Nov 24",
+              "dateIso": "2026-11-24",
+              "time": "4:00 PM ET",
+              "broadcaster": "",
+              "isCompleted": true,
+              "statusText": "FINAL",
+              "gameUrl": "https://www.ncaa.com/game/6679418",
+              "topTeam": {
+                "name": "New Mexico",
+                "seed": null,
+                "avcaRank": null,
+                "score": 0,
+                "isWinner": false,
+                "isHome": false
+              },
+              "bottomTeam": {
+                "name": "Hawaii",
+                "seed": null,
+                "avcaRank": null,
+                "score": 3,
+                "isWinner": true,
+                "isHome": true
+              },
+              "gridRowStart": 3,
+              "gridRowEnd": 5
+            }
+          ]
+        },
+        {
+          "roundNumber": 2,
+          "name": "Championship",
+          "matches": [
+            {
+              "id": "G-6679417",
+              "roundNumber": 2,
+              "roundName": "Championship",
+              "slot": 0,
+              "nextMatchId": null,
+              "nextSlot": null,
+              "date": "Nov 25",
+              "dateIso": "2026-11-25",
+              "time": "5:00 PM ET",
+              "broadcaster": "",
+              "isCompleted": true,
+              "statusText": "FINAL",
+              "gameUrl": "https://www.ncaa.com/game/6679417",
+              "topTeam": {
+                "name": "Grand Canyon",
+                "seed": null,
+                "avcaRank": null,
+                "score": 0,
+                "isWinner": false,
+                "isHome": false
+              },
+              "bottomTeam": {
+                "name": "Hawaii",
+                "seed": null,
+                "avcaRank": null,
+                "score": 3,
+                "isWinner": true,
+                "isHome": true
+              },
+              "gridRowStart": 1,
+              "gridRowEnd": 5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "matches": [
+    {
+      "id": "G-6679419",
+      "roundNumber": 1,
+      "roundName": "Semifinals",
+      "regionId": "main",
+      "regionName": "Mountain West",
+      "date": "Nov 24",
+      "dateIso": "2026-11-24",
+      "time": "7:00 PM ET",
+      "broadcaster": "",
+      "isNeutral": true,
+      "homeTeam": "Grand Canyon",
+      "awayTeam": "UC Davis",
+      "homeSeed": null,
+      "awaySeed": null,
+      "homeRank": null,
+      "awayRank": null,
+      "homeScore": 3,
+      "awayScore": 0,
+      "isCompleted": true,
+      "winner": "home",
+      "score": "3-0",
+      "result": "FINAL",
+      "primaryRank": 999,
+      "boxScoreUrl": "https://www.ncaa.com/game/6679419",
+      "recapUrl": ""
+    },
+    {
+      "id": "G-6679418",
+      "roundNumber": 1,
+      "roundName": "Semifinals",
+      "regionId": "main",
+      "regionName": "Mountain West",
+      "date": "Nov 24",
+      "dateIso": "2026-11-24",
+      "time": "4:00 PM ET",
+      "broadcaster": "",
+      "isNeutral": true,
+      "homeTeam": "Hawaii",
+      "awayTeam": "New Mexico",
+      "homeSeed": null,
+      "awaySeed": null,
+      "homeRank": null,
+      "awayRank": null,
+      "homeScore": 3,
+      "awayScore": 0,
+      "isCompleted": true,
+      "winner": "home",
+      "score": "3-0",
+      "result": "FINAL",
+      "primaryRank": 999,
+      "boxScoreUrl": "https://www.ncaa.com/game/6679418",
+      "recapUrl": ""
+    },
+    {
+      "id": "G-6679417",
+      "roundNumber": 2,
+      "roundName": "Championship",
+      "regionId": "main",
+      "regionName": "Mountain West",
+      "date": "Nov 25",
+      "dateIso": "2026-11-25",
+      "time": "5:00 PM ET",
+      "broadcaster": "",
+      "isNeutral": true,
+      "homeTeam": "Hawaii",
+      "awayTeam": "Grand Canyon",
+      "homeSeed": null,
+      "awaySeed": null,
+      "homeRank": null,
+      "awayRank": null,
+      "homeScore": 3,
+      "awayScore": 0,
+      "isCompleted": true,
+      "winner": "home",
+      "score": "3-0",
+      "result": "FINAL",
+      "primaryRank": 999,
+      "boxScoreUrl": "https://www.ncaa.com/game/6679417",
+      "recapUrl": ""
+    }
+  ],
+  "generatedAt": "2026-12-24T19:02:38.243367Z"
+}

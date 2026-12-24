@@ -1,0 +1,227 @@
+{
+  "season": "2024",
+  "slug": "mountain-west",
+  "type": "conference",
+  "category": "Multi-Bid",
+  "name": "Mountain West",
+  "title": "2024 Mountain West Volleyball Championship",
+  "subtitle": "4-Team Single-Elimination Bracket · Automatic NCAA Qualifier",
+  "dateRange": "Nov 27 - Nov 30, 2024",
+  "shortDateRange": "Nov 27–30",
+  "isFinal": true,
+  "noTournament": false,
+  "champion": "Colorado St.",
+  "defaultRegionId": "main",
+  "regions": [
+    {
+      "id": "main",
+      "name": "Mountain West Bracket",
+      "topSeedTeam": null,
+      "regionalChampion": "Colorado St.",
+      "totalGridRows": 6,
+      "rounds": [
+        {
+          "roundNumber": 1,
+          "name": "Quarterfinals",
+          "matches": [
+            {
+              "id": "G-6381920",
+              "roundNumber": 1,
+              "roundName": "Quarterfinals",
+              "slot": 0,
+              "nextMatchId": "G-6381918",
+              "nextSlot": "top",
+              "date": "Nov 27",
+              "dateIso": "2024-11-27",
+              "time": "4:00 PM ET",
+              "broadcaster": "",
+              "isCompleted": true,
+              "statusText": "FINAL",
+              "gameUrl": "https://www.ncaa.com/game/6381920",
+              "topTeam": {
+                "name": "San Diego St.",
+                "seed": null,
+                "avcaRank": null,
+                "score": 3,
+                "isWinner": true,
+                "isHome": false
+              },
+              "bottomTeam": {
+                "name": "Fresno St.",
+                "seed": null,
+                "avcaRank": null,
+                "score": 1,
+                "isWinner": false,
+                "isHome": true
+              },
+              "gridRowStart": 3,
+              "gridRowEnd": 5
+            }
+          ]
+        },
+        {
+          "roundNumber": 2,
+          "name": "Semifinals",
+          "matches": [
+            {
+              "id": "G-6381918",
+              "roundNumber": 2,
+              "roundName": "Semifinals",
+              "slot": 0,
+              "nextMatchId": "G-6381917",
+              "nextSlot": "bottom",
+              "date": "Nov 29",
+              "dateIso": "2024-11-29",
+              "time": "4:00 PM ET",
+              "broadcaster": "",
+              "isCompleted": true,
+              "statusText": "FINAL",
+              "gameUrl": "https://www.ncaa.com/game/6381918",
+              "topTeam": {
+                "name": "San Diego St.",
+                "seed": null,
+                "avcaRank": null,
+                "score": 1,
+                "isWinner": false,
+                "isHome": false
+              },
+              "bottomTeam": {
+                "name": "Colorado St.",
+                "seed": null,
+                "avcaRank": null,
+                "score": 3,
+                "isWinner": true,
+                "isHome": true
+              },
+              "gridRowStart": 3,
+              "gridRowEnd": 7
+            }
+          ]
+        },
+        {
+          "roundNumber": 3,
+          "name": "Championship",
+          "matches": [
+            {
+              "id": "G-6381917",
+              "roundNumber": 3,
+              "roundName": "Championship",
+              "slot": 0,
+              "nextMatchId": null,
+              "nextSlot": null,
+              "date": "Nov 30",
+              "dateIso": "2024-11-30",
+              "time": "5:00 PM ET",
+              "broadcaster": "",
+              "isCompleted": true,
+              "statusText": "FINAL",
+              "gameUrl": "https://www.ncaa.com/game/6381917",
+              "topTeam": {
+                "name": "San Jose St.",
+                "seed": null,
+                "avcaRank": null,
+                "score": 1,
+                "isWinner": false,
+                "isHome": false
+              },
+              "bottomTeam": {
+                "name": "Colorado St.",
+                "seed": null,
+                "avcaRank": null,
+                "score": 3,
+                "isWinner": true,
+                "isHome": true
+              },
+              "gridRowStart": 1,
+              "gridRowEnd": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "matches": [
+    {
+      "id": "G-6381920",
+      "roundNumber": 1,
+      "roundName": "Quarterfinals",
+      "regionId": "main",
+      "regionName": "Mountain West",
+      "date": "Nov 27",
+      "dateIso": "2024-11-27",
+      "time": "4:00 PM ET",
+      "broadcaster": "",
+      "isNeutral": true,
+      "homeTeam": "Fresno St.",
+      "awayTeam": "San Diego St.",
+      "homeSeed": null,
+      "awaySeed": null,
+      "homeRank": null,
+      "awayRank": null,
+      "homeScore": 1,
+      "awayScore": 3,
+      "isCompleted": true,
+      "winner": "away",
+      "score": "3-1",
+      "result": "FINAL",
+      "primaryRank": 999,
+      "boxScoreUrl": "https://www.ncaa.com/game/6381920",
+      "recapUrl": ""
+    },
+    {
+      "id": "G-6381918",
+      "roundNumber": 2,
+      "roundName": "Semifinals",
+      "regionId": "main",
+      "regionName": "Mountain West",
+      "date": "Nov 29",
+      "dateIso": "2024-11-29",
+      "time": "4:00 PM ET",
+      "broadcaster": "",
+      "isNeutral": true,
+      "homeTeam": "Colorado St.",
+      "awayTeam": "San Diego St.",
+      "homeSeed": null,
+      "awaySeed": null,
+      "homeRank": null,
+      "awayRank": null,
+      "homeScore": 3,
+      "awayScore": 1,
+      "isCompleted": true,
+      "winner": "home",
+      "score": "3-1",
+      "result": "FINAL",
+      "primaryRank": 999,
+      "boxScoreUrl": "https://www.ncaa.com/game/6381918",
+      "recapUrl": ""
+    },
+    {
+      "id": "G-6381917",
+      "roundNumber": 3,
+      "roundName": "Championship",
+      "regionId": "main",
+      "regionName": "Mountain West",
+      "date": "Nov 30",
+      "dateIso": "2024-11-30",
+      "time": "5:00 PM ET",
+      "broadcaster": "",
+      "isNeutral": true,
+      "homeTeam": "Colorado St.",
+      "awayTeam": "San Jose St.",
+      "homeSeed": null,
+      "awaySeed": null,
+      "homeRank": null,
+      "awayRank": null,
+      "homeScore": 3,
+      "awayScore": 1,
+      "isCompleted": true,
+      "winner": "home",
+      "score": "3-1",
+      "result": "FINAL",
+      "primaryRank": 999,
+      "boxScoreUrl": "https://www.ncaa.com/game/6381917",
+      "recapUrl": ""
+    }
+  ],
+  "generatedAt": "2026-12-24T19:09:11.463061Z"
+}

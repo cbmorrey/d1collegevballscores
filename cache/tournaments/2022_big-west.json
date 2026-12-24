@@ -1,0 +1,24 @@
+{
+  "cachedAt": "2026-12-24T19:05:15.382318Z",
+  "season": "2022",
+  "slug": "big-west",
+  "isFinal": true,
+  "data": {
+    "season": "2022",
+    "slug": "big-west",
+    "type": "conference",
+    "category": "Multi-Bid",
+    "name": "Big West",
+    "title": "2022 Big West Women's Volleyball",
+    "subtitle": "Automatic Qualifier Determined by Regular-Season Standings",
+    "dateRange": "Regular Season",
+    "shortDateRange": "Reg. Season AQ",
+    "isFinal": true,
+    "noTournament": true,
+    "noTournamentNote": "The Big West inaugurated its postseason women's volleyball tournament in 2023; in 2022 the regular-season champion earned the automatic bid.",
+    "champion": null,
+    "defaultRegionId": "main",
+    "regions": [],
+    "matches": []
+  }
+}

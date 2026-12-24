@@ -18,6 +18,7 @@ if THIS_DIR not in sys.path:
 
 import cache
 import scraper
+import tournament_scraper
 
 ROOT_DIR = os.path.abspath(os.path.join(THIS_DIR, '..'))
 SCHOOLS_FILE = os.path.join(ROOT_DIR, 'schools.json')
@@ -258,10 +259,27 @@ def build_week_bundle(season, week, schools_db, offline_only=True, force=False):
     return True
 
 
+def build_tournament_bundle(season, slug, offline_only=True, force=False):
+    """
+    Build static JSON bundle for a postseason tournament at public/data/{season}/tournaments/{slug}.json.
+    """
+    data = tournament_scraper.scrape_tournament(season, slug, force=force, offline_only=offline_only)
+    if not data:
+        return False
+
+    bundle = dict(data)
+    bundle["generatedAt"] = datetime.now(timezone.utc).isoformat().replace("+00:00", "Z")
+    out_path = os.path.join(PUBLIC_DATA_DIR, str(season), "tournaments", f"{slug}.json")
+    cache._atomic_write_json(out_path, bundle)
+    print(f"  [TOURNAMENT BUNDLE] Wrote {out_path} (champ={bundle.get('champion')}, matches={len(bundle.get('matches', []))})")
+    return True
+
+
 def build_manifest():
     """Write public/data/manifest.json summarizing available seasons, cached dates, and ready bundles."""
     os.makedirs(PUBLIC_DATA_DIR, exist_ok=True)
     weeks_by_season = {}
+    tournaments_by_season = {}
 
     for s in SEASONS:
         season = s["value"]
@@ -285,10 +303,17 @@ def build_manifest():
             })
         weeks_by_season[season] = season_weeks
 
+        tourn_items = tournament_scraper.list_tournaments_for_season(season)
+        for t in tourn_items:
+            t_path = os.path.join(PUBLIC_DATA_DIR, str(season), "tournaments", f"{t['slug']}.json")
+            t["bundleReady"] = os.path.exists(t_path)
+        tournaments_by_season[season] = tourn_items
+
     manifest = {
         "generatedAt": datetime.now(timezone.utc).isoformat().replace("+00:00", "Z"),
         "seasons": SEASONS,
         "weeksBySeason": weeks_by_season,
+        "tournamentsBySeason": tournaments_by_season,
     }
     manifest_path = os.path.join(PUBLIC_DATA_DIR, 'manifest.json')
     cache._atomic_write_json(manifest_path, manifest)
@@ -298,6 +323,7 @@ def build_manifest():
 
 def rebuild_all_offline(schools_db):
     built_count = 0
+    tourn_count = 0
     for s in SEASONS:
         season = s["value"]
         cached_dates = cache.get_cached_poll_dates(season)
@@ -305,8 +331,16 @@ def rebuild_all_offline(schools_db):
             if week in cached_dates:
                 if build_week_bundle(season, week, schools_db, offline_only=True):
                     built_count += 1
+
+        cached_tourns = cache.get_cached_tournament_summaries(season)
+        for t_info in tournament_scraper.list_tournaments_for_season(season):
+            slug = t_info["slug"]
+            if slug in cached_tourns or not t_info["hasTournament"]:
+                if build_tournament_bundle(season, slug, offline_only=True):
+                    tourn_count += 1
+
     build_manifest()
-    print(f"Offline static build complete: {built_count} week bundle(s) generated.")
+    print(f"Offline static build complete: {built_count} week bundle(s), {tourn_count} tournament bundle(s) generated.")
     return built_count
 
 
@@ -373,15 +407,46 @@ def run_auto_refresh(schools_db):
         except ValueError:
             pass
 
+    # 3. Postseason auto-refresh (mid-November through December)
+    today_utc = datetime.now(timezone.utc).date()
+    if (today_utc.month == 11 and today_utc.day >= 17) or today_utc.month == 12:
+        for t_info in tournament_scraper.list_tournaments_for_season(active_season):
+            slug = t_info["slug"]
+            if slug == "ncaa" and today_utc.month == 11 and today_utc.day < 29:
+                continue
+            if slug != "ncaa" and today_utc.month == 12 and today_utc.day > 2 and t_info.get("isFinal"):
+                continue
+            if not t_info.get("isFinal"):
+                try:
+                    build_tournament_bundle(active_season, slug, offline_only=False, force=True)
+                except Exception as e:
+                    print(f"[AUTO] Tournament refresh skipped for {active_season} {slug}: {e}")
+
     build_manifest()
+
+
+def _scrape_target_tournaments(season, target_slug, force=False):
+    valid_slugs = {t["slug"] for t in tournament_scraper.list_tournaments_for_season(season)}
+    if target_slug == "all":
+        ok_any = False
+        for s in [t["slug"] for t in tournament_scraper.list_tournaments_for_season(season)]:
+            if build_tournament_bundle(season, s, offline_only=False, force=force):
+                ok_any = True
+        return ok_any
+
+    if target_slug not in valid_slugs:
+        print(f"Invalid tournament slug: {target_slug}", file=sys.stderr)
+        sys.exit(1)
+    return build_tournament_bundle(season, target_slug, offline_only=False, force=force)
 
 
 def main():
     parser = argparse.ArgumentParser(description="Scrape and/or build static JSON data bundles.")
     parser.add_argument("--season", help="Season year (e.g. 2026)")
-    parser.add_argument("--week", help="Poll week (e.g. preseason, week-12, final)")
-    parser.add_argument("--force", action="store_true", help="Force re-fetch of non-final schedule scores")
-    parser.add_argument("--auto", action="store_true", help="Auto-refresh active week and check for newly released poll")
+    parser.add_argument("--week", help="Poll week (e.g. preseason, week-12, final, or tourn:<slug>)")
+    parser.add_argument("--tournament", help="Tournament slug (e.g. ncaa, big-ten, sec, all)")
+    parser.add_argument("--force", action="store_true", help="Force re-fetch of non-final scores")
+    parser.add_argument("--auto", action="store_true", help="Auto-refresh active week/postseason and check for newly released poll")
     args = parser.parse_args()
 
     schools_db = load_schools_db()
@@ -389,6 +454,17 @@ def main():
         if args.auto:
             rebuild_all_offline(schools_db)
             run_auto_refresh(schools_db)
+        elif args.season and (args.tournament or (args.week and args.week.startswith("tourn:"))):
+            if args.season not in {s["value"] for s in SEASONS}:
+                print(f"Invalid season: {args.season}", file=sys.stderr)
+                sys.exit(1)
+            t_slug = args.tournament or args.week.split(":", 1)[1]
+            rebuild_all_offline(schools_db)
+            ok = _scrape_target_tournaments(args.season, t_slug, force=args.force)
+            build_manifest()
+            if not ok:
+                print(f"No tournament data available yet for {args.season} {t_slug}.", file=sys.stderr)
+                sys.exit(2)
         elif args.season and args.week:
             if args.season not in {s["value"] for s in SEASONS}:
                 print(f"Invalid season: {args.season}", file=sys.stderr)

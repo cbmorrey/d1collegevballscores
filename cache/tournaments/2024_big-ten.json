@@ -1,0 +1,24 @@
+{
+  "cachedAt": "2026-12-24T19:03:34.704106Z",
+  "season": "2024",
+  "slug": "big-ten",
+  "isFinal": true,
+  "data": {
+    "season": "2024",
+    "slug": "big-ten",
+    "type": "conference",
+    "category": "Power 4",
+    "name": "Big Ten",
+    "title": "2024 Big Ten Women's Volleyball",
+    "subtitle": "Automatic Qualifier Determined by Regular-Season Standings",
+    "dateRange": "Regular Season",
+    "shortDateRange": "Reg. Season AQ",
+    "isFinal": true,
+    "noTournament": true,
+    "noTournamentNote": "Prior to 2026, the Big Ten did not hold a postseason volleyball tournament; the regular-season champion earned the NCAA automatic bid.",
+    "champion": null,
+    "defaultRegionId": "main",
+    "regions": [],
+    "matches": []
+  }
+}

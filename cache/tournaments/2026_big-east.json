@@ -1,0 +1,226 @@
+{
+  "cachedAt": "2026-12-24T19:02:17.133144Z",
+  "season": "2026",
+  "slug": "big-east",
+  "isFinal": true,
+  "data": {
+    "season": "2026",
+    "slug": "big-east",
+    "type": "conference",
+    "category": "Multi-Bid",
+    "name": "BIG EAST",
+    "title": "2026 BIG EAST Volleyball Championship",
+    "subtitle": "4-Team Single-Elimination Bracket · Automatic NCAA Qualifier",
+    "dateRange": "Nov 21 - Nov 22, 2026",
+    "shortDateRange": "Nov 21–22",
+    "isFinal": true,
+    "noTournament": false,
+    "champion": "Creighton",
+    "defaultRegionId": "main",
+    "regions": [
+      {
+        "id": "main",
+        "name": "BIG EAST Bracket",
+        "topSeedTeam": null,
+        "regionalChampion": "Creighton",
+        "totalGridRows": 4,
+        "rounds": [
+          {
+            "roundNumber": 1,
+            "name": "Semifinals",
+            "matches": [
+              {
+                "id": "G-6679338",
+                "roundNumber": 1,
+                "roundName": "Semifinals",
+                "slot": 0,
+                "nextMatchId": "G-6679336",
+                "nextSlot": "top",
+                "date": "Nov 21",
+                "dateIso": "2026-11-21",
+                "time": "4:30 PM ET",
+                "broadcaster": "",
+                "isCompleted": true,
+                "statusText": "FINAL",
+                "gameUrl": "https://www.ncaa.com/game/6679338",
+                "topTeam": {
+                  "name": "DePaul",
+                  "seed": null,
+                  "avcaRank": null,
+                  "score": 1,
+                  "isWinner": false,
+                  "isHome": false
+                },
+                "bottomTeam": {
+                  "name": "Marquette",
+                  "seed": null,
+                  "avcaRank": null,
+                  "score": 3,
+                  "isWinner": true,
+                  "isHome": true
+                },
+                "gridRowStart": 1,
+                "gridRowEnd": 3
+              },
+              {
+                "id": "G-6679337",
+                "roundNumber": 1,
+                "roundName": "Semifinals",
+                "slot": 1,
+                "nextMatchId": "G-6679336",
+                "nextSlot": "bottom",
+                "date": "Nov 21",
+                "dateIso": "2026-11-21",
+                "time": "2:00 PM ET",
+                "broadcaster": "",
+                "isCompleted": true,
+                "statusText": "FINAL",
+                "gameUrl": "https://www.ncaa.com/game/6679337",
+                "topTeam": {
+                  "name": "Xavier",
+                  "seed": null,
+                  "avcaRank": null,
+                  "score": 0,
+                  "isWinner": false,
+                  "isHome": false
+                },
+                "bottomTeam": {
+                  "name": "Creighton",
+                  "seed": null,
+                  "avcaRank": null,
+                  "score": 3,
+                  "isWinner": true,
+                  "isHome": true
+                },
+                "gridRowStart": 3,
+                "gridRowEnd": 5
+              }
+            ]
+          },
+          {
+            "roundNumber": 2,
+            "name": "Championship",
+            "matches": [
+              {
+                "id": "G-6679336",
+                "roundNumber": 2,
+                "roundName": "Championship",
+                "slot": 0,
+                "nextMatchId": null,
+                "nextSlot": null,
+                "date": "Nov 22",
+                "dateIso": "2026-11-22",
+                "time": "3:00 PM ET",
+                "broadcaster": "",
+                "isCompleted": true,
+                "statusText": "FINAL",
+                "gameUrl": "https://www.ncaa.com/game/6679336",
+                "topTeam": {
+                  "name": "Marquette",
+                  "seed": null,
+                  "avcaRank": null,
+                  "score": 0,
+                  "isWinner": false,
+                  "isHome": false
+                },
+                "bottomTeam": {
+                  "name": "Creighton",
+                  "seed": null,
+                  "avcaRank": null,
+                  "score": 3,
+                  "isWinner": true,
+                  "isHome": true
+                },
+                "gridRowStart": 1,
+                "gridRowEnd": 5
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "matches": [
+      {
+        "id": "G-6679338",
+        "roundNumber": 1,
+        "roundName": "Semifinals",
+        "regionId": "main",
+        "regionName": "BIG EAST",
+        "date": "Nov 21",
+        "dateIso": "2026-11-21",
+        "time": "4:30 PM ET",
+        "broadcaster": "",
+        "isNeutral": true,
+        "homeTeam": "Marquette",
+        "awayTeam": "DePaul",
+        "homeSeed": null,
+        "awaySeed": null,
+        "homeRank": null,
+        "awayRank": null,
+        "homeScore": 3,
+        "awayScore": 1,
+        "isCompleted": true,
+        "winner": "home",
+        "score": "3-1",
+        "result": "FINAL",
+        "primaryRank": 999,
+        "boxScoreUrl": "https://www.ncaa.com/game/6679338",
+        "recapUrl": ""
+      },
+      {
+        "id": "G-6679337",
+        "roundNumber": 1,
+        "roundName": "Semifinals",
+        "regionId": "main",
+        "regionName": "BIG EAST",
+        "date": "Nov 21",
+        "dateIso": "2026-11-21",
+        "time": "2:00 PM ET",
+        "broadcaster": "",
+        "isNeutral": true,
+        "homeTeam": "Creighton",
+        "awayTeam": "Xavier",
+        "homeSeed": null,
+        "awaySeed": null,
+        "homeRank": null,
+        "awayRank": null,
+        "homeScore": 3,
+        "awayScore": 0,
+        "isCompleted": true,
+        "winner": "home",
+        "score": "3-0",
+        "result": "FINAL",
+        "primaryRank": 999,
+        "boxScoreUrl": "https://www.ncaa.com/game/6679337",
+        "recapUrl": ""
+      },
+      {
+        "id": "G-6679336",
+        "roundNumber": 2,
+        "roundName": "Championship",
+        "regionId": "main",
+        "regionName": "BIG EAST",
+        "date": "Nov 22",
+        "dateIso": "2026-11-22",
+        "time": "3:00 PM ET",
+        "broadcaster": "",
+        "isNeutral": true,
+        "homeTeam": "Creighton",
+        "awayTeam": "Marquette",
+        "homeSeed": null,
+        "awaySeed": null,
+        "homeRank": null,
+        "awayRank": null,
+        "homeScore": 3,
+        "awayScore": 0,
+        "isCompleted": true,
+        "winner": "home",
+        "score": "3-0",
+        "result": "FINAL",
+        "primaryRank": 999,
+        "boxScoreUrl": "https://www.ncaa.com/game/6679336",
+        "recapUrl": ""
+      }
+    ]
+  }
+}

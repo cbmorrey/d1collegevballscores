@@ -1,0 +1,19 @@
+{
+  "season": "2022",
+  "slug": "sec",
+  "type": "conference",
+  "category": "Power 4",
+  "name": "SEC",
+  "title": "2022 SEC Women's Volleyball",
+  "subtitle": "Automatic Qualifier Determined by Regular-Season Standings",
+  "dateRange": "Regular Season",
+  "shortDateRange": "Reg. Season AQ",
+  "isFinal": true,
+  "noTournament": true,
+  "noTournamentNote": "From 2022–2024, the SEC did not hold a postseason volleyball tournament; the regular-season champion earned the NCAA automatic bid.",
+  "champion": null,
+  "defaultRegionId": "main",
+  "regions": [],
+  "matches": [],
+  "generatedAt": "2026-12-24T19:05:01.761012Z"
+}

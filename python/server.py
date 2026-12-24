@@ -7,6 +7,7 @@ from flask_cors import CORS
 from urllib.parse import urlparse
 import scraper
 import cache
+import tournament_scraper
 
 def safe_print(msg):
     try:
@@ -283,6 +284,31 @@ def api_weeks():
         "season": season,
         "weeks": weeks
     })
+
+@app.route('/api/tournaments', methods=['GET'])
+def api_tournaments():
+    season = request.args.get('season', '2026')
+    try:
+        items = tournament_scraper.list_tournaments_for_season(season)
+        return jsonify({
+            "season": season,
+            "tournaments": items
+        })
+    except Exception as e:
+        safe_print(f"  [ERROR] Tournaments list API: {e}")
+        return jsonify({"error": f"Failed to list tournaments: {e}", "tournaments": []}), 500
+
+@app.route('/api/tournament', methods=['GET'])
+def api_tournament():
+    season = request.args.get('season', '2026')
+    slug = request.args.get('slug', 'ncaa')
+    force = request.args.get('force', '').lower() == 'true'
+    try:
+        data = tournament_scraper.scrape_tournament(season, slug, force=force)
+        return jsonify(data)
+    except Exception as e:
+        safe_print(f"  [ERROR] Tournament API ({season} {slug}): {e}")
+        return jsonify({"error": f"Tournament scraping failed: {e}"}), 500
 
 @app.route('/api/add-school', methods=['POST'])
 def api_add_school():

@@ -7,10 +7,12 @@ ROOT_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 CACHE_DIR = os.path.join(ROOT_DIR, 'cache')
 POLLS_DIR = os.path.join(CACHE_DIR, 'polls')
 SCHEDULES_DIR = os.path.join(CACHE_DIR, 'schedules')
+TOURNAMENTS_DIR = os.path.join(CACHE_DIR, 'tournaments')
 
 # Ensure cache directories exist
 os.makedirs(POLLS_DIR, exist_ok=True)
 os.makedirs(SCHEDULES_DIR, exist_ok=True)
+os.makedirs(TOURNAMENTS_DIR, exist_ok=True)
 
 # In-memory tier: { key: { 'cachedAt': dt, 'isFinal': bool, 'data': ... } }
 _memory_cache = {}
@@ -287,10 +289,125 @@ def save_cached_schedule(team, season, start_date, end_date, games):
     _atomic_write_json(file_path, entry)
     safe_print(f"  [CACHE SAVED] Schedule {team} ({season} {start_date} to {end_date}) [Final={is_final}]")
 
+# ── Tournament Caching ────────────────────────────────────────
+
+def get_cached_tournament(season, slug, allow_stale=False):
+    clean_slug = clean_team_slug(slug)
+    mem_key = f"tourn:{season}:{clean_slug}"
+    if mem_key in _memory_cache:
+        mem_entry = _memory_cache[mem_key]
+        if mem_entry.get('isFinal') or allow_stale:
+            return mem_entry.get('data')
+        cached_at = mem_entry.get('cachedAt')
+        if cached_at:
+            try:
+                dt_cached = datetime.fromisoformat(cached_at.replace("Z", "+00:00")).replace(tzinfo=None)
+                if (datetime.utcnow() - dt_cached) < timedelta(hours=CURRENT_WEEK_TTL_HOURS):
+                    return mem_entry.get('data')
+            except Exception:
+                pass
+
+    file_path = os.path.join(TOURNAMENTS_DIR, f"{season}_{clean_slug}.json")
+    if os.path.exists(file_path):
+        try:
+            with open(file_path, 'r', encoding='utf-8') as f:
+                entry = json.load(f)
+            data = entry.get('data')
+            is_final = entry.get('isFinal', False)
+            if not data:
+                return None
+            if is_final or allow_stale:
+                _memory_cache[mem_key] = entry
+                safe_print(f"  [CACHE DISK HIT] Tournament {season} {slug} [Final={is_final}]")
+                return data
+
+            cached_at_str = entry.get('cachedAt')
+            if cached_at_str:
+                dt_cached = datetime.fromisoformat(cached_at_str.replace("Z", "+00:00")).replace(tzinfo=None)
+                if (datetime.utcnow() - dt_cached) < timedelta(hours=CURRENT_WEEK_TTL_HOURS):
+                    _memory_cache[mem_key] = entry
+                    safe_print(f"  [CACHE DISK FRESH] Tournament {season} {slug}")
+                    return data
+        except Exception as e:
+            safe_print(f"  [CACHE READ ERROR] {file_path}: {e}")
+
+    return None
+
+def save_cached_tournament(season, slug, tourn_data):
+    if not tourn_data:
+        return
+    clean_slug = clean_team_slug(slug)
+    is_final = bool(tourn_data.get('isFinal'))
+    entry = {
+        "cachedAt": datetime.utcnow().isoformat() + "Z",
+        "season": str(season),
+        "slug": str(slug),
+        "isFinal": is_final,
+        "data": tourn_data
+    }
+    mem_key = f"tourn:{season}:{clean_slug}"
+    _memory_cache[mem_key] = entry
+    file_path = os.path.join(TOURNAMENTS_DIR, f"{season}_{clean_slug}.json")
+    _atomic_write_json(file_path, entry)
+    safe_print(f"  [CACHE SAVED] Tournament {season} {slug} [Final={is_final}]")
+
+def invalidate_cached_tournament(season, slug, include_final=False):
+    clean_slug = clean_team_slug(slug)
+    mem_key = f"tourn:{season}:{clean_slug}"
+    file_path = os.path.join(TOURNAMENTS_DIR, f"{season}_{clean_slug}.json")
+    if os.path.exists(file_path):
+        if not include_final:
+            try:
+                with open(file_path, 'r', encoding='utf-8') as f:
+                    entry = json.load(f)
+                if entry.get('isFinal'):
+                    return False
+            except Exception:
+                pass
+        try:
+            os.remove(file_path)
+        except Exception:
+            pass
+    if mem_key in _memory_cache:
+        if include_final or not _memory_cache[mem_key].get('isFinal'):
+            del _memory_cache[mem_key]
+    return True
+
+def get_cached_tournament_summaries(season):
+    """Return a dict mapping slug -> summary metadata for all cached tournaments in a season."""
+    result = {}
+    prefix = f"{season}_"
+    if not os.path.exists(TOURNAMENTS_DIR):
+        return result
+
+    for fname in os.listdir(TOURNAMENTS_DIR):
+        if not (fname.startswith(prefix) and fname.endswith('.json')):
+            continue
+        file_path = os.path.join(TOURNAMENTS_DIR, fname)
+        try:
+            with open(file_path, 'r', encoding='utf-8') as f:
+                entry = json.load(f)
+            data = entry.get('data') or {}
+            slug = entry.get('slug') or data.get('slug')
+            if slug:
+                result[slug] = {
+                    "cached": True,
+                    "isFinal": bool(entry.get('isFinal') or data.get('isFinal')),
+                    "dateRange": data.get('dateRange') or '',
+                    "shortDateRange": data.get('shortDateRange') or '',
+                    "champion": data.get('champion'),
+                    "noTournament": bool(data.get('noTournament')),
+                    "matchCount": len(data.get('matches') or []),
+                }
+        except Exception as e:
+            safe_print(f"  [CACHE READ ERROR] {file_path}: {e}")
+    return result
+
 # ── Admin & Status ───────────────────────────────────────────
 
 def get_cache_stats():
     poll_files = [f for f in os.listdir(POLLS_DIR) if f.endswith('.json')] if os.path.exists(POLLS_DIR) else []
+    tournament_files = [f for f in os.listdir(TOURNAMENTS_DIR) if f.endswith('.json')] if os.path.exists(TOURNAMENTS_DIR) else []
     
     schedule_counts = {}
     total_schedule_files = 0
@@ -305,6 +422,8 @@ def get_cache_stats():
     return {
         "pollsCount": len(poll_files),
         "pollFiles": sorted(poll_files),
+        "tournamentsCount": len(tournament_files),
+        "tournamentFiles": sorted(tournament_files),
         "scheduleBuckets": schedule_counts,
         "totalScheduleFiles": total_schedule_files,
         "memoryCacheEntries": len(_memory_cache)
@@ -324,6 +443,15 @@ def clear_cache(cache_type=None, season=None, week=None):
                     if week and f"{season}_{week}.json" != f:
                         continue
                     os.remove(os.path.join(POLLS_DIR, f))
+                    cleared += 1
+
+    if cache_type in (None, 'tournaments'):
+        if os.path.exists(TOURNAMENTS_DIR):
+            for f in os.listdir(TOURNAMENTS_DIR):
+                if f.endswith('.json'):
+                    if season and not f.startswith(str(season)):
+                        continue
+                    os.remove(os.path.join(TOURNAMENTS_DIR, f))
                     cleared += 1
 
     if cache_type in (None, 'schedules'):

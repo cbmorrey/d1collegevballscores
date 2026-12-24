@@ -1,0 +1,221 @@
+{
+  "season": "2025",
+  "slug": "big-east",
+  "type": "conference",
+  "category": "Multi-Bid",
+  "name": "BIG EAST",
+  "title": "2025 BIG EAST Volleyball Championship",
+  "subtitle": "4-Team Single-Elimination Bracket · Automatic NCAA Qualifier",
+  "dateRange": "Nov 22 - Nov 23, 2025",
+  "shortDateRange": "Nov 22–23",
+  "isFinal": true,
+  "noTournament": false,
+  "champion": "Creighton",
+  "defaultRegionId": "main",
+  "regions": [
+    {
+      "id": "main",
+      "name": "BIG EAST Bracket",
+      "topSeedTeam": null,
+      "regionalChampion": "Creighton",
+      "totalGridRows": 4,
+      "rounds": [
+        {
+          "roundNumber": 1,
+          "name": "Semifinals",
+          "matches": [
+            {
+              "id": "G-6533693",
+              "roundNumber": 1,
+              "roundName": "Semifinals",
+              "slot": 0,
+              "nextMatchId": "G-6533839",
+              "nextSlot": "top",
+              "date": "Nov 22",
+              "dateIso": "2025-11-22",
+              "time": "3:30 PM ET",
+              "broadcaster": "",
+              "isCompleted": true,
+              "statusText": "FINAL",
+              "gameUrl": "https://www.ncaa.com/game/6533693",
+              "topTeam": {
+                "name": "Villanova",
+                "seed": null,
+                "avcaRank": null,
+                "score": 0,
+                "isWinner": false,
+                "isHome": false
+              },
+              "bottomTeam": {
+                "name": "Xavier",
+                "seed": null,
+                "avcaRank": null,
+                "score": 3,
+                "isWinner": true,
+                "isHome": true
+              },
+              "gridRowStart": 1,
+              "gridRowEnd": 3
+            },
+            {
+              "id": "G-6533692",
+              "roundNumber": 1,
+              "roundName": "Semifinals",
+              "slot": 1,
+              "nextMatchId": "G-6533839",
+              "nextSlot": "bottom",
+              "date": "Nov 22",
+              "dateIso": "2025-11-22",
+              "time": "1:00 PM ET",
+              "broadcaster": "",
+              "isCompleted": true,
+              "statusText": "FINAL",
+              "gameUrl": "https://www.ncaa.com/game/6533692",
+              "topTeam": {
+                "name": "Creighton",
+                "seed": null,
+                "avcaRank": 18,
+                "score": 3,
+                "isWinner": true,
+                "isHome": false
+              },
+              "bottomTeam": {
+                "name": "Marquette",
+                "seed": null,
+                "avcaRank": null,
+                "score": 0,
+                "isWinner": false,
+                "isHome": true
+              },
+              "gridRowStart": 3,
+              "gridRowEnd": 5
+            }
+          ]
+        },
+        {
+          "roundNumber": 2,
+          "name": "Championship",
+          "matches": [
+            {
+              "id": "G-6533839",
+              "roundNumber": 2,
+              "roundName": "Championship",
+              "slot": 0,
+              "nextMatchId": null,
+              "nextSlot": null,
+              "date": "Nov 23",
+              "dateIso": "2025-11-23",
+              "time": "3:00 PM ET",
+              "broadcaster": "",
+              "isCompleted": true,
+              "statusText": "FINAL",
+              "gameUrl": "https://www.ncaa.com/game/6533839",
+              "topTeam": {
+                "name": "Xavier",
+                "seed": null,
+                "avcaRank": null,
+                "score": 0,
+                "isWinner": false,
+                "isHome": false
+              },
+              "bottomTeam": {
+                "name": "Creighton",
+                "seed": null,
+                "avcaRank": 18,
+                "score": 3,
+                "isWinner": true,
+                "isHome": true
+              },
+              "gridRowStart": 1,
+              "gridRowEnd": 5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "matches": [
+    {
+      "id": "G-6533693",
+      "roundNumber": 1,
+      "roundName": "Semifinals",
+      "regionId": "main",
+      "regionName": "BIG EAST",
+      "date": "Nov 22",
+      "dateIso": "2025-11-22",
+      "time": "3:30 PM ET",
+      "broadcaster": "",
+      "isNeutral": true,
+      "homeTeam": "Xavier",
+      "awayTeam": "Villanova",
+      "homeSeed": null,
+      "awaySeed": null,
+      "homeRank": null,
+      "awayRank": null,
+      "homeScore": 3,
+      "awayScore": 0,
+      "isCompleted": true,
+      "winner": "home",
+      "score": "3-0",
+      "result": "FINAL",
+      "primaryRank": 999,
+      "boxScoreUrl": "https://www.ncaa.com/game/6533693",
+      "recapUrl": ""
+    },
+    {
+      "id": "G-6533692",
+      "roundNumber": 1,
+      "roundName": "Semifinals",
+      "regionId": "main",
+      "regionName": "BIG EAST",
+      "date": "Nov 22",
+      "dateIso": "2025-11-22",
+      "time": "1:00 PM ET",
+      "broadcaster": "",
+      "isNeutral": true,
+      "homeTeam": "Marquette",
+      "awayTeam": "Creighton",
+      "homeSeed": null,
+      "awaySeed": null,
+      "homeRank": null,
+      "awayRank": 18,
+      "homeScore": 0,
+      "awayScore": 3,
+      "isCompleted": true,
+      "winner": "away",
+      "score": "3-0",
+      "result": "FINAL",
+      "primaryRank": 18,
+      "boxScoreUrl": "https://www.ncaa.com/game/6533692",
+      "recapUrl": ""
+    },
+    {
+      "id": "G-6533839",
+      "roundNumber": 2,
+      "roundName": "Championship",
+      "regionId": "main",
+      "regionName": "BIG EAST",
+      "date": "Nov 23",
+      "dateIso": "2025-11-23",
+      "time": "3:00 PM ET",
+      "broadcaster": "",
+      "isNeutral": true,
+      "homeTeam": "Creighton",
+      "awayTeam": "Xavier",
+      "homeSeed": null,
+      "awaySeed": null,
+      "homeRank": 18,
+      "awayRank": null,
+      "homeScore": 3,
+      "awayScore": 0,
+      "isCompleted": true,
+      "winner": "home",
+      "score": "3-0",
+      "result": "FINAL",
+      "primaryRank": 18,
+      "boxScoreUrl": "https://www.ncaa.com/game/6533839",
+      "recapUrl": ""
+    }
+  ],
+  "generatedAt": "2026-12-24T19:03:02.951207Z"
+}
