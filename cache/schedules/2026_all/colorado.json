@@ -4,7 +4,7 @@
   "team": "Colorado",
   "startDate": null,
   "endDate": null,
-  "isFinal": false,
+  "isFinal": true,
   "data": [
     {
       "date": "",

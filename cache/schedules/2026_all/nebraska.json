@@ -4,7 +4,7 @@
   "team": "Nebraska",
   "startDate": null,
   "endDate": null,
-  "isFinal": false,
+  "isFinal": true,
   "data": [
     {
       "date": "Aug 16",
